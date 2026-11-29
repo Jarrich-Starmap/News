@@ -1,97 +1,97 @@
 {
   "title": "ClawHub 热门 SKILL 榜",
-  "period": "2026.11.28 · 按 ClawHub Trending 综合热度排序（前 10；含 4 项 skills-sh 源与 2 项 rising lane；downloads 为近 24h 下载量，skills-sh 源无该数据记「—」，bookmarks 为累计安装量）",
-  "updated": "2026.11.28",
+  "period": "2026.11.29 · 按 ClawHub Trending 综合热度排序（前 10；含 2 项 rising lane；downloads 为近 24h 下载量，bookmarks 为累计安装量）",
+  "updated": "2026.11.29",
   "projects": [
     {
       "rank": 1,
       "owner": "clawcall-dev",
       "repo": "clawcall-dev",
       "url": "https://clawhub.ai/clawcall-dev/skills/clawcall-dev",
-      "description": "AI 语音通话技能（ClawCall）：让智能体代表用户拨打美国电话、处理等待与语音菜单、确认/改期/取消/预订/跟进/查询订单、转接真人、留言或接入实时通话，并可配置语音/人设/号码、轮询呼入电话或绑定 API Key（不适用于短信、邮件与国际通话）；本期以近 24h 下载 1.1k 由上期 #5 跃居榜首。",
+      "description": "AI 语音通话技能（ClawCall）：让智能体代表用户拨打美国电话、处理等待与语音菜单、确认/改期/取消/预订/跟进/查询订单、转接真人、留言或接入实时通话，并可配置语音/人设/号码、轮询呼入电话或绑定 API Key（不适用于短信、邮件与国际通话）；本期以近 24h 下载 1.1k 连续两期位居榜首。",
       "bookmarks": "693",
       "downloads": "1.1k"
     },
     {
       "rank": 2,
-      "owner": "beltsh",
-      "repo": "ai-video-generation",
-      "url": "https://clawhub.ai/skills-sh/beltsh/superpowers/ai-video-generation",
-      "description": "通过 inference.sh 的 belt CLI 调用 40+ AI 模型生成视频（如 Veo），附带登录与快速生成示例，需先安装 belt CLI；本期以 skills-sh 源新进 Trending 前 10（累计安装 30.1k，该源无近 24h 下载数据）。",
-      "bookmarks": "30.1k",
-      "downloads": "—"
-    },
-    {
-      "rank": 3,
-      "owner": "mr-loboz",
-      "repo": "quote-follow-up",
-      "url": "https://clawhub.ai/mr-loboz/skills/quote-follow-up",
-      "description": "跟踪家庭服务企业已发出的报价，为业主生成定时跟进消息草稿并等待人工批准，绝不自动发送；客户回复、预订或拒绝后即停止跟进；本期以 rising lane 新进 Trending 前 10（近 24h 下载 114，累计安装 0）。",
-      "bookmarks": "0",
-      "downloads": "114"
-    },
-    {
-      "rank": 4,
       "owner": "xixu-me",
       "repo": "xdrop",
       "url": "https://clawhub.ai/xixu-me/skills/xdrop",
-      "description": "通过终端经 Xdrop 服务器发送或获取文件，自动化加密分享链接工作流，支持 CLI 参数与本地加解密；本期以近 24h 下载 745 由上期榜首降至 #4。",
+      "description": "通过终端经 Xdrop 服务器发送或获取文件，自动化加密分享链接工作流，支持 CLI 参数与本地加解密；本期以近 24h 下载 734 由上期 #4 回升至 #2。",
       "bookmarks": "294",
-      "downloads": "745"
+      "downloads": "734"
     },
     {
-      "rank": 5,
-      "owner": "beltsh",
-      "repo": "ai-image-generation",
-      "url": "https://clawhub.ai/skills-sh/beltsh/superpowers/ai-image-generation",
-      "description": "通过 inference.sh 的 belt CLI 调用 50+ AI 模型生成图像（如 FLUX），附带登录与快速生成示例；本期以 skills-sh 源新进 Trending 前 10（累计安装 30.1k，无近 24h 下载数据）。",
-      "bookmarks": "30.1k",
-      "downloads": "—"
+      "rank": 3,
+      "owner": "ricardodpalmeida",
+      "repo": "self-improvement-memory",
+      "url": "https://clawhub.ai/ricardodpalmeida/skills/self-improvement-memory",
+      "description": "自我改进记忆（SIM）：为智能体及其维护者记录反复出现问题的修复方案、尝试过的做法、原因、预期效果与实际结果，适用于机器人失联、定时任务/CI/发布/部署流水线故障等复现问题的诊断，以及修改或移除智能体配置、指令、提示词、技能、日程与工具前后；基于 Yu 等人 2026 年论文，本期以 rising lane 新进前 10（近 24h 下载 96，累计安装 0）。",
+      "bookmarks": "0",
+      "downloads": "96"
     },
     {
-      "rank": 6,
+      "rank": 4,
       "owner": "bustes01",
       "repo": "text-to-image-free",
       "url": "https://clawhub.ai/bustes01/skills/text-to-image-free",
-      "description": "免费文生图技能，调用 Pollinations.ai 免费 API 将文本描述转为图像，无需 API Key、支持多模型；本期以近 24h 下载 591 由上期 #2 降至 #6。",
-      "bookmarks": "37",
-      "downloads": "591"
+      "description": "免费文生图技能，调用 Pollinations.ai 免费 API 将文本描述转为图像，无需 API Key、支持多模型；本期以近 24h 下载 568 由上期 #6 升至 #4。",
+      "bookmarks": "38",
+      "downloads": "568"
     },
     {
-      "rank": 7,
-      "owner": "vercel-labs",
-      "repo": "agent-browser",
-      "url": "https://clawhub.ai/skills-sh/vercel-labs/agent-browser/agent-browser",
-      "description": "面向 AI 智能体的快速浏览器自动化 CLI：通过 CDP 驱动 Chrome/Chromium，提供无障碍树快照与紧凑的 @eN 元素引用，并要求先加载 CLI 内实际工作流再执行操作；本期以 skills-sh 源新进 Trending 前 10（累计安装 21.4k，无近 24h 下载数据）。",
-      "bookmarks": "21.4k",
-      "downloads": "—"
-    },
-    {
-      "rank": 8,
-      "owner": "psyb0t",
-      "repo": "assctl",
-      "url": "https://clawhub.ai/psyb0t/skills/assctl",
-      "description": "用 assctl 创建、检查、校验、编辑与主题化本地 ASS 字幕文件，支持带时间轴的全新字幕、样式与配色调整，并保留卡拉 OK 时间轴与元数据；本期以 rising lane 新进 Trending 前 10（近 24h 下载 108，累计安装 0）。",
-      "bookmarks": "0",
-      "downloads": "108"
-    },
-    {
-      "rank": 9,
+      "rank": 5,
       "owner": "jujitao",
       "repo": "memory-never-forget",
       "url": "https://clawhub.ai/jujitao/skills/memory-never-forget",
-      "description": "记忆系统（v4.13）：采用双层级结构（待办用于执行、知识用于策略）并具备 Dream/Refinement 记忆机制；本期以近 24h 下载 523 由上期 #4 降至 #9。",
-      "bookmarks": "186",
-      "downloads": "523"
+      "description": "记忆系统（v4.13）：采用双层级结构（待办用于执行、知识用于策略）并具备 Dream/Refinement 记忆机制；本期以近 24h 下载 429 由上期 #9 大幅升至 #5。",
+      "bookmarks": "187",
+      "downloads": "429"
+    },
+    {
+      "rank": 6,
+      "owner": "apidojo-io",
+      "repo": "instagram-scraper",
+      "url": "https://clawhub.ai/apidojo-io/skills/instagram-scraper",
+      "description": "Instagram 数据抓取技能，经企业团队大规模验证，可获取帖子、Reels、主页、话题标签、地点、评论及用户/粉丝数据，由五个专用 actor 覆盖各类抓取场景；本期新进 Trending 前 10（近 24h 下载 255，累计安装 4）。",
+      "bookmarks": "4",
+      "downloads": "255"
+    },
+    {
+      "rank": 7,
+      "owner": "apidojo-io",
+      "repo": "x-scraper",
+      "url": "https://clawhub.ai/apidojo-io/skills/x-scraper",
+      "description": "X（Twitter）推文抓取技能，支持按搜索词、用户主页、话题标签、关键词、对话串、日期范围或 Twitter 列表获取推文，并使用 Twitter 高级搜索语法；本期新进 Trending 前 10（近 24h 下载 250，累计安装 2）。",
+      "bookmarks": "2",
+      "downloads": "250"
+    },
+    {
+      "rank": 8,
+      "owner": "ransetid",
+      "repo": "bitcoin-history",
+      "url": "https://clawhub.ai/ransetid/skills/bitcoin-history",
+      "description": "基于 BTC.com Museum 的资料与页面链接，回答比特币与区块链历史问题，涵盖事件、人物、白皮书、减半、挖矿、黑客事件、分叉与术语；不适用于实时价格、价格预测或投资建议；本期以 rising lane 新进前 10（近 24h 下载 79，累计安装 0）。",
+      "bookmarks": "0",
+      "downloads": "79"
+    },
+    {
+      "rank": 9,
+      "owner": "wanikua",
+      "repo": "thinking-frameworks",
+      "url": "https://clawhub.ai/wanikua/skills/thinking-frameworks",
+      "description": "运用批判性思维、第一性原理、红队演练、设计思维等 20 种人类思维框架，提供结构化的深度分析与决策支持；本期新进 Trending 前 10（近 24h 下载 212，累计安装 49）。",
+      "bookmarks": "49",
+      "downloads": "212"
     },
     {
       "rank": 10,
-      "owner": "designed-by-ai",
-      "repo": "design-mobile-apps",
-      "url": "https://clawhub.ai/skills-sh/designed-by-ai/skills/design-mobile-apps",
-      "description": "借助 Sleek 的 REST API（/api/v1/*）快速设计移动应用：根据简要需求创建项目、生成设计稿并获取 HTML 与渲染图，需用 SLEEK_API_KEY 鉴权；本期以 skills-sh 源新进 Trending 前 10（累计安装 20.4k，无近 24h 下载数据）。",
-      "bookmarks": "20.4k",
-      "downloads": "—"
+      "owner": "pskoett",
+      "repo": "self-improving-agent",
+      "url": "https://clawhub.ai/pskoett/skills/self-improving-agent",
+      "description": "持续记录与维护经验、错误和修正方案：命令失败、用户纠正假设、能力缺失、知识过时或发现更优做法时自动沉淀，并在执行重大任务前复阅相关指引以便复用与升级；本期新进 Trending 前 10（近 24h 下载 179，累计安装 18.6k）。",
+      "bookmarks": "18.6k",
+      "downloads": "179"
     }
   ]
 }
