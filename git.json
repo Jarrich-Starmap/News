@@ -1,142 +1,142 @@
 {
   "title": "GitHub AI 项目周榜",
-  "period": "2026.11.27 – 12.03 · 按本周新增 Star 数排序",
-  "updated": "2026.12.03",
+  "period": "2026.11.28 – 12.04 · 按本周新增 Star 数排序",
+  "updated": "2026.12.04",
   "projects": [
     {
       "rank": 1,
-      "owner": "zhouxiaoka",
-      "repo": "autoclip",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "description": "开源版 OpusClip 替代：本地优先的 AI 视频切片工具，内置 MCP server，一条链接即可出片、无需订阅，本周 5k Star 反超登顶。",
-      "stars": "20.9k",
-      "weekly_stars": "5.0k"
+      "owner": "elementalsouls",
+      "repo": "Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "Claude Code 渗透测试与漏洞挖掘技能包：85 个技能、16 个 slash 命令、681 个已披露漏洞报告模式，覆盖 24 类核心漏洞及企业身份与基础设施攻击矩阵，MIT 协议。本周 10.5k Star 逆势登顶。",
+      "stars": "34.2k",
+      "weekly_stars": "10.5k"
     },
     {
       "rank": 2,
-      "owner": "mvanhorn",
-      "repo": "last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "AI 代理技能：横跨 Reddit、X、YouTube、HN、Polymarket 与全网检索任一话题的最近 30 天动态，再综合成有据可查的要点报告，本周 4.9k Star 升至第二。",
-      "stars": "79.4k",
+      "owner": "zhouxiaoka",
+      "repo": "autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "开源版 OpusClip 替代：本地优先的 AI 视频剪辑与 MCP server，零订阅，一条链接即可把播客、访谈、课程剪成短视频并生成字幕、封面与发布文案，适配抖音、小红书、TikTok、Reels 与 Shorts。本周 4.9k Star 退居第二。",
+      "stars": "21.5k",
       "weekly_stars": "4.9k"
     },
     {
       "rank": 3,
-      "owner": "jingyaogong",
-      "repo": "minimind",
-      "url": "https://github.com/jingyaogong/minimind",
-      "description": "两小时从零训练 64M 参数大模型：覆盖数据准备、预训练到推理部署的完整开源教程，低成本上手 LLM 全链路的首选，本周 4.3k Star 升至第三。",
-      "stars": "74.7k",
-      "weekly_stars": "4.3k"
+      "owner": "affaan-m",
+      "repo": "ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "代理运行框架性能优化系统：把技能、本能、记忆、安全与研究优先的开发流程打包成一套方法论，可接入 Claude Code、Codex、Opencode、Cursor 等编码代理，本周 4.8k Star 升至第三。",
+      "stars": "315.8k",
+      "weekly_stars": "4.8k"
     },
     {
       "rank": 4,
-      "owner": "anthropics",
-      "repo": "skills",
-      "url": "https://github.com/anthropics/skills",
-      "description": "Anthropic 官方 Agent Skills 仓库：公开技能规范与示例合集，可被 Claude 及各路编码代理直接复用，本周 3.5k Star 升至第四。",
-      "stars": "203.6k",
-      "weekly_stars": "3.5k"
+      "owner": "mvanhorn",
+      "repo": "last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "代理式社交搜索技能：横跨 Reddit、X、YouTube、TikTok、HN、Polymarket 等 15+ 来源，检索任一话题最近 30 天的动态并综合成有据可查的报告，本周 4.7k Star 位列第四。",
+      "stars": "80.1k",
+      "weekly_stars": "4.7k"
     },
     {
       "rank": 5,
-      "owner": "google-labs-code",
-      "repo": "stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "description": "Google Labs 的 Agent Skills 库：配合 Stitch MCP server，把一句设计描述或设计稿变成可用的前端界面代码，本周 2.6k Star 升至第五。",
-      "stars": "15.6k",
-      "weekly_stars": "2.6k"
+      "owner": "jingyaogong",
+      "repo": "minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "两小时从零训练 64M 参数大模型：数据准备、预训练到推理部署的完整开源教程，低成本上手 LLM 全链路的首选，本周 4.0k Star 位列第五。",
+      "stars": "75.2k",
+      "weekly_stars": "4.0k"
     },
     {
       "rank": 6,
-      "owner": "n8n-io",
-      "repo": "nod",
-      "url": "https://github.com/n8n-io/nod",
-      "description": "n8n 出品的个人 AI 代理：给代理配一台自己的电脑，自动追发票、准备通话、取消订阅并跟进待办，行动前先询问授权，本周 2.5k Star 升至第六。",
-      "stars": "6.2k",
-      "weekly_stars": "2.5k"
+      "owner": "anthropics",
+      "repo": "skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Anthropic 官方 Agent Skills 仓库：公开技能规范与示例合集，可被 Claude 及各路编码代理直接复用，本周 3.4k Star 位列第六。",
+      "stars": "204.0k",
+      "weekly_stars": "3.4k"
     },
     {
       "rank": 7,
-      "owner": "obsidianmd",
-      "repo": "obsidian-skills",
-      "url": "https://github.com/obsidianmd/obsidian-skills",
-      "description": "Obsidian 官方技能库：教代理读写 Obsidian 库与 Markdown、Bases、JSON Canvas 等开放格式，本周 1.9k Star 升至第七。",
-      "stars": "55.8k",
-      "weekly_stars": "1.9k"
+      "owner": "n8n-io",
+      "repo": "nod",
+      "url": "https://github.com/n8n-io/nod",
+      "description": "n8n 出品的个人 AI 代理：给代理配一台自己的电脑，自动追发票、准备通话、取消订阅试用并跟进待办，行动前先询问授权，本地运行且模型自选，本周 2.7k Star 位列第七。",
+      "stars": "6.5k",
+      "weekly_stars": "2.7k"
     },
     {
       "rank": 8,
-      "owner": "alibaba",
-      "repo": "open-code-review",
-      "url": "https://github.com/alibaba/open-code-review",
-      "description": "阿里开源的企业级代码评审工具：确定性流水线 + LLM Agent 的混合架构，行级精准评论，内置 NPE、线程安全、XSS、SQL 注入等多语言规则集，本周 1.8k Star 升至第八。",
-      "stars": "57.9k",
-      "weekly_stars": "1.8k"
+      "owner": "kajisho5",
+      "repo": "ffmpeg-skill",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "description": "给编码代理用的本地视频编辑器：41 个 FFmpeg 工具配机器可读契约与 MCP server，支持剪辑、字幕、重构画面、响度归一与平台导出，全程不依赖云端，支持 Claude Code、Cursor、Codex，本周新上榜即以 2.7k Star 位列第八。",
+      "stars": "14.0k",
+      "weekly_stars": "2.7k"
     },
     {
       "rank": 9,
-      "owner": "addyosmani",
-      "repo": "agent-skills",
-      "url": "https://github.com/addyosmani/agent-skills",
-      "description": "面向 AI 编码代理的生产级工程技能集：覆盖代码评审、测试、重构与交付流程，让代理按资深工程师的习惯干活，本周 1.8k Star 升至第九。",
-      "stars": "122.1k",
-      "weekly_stars": "1.8k"
+      "owner": "google-labs-code",
+      "repo": "stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "Google Labs 的 Agent Skills 库：配合 Stitch MCP server，把一句设计描述或设计稿变成可用的前端界面，遵循 Agent Skills 开放标准，兼容 Antigravity、Gemini CLI、Claude Code、Cursor，本周 2.7k Star 位列第九。",
+      "stars": "16.1k",
+      "weekly_stars": "2.7k"
     },
     {
       "rank": 10,
-      "owner": "meta",
-      "repo": "astryx",
-      "url": "https://github.com/meta/astryx",
-      "description": "Meta 内部沉淀八年的设计系统首次开源：13000+ 应用验证、150+ 无障碍组件、品牌主题与 CLI 一体交付，人与 AI 助手共用同一套 API 与文档，本周新上榜即以 1.5k Star 位列第十。",
-      "stars": "34.4k",
-      "weekly_stars": "1.5k"
+      "owner": "milind-soni",
+      "repo": "OpenMausBot",
+      "url": "https://github.com/milind-soni/OpenMausBot",
+      "description": "开源版 Grok Bot 替代品：为机器人提供可直接操作的虚拟机环境，自托管、可扩展（Grok Bot 的替代方案），本周新上榜即以 2.3k Star 位列第十。",
+      "stars": "30.3k",
+      "weekly_stars": "2.3k"
     },
     {
       "rank": 11,
-      "owner": "GoogleChrome",
-      "repo": "modern-web-guidance-src",
-      "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
-      "description": "Google Chrome 联合 Edge、Firefox、MDN 共建的网页最佳实践技能源仓库：把现代浏览器 API 与兼容性数据注入编码代理，并提供 CLI 检索与旧模式扫描，本周新上榜即以 1.5k Star 位列第十一。",
-      "stars": "12.4k",
-      "weekly_stars": "1.5k"
+      "owner": "obsidianmd",
+      "repo": "obsidian-skills",
+      "url": "https://github.com/obsidianmd/obsidian-skills",
+      "description": "Obsidian 官方技能库：教代理读写 Obsidian 库与 Markdown、Bases、JSON Canvas 等开放格式，本周 2.1k Star 位列第十一。",
+      "stars": "56.1k",
+      "weekly_stars": "2.1k"
     },
     {
       "rank": 12,
-      "owner": "vercel-labs",
-      "repo": "agent-browser",
-      "url": "https://github.com/vercel-labs/agent-browser",
-      "description": "Vercel 出品的浏览器自动化 CLI：为 AI 代理提供可控的网页操作层，开箱即用地完成导航、点击、抓取等任务，本周新上榜即以 1.2k Star 位列第十二。",
-      "stars": "55.1k",
-      "weekly_stars": "1.2k"
+      "owner": "JuliusBrussee",
+      "repo": "caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "description": "用更少的词省更多的 token：给编码代理的技能加本地代理，压缩回答与工具输出，每个原始内容都可还原，本周 1.8k Star 位列第十二。",
+      "stars": "124.7k",
+      "weekly_stars": "1.8k"
     },
     {
       "rank": 13,
-      "owner": "backnotprop",
-      "repo": "plannotator",
-      "url": "https://github.com/backnotprop/plannotator",
-      "description": "面向 AI 编码代理的本地评审面板：在浏览器里批注计划、规格、HTML 与代码 diff，一键把意见回传给 Claude Code、Codex、Copilot CLI 等，新版 Inbox 支持多代理并行协作，本周新上榜即以 1.2k Star 位列第十三。",
-      "stars": "16.2k",
-      "weekly_stars": "1.2k"
+      "owner": "addyosmani",
+      "repo": "agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "面向 AI 编码代理的生产级工程技能集：覆盖代码评审、测试、重构与交付流程，让代理按资深工程师的习惯干活，本周 1.7k Star 位列第十三。",
+      "stars": "122.4k",
+      "weekly_stars": "1.7k"
     },
     {
       "rank": 14,
-      "owner": "Anil-matcha",
-      "repo": "Open-Generative-AI",
-      "url": "https://github.com/Anil-matcha/Open-Generative-AI",
-      "description": "免过滤、可自托管的 AI 图像与视频生成工作室：MIT 协议聚合 600+ 模型、14 个创作 studio，支持 Flux、Midjourney、Kling、Sora、Veo 等，本周新上榜即以 1.2k Star 位列第十四。",
-      "stars": "37.4k",
-      "weekly_stars": "1.2k"
+      "owner": "alibaba",
+      "repo": "open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "description": "阿里开源的企业级代码评审工具：确定性流水线 + LLM Agent 的混合架构，行级精准评论，内置 NPE、线程安全、XSS、SQL 注入等多语言规则集，本周 1.7k Star 位列第十四。",
+      "stars": "58.0k",
+      "weekly_stars": "1.7k"
     },
     {
       "rank": 15,
-      "owner": "tradermonty",
-      "repo": "claude-trading-skills",
-      "url": "https://github.com/tradermonty/claude-trading-skills",
-      "description": "面向股票投资者与交易员的 Claude Code 技能集：市场分析、技术图表、经济日历、选股器与交易策略开发一站覆盖，本周新上榜即以 1.1k Star 位列第十五。",
-      "stars": "9.5k",
-      "weekly_stars": "1.1k"
+      "owner": "meta",
+      "repo": "astryx",
+      "url": "https://github.com/meta/astryx",
+      "description": "Meta 开源的可完全定制、AI 友好的设计系统：组件与主题一体化交付，人与 AI 助手共用同一套 API 与文档，本周 1.4k Star 位列第十五。",
+      "stars": "34.7k",
+      "weekly_stars": "1.4k"
     }
   ]
 }
