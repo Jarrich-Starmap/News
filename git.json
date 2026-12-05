@@ -1,51 +1,51 @@
 {
   "title": "GitHub AI 项目周榜",
-  "period": "2026.11.29 – 12.05 · 按本周新增 Star 数排序",
-  "updated": "2026.12.05",
+  "period": "2026.11.30 – 12.06 · 按本周新增 Star 数排序",
+  "updated": "2026.12.06",
   "projects": [
     {
       "rank": 1,
       "owner": "stablyai",
       "repo": "orca",
       "url": "https://github.com/stablyai/orca",
-      "description": "Orca 让你用自己的订阅跑一支机器人舰队（Claude Code、Grok、Agy、Codex 等），桌面端、移动端与远程运行时皆可。本周新上榜即以 14.2k Star 登顶。",
-      "stars": "156.2k",
+      "description": "Orca 是代理式 IDE：自带你已有的 Claude Code 或 Codex、本地与远程机器、自己的工具链，Bot 可在 Slack、Linear、GitHub 里接单，改完返回一个带测试的 PR。本周再收 14.2k Star，连续两周登顶。",
+      "stars": "158.0k",
       "weekly_stars": "14.2k"
     },
     {
       "rank": 2,
-      "owner": "elementalsouls",
-      "repo": "Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "description": "Claude Code 渗透测试与漏洞挖掘技能包：85 个技能、16 个 slash 命令、681 个已披露漏洞报告模式，覆盖 24 类核心漏洞及企业身份与基础设施攻击矩阵。本周 10.2k Star 退居第二。",
-      "stars": "35.2k",
-      "weekly_stars": "10.2k"
-    },
-    {
-      "rank": 3,
       "owner": "obra",
       "repo": "superpowers",
       "url": "https://github.com/obra/superpowers",
-      "description": "代理式技能框架与软件开发方法论：把工程流程沉淀为可复用的技能集，让编码代理按既定方法稳定干活。本周新上榜即以 6.3k Star 位列第三。",
-      "stars": "332.7k",
-      "weekly_stars": "6.3k"
+      "description": "代理式技能框架与软件开发方法论：把工程流程沉淀为可复用技能集，让编码代理按既定方法稳定干活。本周 6.2k Star，较上周前进一位。",
+      "stars": "333.2k",
+      "weekly_stars": "6.2k"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "owner": "firecrawl",
       "repo": "firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
-      "description": "代理的知识基础设施：把网页抓取、清洗与结构化输出直接喂给 AI 代理，为 RAG 与深度研究提供实时数据。本周 5.6k Star 位列第四。",
-      "stars": "216.8k",
+      "description": "代理的知识基础设施：连通网页与代理，把页面抓取、清洗成结构化数据直接喂给 AI，为 RAG 与深度研究提供实时输入。本周 5.6k Star 升至第三。",
+      "stars": "217.1k",
       "weekly_stars": "5.6k"
+    },
+    {
+      "rank": 4,
+      "owner": "mattpocock",
+      "repo": "skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "TypeScript 布道者 Matt Pocock 的日常工程技能集：小而可组合、易改造、任意模型可用，主张用真实工程流程替代「氛围编程」。本周新上榜即以 5.5k Star 位列第四。",
+      "stars": "340.3k",
+      "weekly_stars": "5.5k"
     },
     {
       "rank": 5,
       "owner": "DietrichGebert",
       "repo": "ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "description": "让 AI 代理学会「最懒的资深工程师」思维：能不写就不写、最小改动优先，专治代理过度工程。本周新上榜即以 5.1k Star 位列第五。",
-      "stars": "204.8k",
+      "description": "让 AI 代理学会「最懒的资深工程师」思维：能不写就不写、最小改动优先，专治代理过度工程。本周 5.1k Star 稳守第五。",
+      "stars": "205.3k",
       "weekly_stars": "5.1k"
     },
     {
@@ -53,8 +53,8 @@
       "owner": "cathrynlavery",
       "repo": "diagram-design",
       "url": "https://github.com/cathrynlavery/diagram-design",
-      "description": "编辑级图表设计技能：支持 Claude Code、Codex、GitHub Copilot、Cursor 等编码代理，54 种图表类型，纯自包含 HTML + SVG，本周新上榜即以 4.9k Star 位列第六。",
-      "stars": "79.1k",
+      "description": "编辑级图表设计技能：适配 Claude Code、Codex、GitHub Copilot、Cursor 等编码代理，54 种图表类型，纯自包含 HTML + SVG。本周 4.9k Star 位列第六。",
+      "stars": "79.5k",
       "weekly_stars": "4.9k"
     },
     {
@@ -62,9 +62,9 @@
       "owner": "zhouxiaoka",
       "repo": "autoclip",
       "url": "https://github.com/zhouxiaoka/autoclip",
-      "description": "开源版 OpusClip 替代：本地优先的 AI 视频剪辑与 MCP server，一条链接即可把播客、访谈、课程剪成短视频并生成字幕、封面与发布文案，适配抖音、小红书、TikTok、Reels 与 Shorts。本周 4.8k Star 位列第七。",
-      "stars": "22.0k",
-      "weekly_stars": "4.8k"
+      "description": "开源版 OpusClip 替代：本地优先的 AI 视频剪辑与 MCP server，一条链接即可把播客、访谈、课程剪成短视频并生成字幕、封面与发布文案，适配抖音、小红书、TikTok、Reels 与 Shorts。本周 4.7k Star 位列第七。",
+      "stars": "22.3k",
+      "weekly_stars": "4.7k"
     },
     {
       "rank": 8,
@@ -72,7 +72,7 @@
       "repo": "last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "代理式社交搜索技能：横跨 Reddit、X、YouTube、TikTok、HN、Polymarket 等 15+ 来源，检索任一话题最近 30 天的动态并综合成有据可查的报告。本周 4.6k Star 位列第八。",
-      "stars": "80.6k",
+      "stars": "81.0k",
       "weekly_stars": "4.6k"
     },
     {
@@ -80,63 +80,63 @@
       "owner": "HKUDS",
       "repo": "CLI-Anything",
       "url": "https://github.com/HKUDS/CLI-Anything",
-      "description": "让所有软件原生适配代理：把图形界面与命令行工具包装成代理可直接调用的 CLI-Hub 能力。本周新上榜即以 4.3k Star 位列第九。",
-      "stars": "70.9k",
-      "weekly_stars": "4.3k"
+      "description": "让所有软件原生适配代理：把图形界面与命令行工具包装成代理可直接调用的 CLI-Hub 能力。本周 4.2k Star 位列第九。",
+      "stars": "71.2k",
+      "weekly_stars": "4.2k"
     },
     {
       "rank": 10,
       "owner": "jingyaogong",
       "repo": "minimind",
       "url": "https://github.com/jingyaogong/minimind",
-      "description": "两小时从零训练 64M 参数大模型：数据准备、预训练到推理部署的完整开源教程，低成本上手 LLM 全链路的首选。本周 3.8k Star 位列第十。",
+      "description": "两小时从零训练 64M 参数大模型：数据准备、预训练到推理部署的完整开源教程，低成本上手 LLM 全链路的首选。本周 3.6k Star 位列第十。",
       "stars": "75.6k",
-      "weekly_stars": "3.8k"
+      "weekly_stars": "3.6k"
     },
     {
       "rank": 11,
-      "owner": "VoltAgent",
-      "repo": "awesome-design-md",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "description": "知名品牌设计系统的 DESIGN.md 合集：丢一份进项目，编码代理就能产出风格统一的 UI。本周新上榜即以 3.1k Star 位列第十一。",
-      "stars": "132.9k",
-      "weekly_stars": "3.1k"
+      "owner": "Alishahryar1",
+      "repo": "free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "把任意编码 harness 接到任意模型供应商：支持 Claude Code、Codex、Pi、OpenCode、Cline、Aider 等 12 种 harness 与 61 家供应商，保留原生流式、工具调用与思考链，每月 1.3B+ 免费 token，可在终端、桌面、IDE、Discord/Telegram 里用。本周新上榜即以 3.3k Star 位列第十一。",
+      "stars": "77.1k",
+      "weekly_stars": "3.3k"
     },
     {
       "rank": 12,
-      "owner": "google-labs-code",
-      "repo": "stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "description": "Google Labs 的 Agent Skills 库：配合 Stitch MCP server，把一句设计描述或设计稿变成可用的前端界面，兼容 Antigravity、Gemini CLI、Claude Code、Cursor。本周 2.9k Star 位列第十二。",
-      "stars": "16.4k",
-      "weekly_stars": "2.9k"
+      "owner": "VoltAgent",
+      "repo": "awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "知名品牌设计系统的 DESIGN.md 合集：丢一份进项目，编码代理就能产出风格统一的 UI。本周 3.3k Star 位居第十二。",
+      "stars": "134.5k",
+      "weekly_stars": "3.3k"
     },
     {
       "rank": 13,
-      "owner": "n8n-io",
-      "repo": "nod",
-      "url": "https://github.com/n8n-io/nod",
-      "description": "n8n 出品的个人 AI 代理：给代理配一台自己的电脑，自动追发票、准备通话、取消订阅试用并跟进待办，行动前先询问授权，本地运行且模型自选。本周 2.7k Star 退居第十三。",
-      "stars": "6.7k",
-      "weekly_stars": "2.7k"
+      "owner": "google-labs-code",
+      "repo": "stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "Google Labs 的 Agent Skills 库：配合 Stitch MCP server，把一句设计描述或设计稿变成可用的前端界面，兼容 Antigravity、Gemini CLI、Claude Code、Cursor。本周 3.0k Star 位列第十三。",
+      "stars": "16.7k",
+      "weekly_stars": "3.0k"
     },
     {
       "rank": 14,
-      "owner": "p-e-w",
-      "repo": "heretic",
-      "url": "https://github.com/p-e-w/heretic",
-      "description": "无需训练的语言模型改造：定向消除审查、抑制套话与谄媚倾向，直接修改模型行为而不用重训。本周新上榜即以 2.0k Star 位列第十四。",
-      "stars": "45.4k",
-      "weekly_stars": "2.0k"
+      "owner": "msitarzewski",
+      "repo": "agency-agents",
+      "url": "https://github.com/msitarzewski/agency-agents",
+      "description": "一支随手可用的 AI 专家团队：每个代理有独立人格、工作流程与交付物，从写前端到运营社区各有专精；配套原生桌面应用可一键装入 Claude Code、Cursor、Codex、Gemini CLI。本周新上榜即以 2.6k Star 位列第十四。",
+      "stars": "173.2k",
+      "weekly_stars": "2.6k"
     },
     {
       "rank": 15,
-      "owner": "cursor",
-      "repo": "plugins",
-      "url": "https://github.com/cursor/plugins",
-      "description": "Cursor 插件规范与官方插件集：把编码代理的能力扩展标准化，方便插件复用与分发。本周新上榜即以 1.7k Star 位列第十五。",
-      "stars": "21.6k",
-      "weekly_stars": "1.7k"
+      "owner": "n8n-io",
+      "repo": "nod",
+      "url": "https://github.com/n8n-io/nod",
+      "description": "n8n 出品的个人 AI 代理：给代理配一台自己的电脑，自动追发票、准备通话、取消订阅试用并跟进待办，行动前先询问授权，本地运行且模型自选。本周 2.6k Star 位列第十五。",
+      "stars": "6.9k",
+      "weekly_stars": "2.6k"
     }
   ]
 }
