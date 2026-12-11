@@ -98,7 +98,7 @@
       "owner": "andrewyng",
       "repo": "openworker",
       "url": "https://github.com/andrewyng/openworker",
-      "description": "吴恩达团队的桌面 AI 同事：在本机完成调研、写作、审代码与跨工具任务，自带模型 Key 或用 Ollama 跑本地模型，命令可关进 NVIDIA OpenShell 沙箱并逐项审批；配套 Harness SDK 用来搭自己的代理应用。本周 2.9k Star，从第十一仍守第十一。",
+      "description": "吴恩达团队的桌面 AI 同事：在本机完成调研、写作、审代码与跨工具任务，自带模型 Key 或用 Ollama 跑本地模型，命令可关进 NVIDIA OpenShell 沙箱并逐项审批；配套 Harness SDK 用来搭自己的代理应用。本周 2.9k Star，稳守第十一。",
       "stars": "23.2k",
       "weekly_stars": "2.9k"
     },
