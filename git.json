@@ -1,142 +1,142 @@
 {
   "title": "GitHub AI 项目周榜",
-  "period": "2026.12.06 – 12.12 · 按本周新增 Star 数排序",
-  "updated": "2026.12.12",
+  "period": "2026.12.07 – 12.13 · 按本周新增 Star 数排序",
+  "updated": "2026.12.13",
   "projects": [
     {
       "rank": 1,
       "owner": "stablyai",
       "repo": "orca",
       "url": "https://github.com/stablyai/orca",
-      "description": "Orca 是代理式 IDE：用自家 Claude Code、Grok、Agy、Codex 等订阅跑一支 Bot 舰队，桌面、移动与远程运行时通吃，Bot 能在 Slack、Linear、GitHub 里接单，改完直接回带测试的 PR。本周再收 18.7k Star，连续八期稳居榜首。",
-      "stars": "175.5k",
-      "weekly_stars": "18.7k"
+      "description": "Orca 是代理式 IDE：用自家 Claude Code、Grok、Codex 等订阅跑一支 Bot 舰队，桌面、移动与远程运行时通吃，Bot 能在 Slack、Linear、GitHub 里接单，改完直接回带测试的 PR。本周再收 19.6k Star，连续九期稳居榜首。",
+      "stars": "177.5k",
+      "weekly_stars": "19.6k"
     },
     {
       "rank": 2,
       "owner": "Niko1221",
       "repo": "Strata",
       "url": "https://github.com/Niko1221/Strata",
-      "description": "消费级硬件上的大模型一体机：Windows / Linux / Mac 一键安装，Intel、AMD、NVIDIA、Apple 四类硬件全支持，按显存自动挑选 Qwen4-35B-A3B 等量化档位，聊天、写码、读图全离线且免账号。本周 9.4k Star，守住第二。",
-      "stars": "60.6k",
-      "weekly_stars": "9.4k"
+      "description": "消费级硬件上的大模型一体机：Windows / Linux / Mac 一键安装，Intel、AMD、NVIDIA、Apple 四类硬件全支持，按显存自动挑选量化档位，聊天、写码、读图全离线且免账号。本周 9.8k Star，守住第二。",
+      "stars": "61.4k",
+      "weekly_stars": "9.8k"
     },
     {
       "rank": 3,
       "owner": "RinDig",
       "repo": "icm-architect",
       "url": "https://github.com/RinDig/icm-architect",
-      "description": "把「文件夹结构」当作代理架构的技能：编号目录承载流程、层级承载上下文范围、Markdown 文件承载状态，能凭空搭出 ICM 工作区，也能把现有杂乱目录重构成一套；兼容任意读取 SKILL.md 的代理。本周 8.5k Star，稳居第三。",
-      "stars": "11.3k",
-      "weekly_stars": "8.5k"
+      "description": "把「文件夹结构」当作代理架构的技能：编号目录承载流程、层级承载上下文范围、Markdown 文件承载状态，能凭空搭出 ICM 工作区，也能把现有杂乱目录重构成一套；兼容任意读取 SKILL.md 的代理。本周 8.8k Star，稳居第三。",
+      "stars": "11.6k",
+      "weekly_stars": "8.8k"
     },
     {
       "rank": 4,
-      "owner": "VoltAgent",
-      "repo": "awesome-design-md",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "description": "知名品牌设计系统的 DESIGN.md 合集：丢一份进项目，编码代理就能产出风格统一的 UI，主打 vibe coding 场景下的设计还原。本周 6.8k Star，仍守第四。",
-      "stars": "139.1k",
-      "weekly_stars": "6.8k"
-    },
-    {
-      "rank": 5,
       "owner": "magnitudedev",
       "repo": "magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
-      "description": "开源推理引擎，把模型权重铺到 GPU、RAM 与 SSD 上，让日常 Mac 与 PC 也能跑大模型，覆盖 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU。本周 6.3k Star，从第七升至第五。",
-      "stars": "17.4k",
-      "weekly_stars": "6.3k"
+      "description": "开源推理引擎，把模型权重铺到 GPU、RAM 与 SSD 上，让日常 Mac 与 PC 也能跑大模型，覆盖 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU。本周 7.6k Star，从第五升至第四。",
+      "stars": "18.2k",
+      "weekly_stars": "7.6k"
+    },
+    {
+      "rank": 5,
+      "owner": "VoltAgent",
+      "repo": "awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "知名品牌设计系统的 DESIGN.md 合集：丢一份进项目，编码代理就能产出风格统一的 UI，主打 vibe coding 场景下的设计还原。本周 6.7k Star，从第四降至第五。",
+      "stars": "139.6k",
+      "weekly_stars": "6.7k"
     },
     {
       "rank": 6,
-      "owner": "thesysdev",
-      "repo": "openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "生成式 UI 的开放标准：全栈、框架无关，让模型直接输出可渲染的界面组件而非一段文字，兼容 LangChain、Mastra 等代理栈，AG-UI 生态的核心成员。本周 5.9k Star，仍守第六。",
-      "stars": "22.7k",
-      "weekly_stars": "5.9k"
-    },
-    {
-      "rank": 7,
       "owner": "hindsightai",
       "repo": "hindsight",
       "url": "https://github.com/hindsightai/hindsight",
-      "description": "让代理「会学」而不只是「记得」的记忆系统：绕开 RAG 与知识图谱的老路，在长期记忆任务上刷新 SOTA，MIT 协议，配套 Python 与 Node 客户端、论文与云端版，原 Vectorize 团队更名后开源。本周新上榜 5.8k Star，位列第七。",
-      "stars": "70.7k",
-      "weekly_stars": "5.8k"
+      "description": "让代理「会学」而不只是「记得」的记忆系统：绕开 RAG 与知识图谱的老路，在长期记忆任务上刷新 SOTA，MIT 协议，配套 Python 与 Node 客户端、论文与云端版，原 Vectorize 团队更名后开源。本周 6.3k Star，从第七升至第六。",
+      "stars": "72k",
+      "weekly_stars": "6.3k"
+    },
+    {
+      "rank": 7,
+      "owner": "thesysdev",
+      "repo": "openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "生成式 UI 的开放标准：全栈、框架无关，让模型直接输出可渲染的界面组件而非一段文字，兼容 LangChain、Mastra 等代理栈，AG-UI 生态的核心成员。本周 5.9k Star，从第六降至第七。",
+      "stars": "23.1k",
+      "weekly_stars": "5.9k"
     },
     {
       "rank": 8,
       "owner": "affaan-m",
       "repo": "ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "description": "面向代理 harness 的「操作系统」：把技能、直觉、记忆、安全护栏与调研优先的开发流程串成一层性能优化系统，让 Claude Code、Codex、Opencode、Cursor 等不同 harness 跑得更快更稳、行为更可控。本周 5.3k Star，从第六降至第八。",
-      "stars": "321.3k",
-      "weekly_stars": "5.3k"
+      "description": "面向代理 harness 的「操作系统」：把技能、直觉、记忆、安全护栏与调研优先的开发流程串成一层性能优化系统，让 Claude Code、Codex、Opencode、Cursor 等不同 harness 跑得更快更稳、行为更可控。本周 5.1k Star，守住第八。",
+      "stars": "321.7k",
+      "weekly_stars": "5.1k"
     },
     {
       "rank": 9,
       "owner": "tt-a1i",
       "repo": "archify",
       "url": "https://github.com/tt-a1i/archify",
-      "description": "把任何想法、方案或代码库变成可交互图表或一页答案：10 种图型外加架构诊断、故事视频与 PR 走查，按 agent skill 方式接入 Claude Code、Codex、Cursor。本周 4.6k Star，仍守第九。",
-      "stars": "107.9k",
-      "weekly_stars": "4.6k"
+      "description": "把任何想法、方案或代码库变成可交互图表或一页答案：10 种图型外加架构诊断、故事视频与 PR 走查，按 agent skill 方式接入 Claude Code、Codex、Cursor。本周 4.7k Star，仍守第九。",
+      "stars": "108.7k",
+      "weekly_stars": "4.7k"
     },
     {
       "rank": 10,
       "owner": "BitterSecurity",
       "repo": "Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "开源的自主红队代理：侦察、漏洞利用到报告全自动串成流水线，终端、浏览器、Ghidra 与 BloodHound 收进同一个自托管工作区在浏览器里实时围观，Docker Compose 一键起本地服务。本周 3.3k Star，从第十二升至第十。",
-      "stars": "11.0k",
-      "weekly_stars": "3.3k"
+      "description": "开源的自主红队代理：侦察、漏洞利用到报告全自动串成流水线，终端、浏览器、Ghidra 与 BloodHound 收进同一个自托管工作区在浏览器里实时围观，Docker Compose 一键起本地服务。本周 3.7k Star，稳守第十。",
+      "stars": "11.2k",
+      "weekly_stars": "3.7k"
     },
     {
       "rank": 11,
-      "owner": "andrewyng",
-      "repo": "openworker",
-      "url": "https://github.com/andrewyng/openworker",
-      "description": "吴恩达团队的桌面 AI 同事：在本机完成调研、写作、审代码与跨工具任务，自带模型 Key 或用 Ollama 跑本地模型，命令可关进 NVIDIA OpenShell 沙箱并逐项审批；配套 Harness SDK 用来搭自己的代理应用。本周 2.9k Star，稳守第十一。",
-      "stars": "23.2k",
-      "weekly_stars": "2.9k"
+      "owner": "langbot-app",
+      "repo": "LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "让 AI 代理直接住进聊天窗口：工作流、Agent 与知识库编排加完整插件系统，Discord、Slack、LINE、Telegram、微信（企微、公众号）、飞书、钉钉、QQ、WhatsApp、Matrix 全平台覆盖，可接 GPT、DeepSeek、Claude、Gemini、Dify、n8n、Ollama 等模型与编排后端。本周新上榜 3.3k Star，位列第十一。",
+      "stars": "23.8k",
+      "weekly_stars": "3.3k"
     },
     {
       "rank": 12,
       "owner": "jesdga95",
       "repo": "basalt",
       "url": "https://github.com/jesdga95/basalt",
-      "description": "专攻 NVIDIA Blackwell 的本地推理引擎：开箱支持 Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Qwen4-35B-A3B、Hy4-flash、GLM-5.3-Flash 等新模型，显存放不下的 MoE 专家权重下沉到系统内存，Linux / Windows x64、DGX Spark 与 RTX Spark 都能跑，服务端兼容 OpenAI 与 Anthropic 接口。本周 2.9k Star，位列第十二。",
-      "stars": "6.1k",
-      "weekly_stars": "2.9k"
+      "description": "专攻 NVIDIA Blackwell 的本地推理引擎：开箱支持 Qwen3.8-Flash-Next、DeepSeek-V4.1-Flash、Hy4-flash、GLM-5.3-Flash 等新模型，显存放不下的 MoE 专家权重下沉到系统内存，Linux / Windows x64、DGX Spark 与 RTX Spark 都能跑，服务端兼容 OpenAI 与 Anthropic 接口。本周 3.2k Star，稳守第十二。",
+      "stars": "6.4k",
+      "weekly_stars": "3.2k"
     },
     {
       "rank": 13,
-      "owner": "unslothai",
-      "repo": "unsloth",
-      "url": "https://github.com/unslothai/unsloth",
-      "description": "桌面端「跑模型 + 训模型」一体应用：Windows、macOS、Linux 原生安装，GGUF 与 MLX 双后端，覆盖 Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等模型，本地推理和微调一站式。本周 2.5k Star，稳守第十三。",
-      "stars": "83.4k",
-      "weekly_stars": "2.5k"
-    },
-    {
-      "rank": 14,
-      "owner": "ethanplusai",
-      "repo": "sellbird",
-      "url": "https://github.com/ethanplusai/sellbird",
-      "description": "跑在自己机器上的开源外联代理（原名 Harvey）：借用你的 Claude 或 ChatGPT 订阅，自动找公司、找决策人、验邮箱、逐封写个性化冷邮件并处理回信，默认所有邮件都要你批准后才发出。本周新上榜 2.3k Star，位列第十四。",
-      "stars": "10.5k",
-      "weekly_stars": "2.3k"
-    },
-    {
-      "rank": 15,
       "owner": "PurpleDoubleD",
       "repo": "locally-uncensored",
       "url": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "description": "桌面端一体化本地 AI 工作室：聊天、出图、生成视频加一个编码代理装在同一个 App 里，装完选个模型就能用，不用 Docker、终端和配置文件；8GB 内存的普通 PC 即可开聊，Windows / macOS / Linux / Android 均有安装包，本地模式永久免费。本周新上榜 2.2k Star，位列第十五。",
-      "stars": "8.0k",
-      "weekly_stars": "2.2k"
+      "description": "桌面端一体化本地 AI 工作室：聊天、出图、生成视频加一个编码代理装在同一个 App 里，装完选个模型就能用，不用 Docker、终端和配置文件；8GB 内存的普通 PC 即可开聊，本地模式永久免费。本周 3.1k Star，从第十五升至第十三。",
+      "stars": "8.2k",
+      "weekly_stars": "3.1k"
+    },
+    {
+      "rank": 14,
+      "owner": "andrewyng",
+      "repo": "openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "吴恩达团队的桌面 AI 同事：在本机完成调研、写作、审代码与跨工具任务，自带模型 Key 或用 Ollama 跑本地模型，命令可关进 NVIDIA OpenShell 沙箱并逐项审批；配套 TypeScript / Rust harness SDK，用来搭自己的代理应用。本周 2.9k Star，从第十一降至第十四。",
+      "stars": "23.3k",
+      "weekly_stars": "2.9k"
+    },
+    {
+      "rank": 15,
+      "owner": "unslothai",
+      "repo": "unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "桌面端「跑模型 + 训模型」一体应用：Windows、macOS、Linux 原生安装，GGUF 与 MLX 双后端，覆盖 Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等模型，本地推理和微调一站式。本周 2.5k Star，从第十三降至第十五。",
+      "stars": "83.6k",
+      "weekly_stars": "2.5k"
     }
   ]
 }
