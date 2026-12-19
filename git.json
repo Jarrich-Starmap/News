@@ -1,142 +1,142 @@
 {
   "title": "GitHub AI 项目周榜",
-  "period": "2026.12.13 – 12.19 · 按本周新增 Star 数排序",
-  "updated": "2026.12.19",
+  "period": "2026.12.14 – 12.20 · 按本周新增 Star 数排序",
+  "updated": "2026.12.20",
   "projects": [
     {
       "rank": 1,
       "owner": "stablyai",
       "repo": "orca",
       "url": "https://github.com/stablyai/orca",
-      "description": "代理式 IDE：用自己的 Claude Code / Codex 订阅就能开一支 Bot 舰队，在 Slack、Linear、GitHub 里吩咐一句，回来就是带测试的 PR；Chat 与终端随时切换且不丢上下文。本周 19.6k Star，榜首连庄。",
-      "stars": "194.2k",
-      "weekly_stars": "19.6k"
+      "description": "代理式 IDE：用自己的 Claude Code / Codex / Grok 订阅就能开一支 Bot 舰队，在 Slack、Linear、GitHub 里吩咐一句，回来就是带测试的 PR；Chat 与终端随时切换且不丢上下文。本周 19.2k Star，榜首连庄。",
+      "stars": "196.3k",
+      "weekly_stars": "19.2k"
     },
     {
       "rank": 2,
       "owner": "heygen-com",
       "repo": "hyperframes",
       "url": "https://github.com/heygen-com/hyperframes",
-      "description": "HeyGen 开源的 AI 视频编辑器：描述需求、上传素材或复刻一条视频即成片，写 HTML / CSS / JS 就能渲染出确定性 MP4，帧级可改；Claude Code、Codex、Cursor 都能直接驱动。本周 11.4k Star，稳居第二。",
-      "stars": "110k",
-      "weekly_stars": "11.4k"
+      "description": "HeyGen 开源的 AI 视频编辑器：描述需求、上传素材或复刻一条视频即成片，写 HTML / CSS / JS 就能渲染确定性 MP4，帧级可改；Claude Code、Codex、Cursor 都能直接驱动。本周 11.5k Star，稳居第二。",
+      "stars": "110.5k",
+      "weekly_stars": "11.5k"
     },
     {
       "rank": 3,
-      "owner": "BaaRai",
-      "repo": "ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "description": "自托管 LLM 驱动的自动化渗透测试：planner 拆解目标、worker 跑真实工具，每条发现都绑定可验证的资产与 HTTP 流量证据，不做「扫完写报告」的表面功夫。本周 8.6k Star，守住第三。",
-      "stars": "45.9k",
-      "weekly_stars": "8.6k"
-    },
-    {
-      "rank": 4,
       "owner": "BitterSecurity",
       "repo": "Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "红队自动化代理：终端 CLI 加 Docker Compose 一键起栈，用真实工具链验证攻击面，直球吐槽「又一个只会 nmap 加写报告的 AI 黑客」。本周 8.3k Star，稳在前四。",
-      "stars": "19.8k",
-      "weekly_stars": "8.3k"
+      "description": "红队自动化代理：终端 CLI 加 Docker Compose 一键起栈，用真实工具链验证攻击面，直球吐槽「又一个只会 nmap 加写报告的 AI 黑客」。本周 8.9k Star，从第四升至第三。",
+      "stars": "20.4k",
+      "weekly_stars": "8.9k"
+    },
+    {
+      "rank": 4,
+      "owner": "BaaRai",
+      "repo": "ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "自托管、模型无关的 LLM 自动化渗透测试：planner 拆解目标、worker 跑真实工具，每条发现都绑定可验证的资产与 HTTP 流量证据，不做「扫完写报告」的表面功夫。本周 8.2k Star，居第四。",
+      "stars": "46.7k",
+      "weekly_stars": "8.2k"
     },
     {
       "rank": 5,
+      "owner": "mattpocock",
+      "repo": "skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "TypeScript 圈 Matt Pocock 的日常工程技能包：小而可组合、适配任何模型，明确不做 GSD / BMAD 那套夺走控制权的重流程。本周 7.2k Star，从第六升至第五。",
+      "stars": "352.9k",
+      "weekly_stars": "7.2k"
+    },
+    {
+      "rank": 6,
       "owner": "DietrichGebert",
       "repo": "ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "description": "给编码代理的「最懒资深开发」技能：一行能解决就不写十行，Ponytail 5 重写后代码量 -53%、耗时 -41%、token -45%，98% 高风险逻辑仍自带测试。本周 7.1k Star。",
-      "stars": "215.9k",
+      "stars": "216.5k",
       "weekly_stars": "7.1k"
-    },
-    {
-      "rank": 6,
-      "owner": "mattpocock",
-      "repo": "skills",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "TypeScript 圈 Matt Pocock 的日常工程技能包：小而可组合、适配任何模型，明确不做 GSD / BMAD 那套夺走控制权的重流程。本周 6.7k Star。",
-      "stars": "351.9k",
-      "weekly_stars": "6.7k"
     },
     {
       "rank": 7,
       "owner": "mksglu",
       "repo": "context-mode",
       "url": "https://github.com/mksglu/context-mode",
-      "description": "11 款编码代理通用的本地插件：把工具输出挡在上下文窗口之外，沙箱加 SQLite FTS5 检索，上下文体积减少约 99%，零遥测、永久免费。本周 6.5k Star。",
-      "stars": "42.4k",
-      "weekly_stars": "6.5k"
+      "description": "11 款编码代理通用的本地插件：把工具输出挡在上下文窗口之外，沙箱加 SQLite FTS5 检索，上下文体积减少约 99%，零遥测、永久免费。本周 6.3k Star。",
+      "stars": "42.8k",
+      "weekly_stars": "6.3k"
     },
     {
       "rank": 8,
-      "owner": "hindsightai",
-      "repo": "hindsight",
-      "url": "https://github.com/hindsightai/hindsight",
-      "description": "会学习的代理记忆层：不止回放对话历史，而是把过往任务沉淀成可复用经验，附论文与公开基准，MIT 开源可自托管。本周 6.1k Star。",
-      "stars": "74.8k",
-      "weekly_stars": "6.1k"
-    },
-    {
-      "rank": 9,
-      "owner": "magnitudedev",
-      "repo": "magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "description": "开源本地推理引擎：把模型铺到 GPU、内存与 SSD 上，Mac 与普通 PC 都能跑，Apple Silicon / NVIDIA / AMD / Intel / 纯 CPU 通吃，一键接入 Pi、OpenCode、Codex 等代理。本周 5.8k Star。",
-      "stars": "22.2k",
-      "weekly_stars": "5.8k"
-    },
-    {
-      "rank": 10,
       "owner": "Niko1221",
       "repo": "Strata",
       "url": "https://github.com/Niko1221/Strata",
-      "description": "让消费级硬件跑大模型：按显存分档（12 / 24 / 32 GiB）的量化包，从 6 GiB 显卡或 16 GiB 的 Mac 起步，聊天、写码、图像全程本地，无需账号。本周 5.8k Star。",
-      "stars": "65.8k",
-      "weekly_stars": "5.8k"
+      "description": "让消费级硬件跑大模型：按显存分档（12 / 24 / 32 GiB）的量化包，从 6 GiB 显卡或 16 GiB 的 Mac 起步，Windows / Linux / Mac 一键安装，聊天、写码、图像全程本地。本周 5.5k Star，从第十升至第八。",
+      "stars": "66.3k",
+      "weekly_stars": "5.5k"
+    },
+    {
+      "rank": 9,
+      "owner": "hindsightai",
+      "repo": "hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "会学习的代理记忆层：不止回放对话历史，而是把过往任务沉淀成可复用经验，附论文与公开基准，MIT 开源可自托管。本周 5.1k Star。",
+      "stars": "75.1k",
+      "weekly_stars": "5.1k"
+    },
+    {
+      "rank": 10,
+      "owner": "magnitudedev",
+      "repo": "magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "开源本地推理引擎：把模型铺到 GPU、内存与 SSD 上，Mac 与普通 PC 都能跑，Apple Silicon / NVIDIA / AMD / Intel / 纯 CPU 通吃，一键接入 Pi、OpenCode、Codex 等代理。本周 5.0k Star。",
+      "stars": "22.8k",
+      "weekly_stars": "5.0k"
     },
     {
       "rank": 11,
-      "owner": "cloudflare",
-      "repo": "security-audit-skill",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "description": "Cloudflare 放出的编码代理安全审计技能：全库审计、CI 里逐次比对变更，六阶段隔离代理在沙箱复现漏洞，正是其漏洞挖掘系统的单仓起点。本周 4.5k Star。",
-      "stars": "88.8k",
-      "weekly_stars": "4.5k"
+      "owner": "tt-a1i",
+      "repo": "archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "给 AI 代理的画图技能：把想法、文档或代码库变成校验过的交互式 HTML 图，10 种图型、离线直改、可导出 .excalidraw / .pptx，另带 CI 漂移守卫，Claude Code、Codex、Cursor、Devin 都能驱动。本周 4.4k Star，新晋上榜。",
+      "stars": "112.3k",
+      "weekly_stars": "4.4k"
     },
     {
       "rank": 12,
-      "owner": "langbot-app",
-      "repo": "LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "把 AI 代理塞进聊天软件：Slack、Discord、Telegram、企业微信、公众号、飞书、钉钉、QQ 一站接入，管社区、答客户、接流程，可自托管也可直接用在线版。本周 4.4k Star。",
-      "stars": "25.8k",
-      "weekly_stars": "4.4k"
+      "owner": "cloudflare",
+      "repo": "security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "Cloudflare 放出的编码代理安全审计技能：全库审计、CI 里逐次比对变更，六阶段隔离代理在沙箱复现漏洞，正是其漏洞挖掘系统的单仓起点。本周 4.1k Star。",
+      "stars": "88.9k",
+      "weekly_stars": "4.1k"
     },
     {
       "rank": 13,
       "owner": "NousResearch",
       "repo": "hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "description": "Nous Research 的自进化代理：内置学习回路，从经验里长技能、跨会话记住你是谁，5 美元 VPS 就能跑，模型随时可换不锁定。本周 4.3k Star。",
-      "stars": "274.2k",
-      "weekly_stars": "4.3k"
+      "description": "Nous Research 的自进化代理：内置学习回路，从经验里长技能、跨会话记住你是谁，5 美元 VPS 就能跑，模型随时可换不锁定。本周 3.9k Star。",
+      "stars": "274.5k",
+      "weekly_stars": "3.9k"
     },
     {
       "rank": 14,
-      "owner": "koala73",
-      "repo": "worldmonitor",
-      "url": "https://github.com/koala73/worldmonitor",
-      "description": "开源实时全球情报仪表盘：地缘政治、冲突与风险信号实时聚合，自带 REST API 与 MCP server，能让编码代理直接查询当前世界态势。本周 3.4k Star，新晋上榜。",
-      "stars": "95.6k",
-      "weekly_stars": "3.4k"
+      "owner": "openai",
+      "repo": "plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI 官方 Codex 插件合集：每个插件带 .codex-plugin 清单，figma、notion、iOS / macOS / Web 应用构建、Expo、Netlify、Remotion 等成套技能与 MCP 打包，可直接挂进 Codex 市场。本周 3.3k Star，新晋上榜。",
+      "stars": "12.2k",
+      "weekly_stars": "3.3k"
     },
     {
       "rank": 15,
-      "owner": "PurpleDoubleD",
-      "repo": "locally-uncensored",
-      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "description": "一体化本地 AI 工作台：聊天、图像、视频与编码代理装进一个桌面应用，装完选模型即用，免 Docker、免命令行、免配置文件。本周 2.7k Star。",
-      "stars": "9.8k",
-      "weekly_stars": "2.7k"
+      "owner": "langbot-app",
+      "repo": "LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "把 AI 代理塞进聊天软件：Slack、Discord、Telegram、企业微信、公众号、飞书、钉钉、QQ 一站接入，管社区、答客户、接流程，可自托管也可直接用在线版。本周 3.2k Star。",
+      "stars": "26.0k",
+      "weekly_stars": "3.2k"
     }
   ]
 }
