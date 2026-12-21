@@ -1,142 +1,142 @@
 {
   "title": "GitHub AI 项目周榜",
-  "period": "2026.12.15 – 12.21 · 按本周新增 Star 数排序",
-  "updated": "2026.12.21",
+  "period": "2026.12.16 – 12.22 · 按本周新增 Star 数排序",
+  "updated": "2026.12.22",
   "projects": [
     {
       "rank": 1,
       "owner": "stablyai",
       "repo": "orca",
       "url": "https://github.com/stablyai/orca",
-      "description": "代理式 IDE：用自己的 Claude Code / Codex / Grok 订阅就能开一支 Bot 舰队，在 Slack、Linear、GitHub 里吩咐一句，回来就是带测试的 PR；Chat 与终端随时切换且不丢上下文。本周 19.2k Star，榜首连庄。",
-      "stars": "198.5k",
-      "weekly_stars": "19.2k"
+      "description": "代理式 IDE：用自己的 Claude Code / Codex / Grok / Agy 订阅就能开一支 Bot 舰队，桌面、移动端与远程运行时全都能接，在 Slack、Linear、GitHub 里吩咐一句，回来就是带测试的 PR。本周 19.6k Star，继续领跑。",
+      "stars": "201.7k",
+      "weekly_stars": "19.6k"
     },
     {
       "rank": 2,
-      "owner": "heygen-com",
-      "repo": "hyperframes",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "description": "HeyGen 开源的 AI 视频编辑器：描述需求、上传素材或复刻一条视频即成片，写 HTML / CSS / JS 就能渲染确定性 MP4，帧级可改；Claude Code、Codex、Cursor 都能直接驱动。本周 11.7k Star，稳居第二。",
-      "stars": "110.9k",
-      "weekly_stars": "11.7k"
-    },
-    {
-      "rank": 3,
       "owner": "BitterSecurity",
       "repo": "Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "红队自动化代理：终端 CLI 加 Docker Compose 一键起栈，用真实工具链验证攻击面，直球吐槽「又一个只会 nmap 加写报告的 AI 黑客」。本周 9.2k Star，从第三继续上行。",
-      "stars": "21.0k",
-      "weekly_stars": "9.2k"
+      "description": "红队自动化代理：终端 CLI 加 Docker Compose 一键起栈，用真实工具链验证攻击面，直球吐槽「又一个只会 nmap 加写报告的 AI 黑客」。本周 9.5k Star，从第三升至第二。",
+      "stars": "21.6k",
+      "weekly_stars": "9.5k"
+    },
+    {
+      "rank": 3,
+      "owner": "heygen-com",
+      "repo": "hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "HeyGen 开源的 AI 视频编辑器：描述需求、上传素材或复刻一条视频即成片，写 HTML / CSS / JS 就能渲染确定性 MP4，帧级可改；Claude Code、Codex 与 HyperFrames Studio 都能直接驱动。本周 9.4k Star，从第二退至第三。",
+      "stars": "111.5k",
+      "weekly_stars": "9.4k"
     },
     {
       "rank": 4,
       "owner": "mattpocock",
       "repo": "skills",
       "url": "https://github.com/mattpocock/skills",
-      "description": "TypeScript 圈 Matt Pocock 的日常工程技能包：直接来自他本人的 .agents 目录，小而可组合、适配任何模型，明确不做 GSD / BMAD 那套夺走控制权的重流程。本周 7.7k Star，从第五升至第四。",
-      "stars": "353.7k",
-      "weekly_stars": "7.7k"
+      "description": "TypeScript 圈 Matt Pocock 的日常工程技能包：直接来自他本人的 .agents 目录，小而可组合、适配任何模型，明确不做 GSD / BMAD 那套夺走控制权的重流程。本周 7.8k Star，稳居第四。",
+      "stars": "354.5k",
+      "weekly_stars": "7.8k"
     },
     {
       "rank": 5,
       "owner": "DietrichGebert",
       "repo": "ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "description": "给编码代理的「最懒资深开发」技能：一行能解决就不写十行，Ponytail 5 重写后代码量 -53%、耗时 -41%、token -45%，98% 高风险逻辑仍自带测试。本周 6.7k Star，升至第五。",
-      "stars": "217.1k",
-      "weekly_stars": "6.7k"
+      "description": "给编码代理的「最懒资深开发」技能：一行能解决就不写十行，Ponytail 5 重写后代码量 -53%、耗时 -41%、token -45%，98% 高风险逻辑仍自带测试。本周 5.6k Star，居第五。",
+      "stars": "217.7k",
+      "weekly_stars": "5.6k"
     },
     {
       "rank": 6,
       "owner": "mksglu",
       "repo": "context-mode",
       "url": "https://github.com/mksglu/context-mode",
-      "description": "11 款编码代理通用的本地插件：把工具输出挡在上下文窗口之外，沙箱加 SQLite FTS5 检索，上下文体积减少约 99%，零遥测、永久免费。本周 5.5k Star，从第七升至第六。",
-      "stars": "43.2k",
-      "weekly_stars": "5.5k"
+      "description": "11 款编码代理通用的本地插件：把工具输出挡在上下文窗口之外，沙箱加 SQLite FTS5 检索，上下文体积减少约 99%，零遥测、永久免费。本周 4.7k Star，居第六。",
+      "stars": "43.6k",
+      "weekly_stars": "4.7k"
     },
     {
       "rank": 7,
       "owner": "Niko1221",
       "repo": "Strata",
       "url": "https://github.com/Niko1221/Strata",
-      "description": "让消费级硬件跑大模型：按显存分档（12 / 24 / 32 GiB）的量化包，从 6 GiB 显卡或 16 GiB 的 Mac 起步，Windows / Linux / Mac 一键安装，聊天、写码、图像全程本地。本周 5.1k Star，居第七。",
-      "stars": "66.8k",
-      "weekly_stars": "5.1k"
+      "description": "让消费级硬件跑大模型：按显存分档的量化包，Intel / AMD / NVIDIA / Apple 全平台一键安装，Windows / Linux / Mac 通吃，聊天、写码、图像全程本地。本周 4.5k Star，居第七。",
+      "stars": "67.3k",
+      "weekly_stars": "4.5k"
     },
     {
       "rank": 8,
       "owner": "magnitudedev",
       "repo": "magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
-      "description": "开源本地推理引擎：把模型铺到 GPU、内存与 SSD 上，Mac 与普通 PC 都能跑，Apple Silicon / NVIDIA / AMD / Intel / 纯 CPU 通吃，一键接入 Pi、OpenCode、Codex 等代理。本周 4.8k Star，从第十升至第八。",
-      "stars": "23.3k",
-      "weekly_stars": "4.8k"
+      "description": "开源本地推理引擎：把模型铺到 GPU、内存与 SSD 上，Mac 与普通 PC 都能跑，Apple Silicon / NVIDIA / AMD / Intel / 纯 CPU 通吃，一键接入 Pi、OpenCode、Codex 等代理。本周 4.5k Star，居第八。",
+      "stars": "23.7k",
+      "weekly_stars": "4.5k"
     },
     {
       "rank": 9,
-      "owner": "hindsightai",
-      "repo": "hindsight",
-      "url": "https://github.com/hindsightai/hindsight",
-      "description": "会学习的代理记忆层：不止回放对话历史，而是把过往任务沉淀成可复用经验，附论文与公开基准，MIT 开源可自托管。本周 4.5k Star，稳居前十。",
-      "stars": "75.3k",
+      "owner": "shanraisshan",
+      "repo": "claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "把 Claude Code 用到极致的实践手册：subagents、commands、skills、hooks、MCP、插件市场、权限与记忆分层逐项给出可直接抄的配置，附来源与作者原话，从 vibe coding 走向 agentic engineering。本周 4.5k Star，从第十升至第九。",
+      "stars": "74.7k",
       "weekly_stars": "4.5k"
     },
     {
       "rank": 10,
-      "owner": "shanraisshan",
-      "repo": "claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "把 Claude Code 用到极致的实践手册：subagents、commands、skills、hooks、MCP、插件市场、权限与记忆分层逐项给出可直接抄的配置，附来源与作者原话，从 vibe coding 走向 agentic engineering。本周 4.2k Star，新晋前十。",
-      "stars": "74.4k",
-      "weekly_stars": "4.2k"
-    },
-    {
-      "rank": 11,
-      "owner": "NousResearch",
-      "repo": "hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "description": "Nous Research 的自进化代理：内置学习回路，从经验里长技能、跨会话记住你是谁，5 美元 VPS 就能跑，模型随时可换不锁定。本周 3.9k Star，居第十一。",
-      "stars": "274.8k",
-      "weekly_stars": "3.9k"
-    },
-    {
-      "rank": 12,
-      "owner": "tt-a1i",
-      "repo": "archify",
-      "url": "https://github.com/tt-a1i/archify",
-      "description": "给 AI 代理的画图技能：把想法、文档或代码库变成校验过的交互式 HTML 图，10 种图型、离线直改、可导出 .excalidraw / .pptx，另带 CI 漂移守卫，Claude Code、Codex、Cursor、Devin 都能驱动。本周 3.9k Star，居第十二。",
-      "stars": "112.7k",
-      "weekly_stars": "3.9k"
-    },
-    {
-      "rank": 13,
-      "owner": "openai",
-      "repo": "plugins",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI 官方 Codex 插件合集：每个插件带 .codex-plugin 清单，figma、notion、iOS / macOS / Web 应用构建、Expo、Netlify、Remotion 等成套技能与 MCP 打包，可直接挂进 Codex 市场。本周 3.6k Star，稳居第十三。",
-      "stars": "12.4k",
-      "weekly_stars": "3.6k"
-    },
-    {
-      "rank": 14,
       "owner": "Leonxlnx",
       "repo": "cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
-      "description": "给编码代理的动效与影片技能：扔一句发布、演示或产品更新 brief，Cinetic Studio 负责写脚本、动画面板、卡音乐节拍并自检导出，成品影片连同可改的代码一起给你，Codex 与 Claude Code 都有插件。本周 3.2k Star，新晋上榜。",
-      "stars": "6.5k",
+      "description": "给编码代理的动效与影片技能：扔一句发布、演示或产品更新 brief，Cinetic Studio 负责写脚本、动画面板、卡音乐节拍并自检导出，成品影片连同可改的代码一起给你，Codex 与 Claude Code 都有插件。本周 4.3k Star，从第十四跃升至第十。",
+      "stars": "8.5k",
+      "weekly_stars": "4.3k"
+    },
+    {
+      "rank": 11,
+      "owner": "openai",
+      "repo": "plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI 官方 Codex 插件合集：每个插件带 .codex-plugin 清单，figma、notion、iOS / macOS / Web 应用构建、Expo、Netlify、Remotion 等成套技能与 MCP 打包，可直接挂进 Codex 市场。本周 3.7k Star，从第十三升至第十一。",
+      "stars": "12.6k",
+      "weekly_stars": "3.7k"
+    },
+    {
+      "rank": 12,
+      "owner": "NousResearch",
+      "repo": "hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "Nous Research 的自进化代理：内置学习回路，从经验里长技能、跨会话记住你是谁，5 美元 VPS 就能跑，模型随时可换不锁定。本周 3.7k Star，从第十一退至第十二。",
+      "stars": "275.2k",
+      "weekly_stars": "3.7k"
+    },
+    {
+      "rank": 13,
+      "owner": "tt-a1i",
+      "repo": "archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "给 AI 代理的画图技能：把想法、文档或代码库变成校验过的交互式 HTML 图，10 种图型、架构诊断、故事视频与 PR 走查，离线直改、可导出 .excalidraw / .pptx。本周 3.2k Star，从第十二退至第十三。",
+      "stars": "113.0k",
       "weekly_stars": "3.2k"
     },
     {
+      "rank": 14,
+      "owner": "google-research",
+      "repo": "harness2",
+      "url": "https://github.com/google-research/harness2",
+      "description": "Google Research 的递归代理框架：把模型外围的系统提示词、护栏、记忆、工具指引、子代理、技能、脚本、插件八个部件当作可编辑对象，任务级与框架级两层递归自我改进且不改权重；支持 OpenCode / Codex 执行器与 JobBench、LAB、WorkBuddy-Bench 三个基准。本周 2.3k Star，新晋上榜。",
+      "stars": "31.7k",
+      "weekly_stars": "2.3k"
+    },
+    {
       "rank": 15,
-      "owner": "msitarzewski",
-      "repo": "agency-agents",
-      "url": "https://github.com/msitarzewski/agency-agents",
-      "description": "一整套可直接入职的 AI 专家团：从前端高手到 Reddit 社群运营、从创意注入器到现实校验官，每个代理带独立人设、工作流与交付物，官方桌面应用一键装进 Claude Code、Cursor、Codex、Gemini CLI。本周 2.7k Star，新晋上榜。",
-      "stars": "177.0k",
-      "weekly_stars": "2.7k"
+      "owner": "RinDig",
+      "repo": "icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "给代理的架构技能：把任意流程、想法或问题设计成 ICM 工作区——用文件夹结构直接充当代理架构，也能把现有目录重整成一套。本周 2.3k Star，新晋上榜。",
+      "stars": "14.5k",
+      "weekly_stars": "2.3k"
     }
   ]
 }
