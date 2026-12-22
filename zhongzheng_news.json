@@ -1,9 +1,417 @@
 [
   {
+    "title": "宽基ETF产品举牌8家科创板公司 股价净值下跌同时规模暴增",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQRTBDb2FpN1BqcWJXUVpHSzlXSk5DUDRNZkdCS2NSbmZ4XzZHNEE0MXZDZER3bzZLZEY0ZkZva1lQWG9VbzJ0WUhEZ0pqcUVhcEhGQmJ1YkdTUTNyZEdENEh3?oc=5",
+    "source": "财新",
+    "time": "2026-12-22 19:54"
+  },
+  {
+    "title": "沪深北三市量能温和放大 宽基ETF成交活跃",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aV1FBaDdHMjRUeHZSRm5jYWJ0aml2NGd6YlJpWTRBckJFSHh2Z0lBbnJZMFlBMWpKV0JGVW9kMzdOVlI5bk9feUtlcjlaa0E3dUIzR1I2SE4?oc=5",
+    "source": "经济观察网",
+    "time": "2026-12-22 19:37"
+  },
+  {
+    "title": "沪深300ETF华泰柏瑞尾盘5分钟成交41亿！宽基ETF为何再放量？",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15cTRkVmt1Z1ZXdXJBVWx5SklnRzdiSlAxd2ViOTZUaTFYYTZkcVFCR1ozZldBOWM2dFktT1JQdEY0NXYxTXZzcHByWVV5ZWxjRVVOa2M5c1I3clk5eThDTQ?oc=5",
+    "source": "ThePaper.cn",
+    "time": "2026-12-22 18:58"
+  },
+  {
+    "title": "沪深300ETF放量 稳市资金买宽基不买个股",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTazRnTWZKQkhoZTZYMWZYVV84ZXF2WDZPY05GVXF3UXFzcDZSMV9JMTBWSFpSZEs4akVNNjVhU1RyX3FISkNYdUFza2Q1Z2p3bkg5OHMxb2JfX0NRd1JydQ?oc=5",
+    "source": "同花顺",
+    "time": "2026-12-22 18:17"
+  },
+  {
+    "title": "收盘前20分钟，资金突袭",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBM1ZuendVenZjWk85TjJpbzA3ZUVJRlNiWlNpWWxYclJIdVpTRzFzTjFYOENONm1od3hRMkh4T2syX3c2N2s0QWl2eXFYcmthX0hoZHdnaU10Wk5hWU1QMEZyQWtIOXJsSjZWUV9n?oc=5",
+    "source": "同花顺",
+    "time": "2026-12-22 18:17"
+  },
+  {
+    "title": "跑赢指数也难赚钱？441只公募指增基金，年内仅20只盈利！",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mdk1VUm9RYkJSWWlKR3g5UzFpTGQ3NERzX004N1ZqZHQ2UjdqLVBPc0JnQzFMcGdHYkxEZjhwaUtCTUtSNVdhM3lWdWNXRVQ3aVRJSHgwY0g1ZFBXQjkxWE9xNEFIRHROVE44YVFmUnlnMmhsUGc?oc=5",
+    "source": "新浪财经",
+    "time": "2026-12-22 18:04"
+  },
+  {
+    "title": "「数据看盘」江苏路席位1.08亿买入荣联科技，中证500ETF嘉实成交额激增超5倍",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSXRhOVRYbE9LNnNNZVRrdDRQVHVKU1ZJb1RVRlhQYlg5cUdyVG03LXBSaGdIN0Job1plNU5IRjhOd3hUZk10RElxWjJ1Mm50S2EtOF92Q21SVmxRNm1HbFUyM3JJVEFXcllFaWU2YmctTmdzNERYNk9PajZ3UnJkSE9pdC1vb3Bl?oc=5",
+    "source": "搜狐网",
+    "time": "2026-12-22 17:40"
+  },
+  {
+    "title": "稳市资金买中小成长宽基，做市报价为何没跟上",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YM2ZRZDBIcGhSVGFvOGdzZ09wX2hvMU5OVVVQM0htSkJhc1hINUd0cmJmT0txaXFfUWhUazlFcjJIeDFDT0g0eXBKUmloUnhQS0trTUF6a2RvYVFhSmJvcA?oc=5",
+    "source": "同花顺",
+    "time": "2026-12-22 17:12"
+  },
+  {
+    "title": "两融保证金下调，杠杆资金为何还在退潮",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByaXVMNDdPV3pqTmZ4MkJtb2d5eTFjbDRKTFNjVHZxbUNodmcwUUN6UV9hb0NVZGk2UkMzdzVJdmFxWWhrUWdydUw5UFhmTkNmTFZ4b25Xekk4LVNaLXhVaQ?oc=5",
+    "source": "同花顺",
+    "time": "2026-12-22 17:12"
+  },
+  {
+    "title": "李志林：美三大指数连续四天上涨，宽基双创板再度杀跌3600",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd2p5NXVPZHVadGhzdEpMejB0NWhhS0U0UXdzTlB4TjhNZ1JaQk5QYTlqTzB2ZFhOV3dvbThDOTVJN2NiMGFuM2ZITlNSTWE0UUlqNjg4dmhvWUtzRk1SdEdUTzBOMnppNVJKUlo3VG0xMldPZUJuQTRwSTYzZHlEdGc2NVVXTUxLdlJNUTdUNzctZjFm?oc=5",
+    "source": "新浪网",
+    "time": "2026-12-22 17:08"
+  },
+  {
+    "title": "ETF资金流向观察|沪深300ETF、科创50ETF、中证1000ETF、科创半导体ETF和科创债ETF近5日“吸金”居前",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdzVfdU9KdUJrX04zSmhqb0VYN1lBV1NIRGtiSkpOdWpsU3l6YUJ2WW9NZ3BnckdpM25KT0ROclBvWnBuQjlnVUhvTTNtb19DLVhyZEhkSUpWVVZGODJlRGc3MXVDdGRpY3FacmRtLXg2YXdEUVpfb05tSjRjZ0ZxQQ?oc=5",
+    "source": "新浪财经",
+    "time": "2026-12-22 17:05"
+  },
+  {
+    "title": "中证小盘500指数ETF今日合计成交额90.37亿元，环比增加45.45%",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BTndPaXdOZUt3cllranN5VUJobWRUT256S2FDcWhLYnFjUjRPQ2k5SU9OWFlHSFJiTVJMNEs3ZFdGenVmS1NrX18ySkZsU1Frby02Yk5LZkZFcUp2VVZjUEJB?oc=5",
+    "source": "证券之星",
+    "time": "2026-12-22 16:32"
+  },
+  {
+    "title": "多只宽基ETF现爆量成交 沪深300ETF华泰柏瑞创近11个月天量",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BMWJFbFBZMV82QmdmMWNpMWFHeTFsRGZZdmlMd1VOTjQySjNuRWlpX1NqaGtUVnFkQktaLWpBLU95RTVMT2lHbldod2J3NkpvZ29VV2dFcWg5QVZpMmREYm1ad2QzYmNFeW1ZYlN5Y0RWRTJUYUUtUA?oc=5",
+    "source": "新浪财经",
+    "time": "2026-12-22 16:17"
+  },
+  {
+    "title": "5分钟扫货41亿 多只宽基ETF显著放量！发生了什么？",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaDhEcE44dVpteGtSVEdJX3g5bnlGNWlfUEJ0c3lVbDdaNzZqTE5EelMxYjlpV3ZnSWFnbHFlLVVpRk50cUlDZEh4ZS1jWGFqSzFRQWpOaHJMNGtkNXRDY1pVQm5rQkptQ0txX1JsblktTTE5VWxQT1VrbjRoemxhS2VHYm9GNTJuTXI5Vw?oc=5",
+    "source": "21财经",
+    "time": "2026-12-22 16:14"
+  },
+  {
+    "title": "中证500ETF嘉实成交额31.55亿元，较上一日全天放量563.91%",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5VeVpheVRWal9keVVFYjR4d3BfcmhpQ1lyeE9sc0RYSG1yYlRqT0RlRGdsQnJmT3JMdzdvQklrUzhqeVJBZS03eE5HeTRlUnZjYUxMekhONWUzOFRVVk5jQi1n?oc=5",
+    "source": "证券之星",
+    "time": "2026-12-22 16:06"
+  },
+  {
+    "title": "财中ETF风向标｜中证500跌1.32%，中证500ETF国泰(561350)跌1.52%",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zMTJoaElNYU9WdDk0R3Bobkt6Si1lUmZONWtCVmtaVWI0SklhREU4RkZXbkllTDA2UmVHZTA1T3RON29XeHJWSU9Lc2tscHR0QWNyUkR3bTdNRVhSWVdLd0ZjTUQ?oc=5",
+    "source": "财中社",
+    "time": "2026-12-22 16:05"
+  },
+  {
+    "title": "午后多只宽基ETF显著放量 沪深300ETF华泰柏瑞10分钟成交超20亿",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44YnBWWUxCNUQ0MkZkT3ljQXY2RHN6dWo2akx6YkV6aFVKLU1MblY2SmQya1FtZXZkZEJBUTJFOUE2RHFyZzh2bHlEMmdXejl3djdwNEhPSmJCc0kwVlRKZmNqNmstXzJvZ3c?oc=5",
+    "source": "中金在线",
+    "time": "2026-12-22 16:04"
+  },
+  {
+    "title": "多只宽基ETF现爆量成交 沪深300ETF华泰柏瑞创近11个月天量",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzN2hZMHRadWxQSktYaXlTVnphMnppOUVlMUtHbFJPN25zaDFEekVDT3M0UVRvUE5SMWRYMDcwX2U5dy1GMHBCV0lzaXRDVE5pVGdfaDMxMnBzTGoxZTlGVGVnZnNSSVRzVUE?oc=5",
+    "source": "中金在线",
+    "time": "2026-12-22 16:03"
+  },
+  {
+    "title": "多只宽基ETF现爆量成交 沪深300ETF华泰柏瑞创近11个月天量",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMXpna1MyYlhyOFl2MnJnLTdrOGxBTEViQ0tqODYxV0djcmR6V0JXekd3Z3JkUFIybkNGYUF1Q3c2OXpDOFE2bUd4QWRvVTNoRE9kNFNRWGdlaE40RktOQkJmWXlTWmVjVnI4aWNRa25WcXhEekZGb1VBQVhJdVNsdGo2U2tGVUFXZ2FjUQ?oc=5",
+    "source": "21财经",
+    "time": "2026-12-22 16:03"
+  },
+  {
+    "title": "中证500ETF工银（510530）跌0.89%，半日成交额602.40万元",
+    "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxNZDNXNXBIZUhnQ3F6NUc1U2swdEZUMlVuYVVkU19NREt0T052VTJ2dUVHZ19rVlB4MUhSUkVJZjJrazB5WkhBbXltWkdVZEd2YUl3NTh0dTdNT0s0enljRXdwdXF3LXU0dVVTZ2QwLU5kM05NU19nWThnUVp1QVRPeUZaSDZtTkF6aHFtRzd3VlBsUnJNZWF0RXowWm5KYUxCUWNXNDgxenZWS0NkQlVwUjZnYl9aMnB2ZExGME54YjRxM1NkRk5zdU9LaWF6RTZfTmQ1MVpyZ2pJVVNSZ0c0U0E4RzZNT3RnSEZKYmc2VWpwRl9LYThjVDlLaFBXUlA5X3dya1dMQkJUSEdUM2ZIckFDUDBVMzdWZzVMRUtGanR1SFpKbDJsaFNraGpUZ0dPeWZmR2w0c0JmbTRwYVQ5cVlkTy10bERKVVBRd1doelJTZS1xMV9zU3oxRE5WWG92X0NXUjJWeTF2ZWtWTm53VGhvQ1lsenpZN0x1Q0I0Y3VjWkVJdFdMSkNpdHlNV3dmc2M5VVlTekhSWXctUVZURjVUWFNvdHpiNDl2VlBQSkpGZF81cDdYMHN0Y1FHcnlQbDBGYWg4eUM2NzZxMXlBNHdGdkRWRUxaUDEwaU5KeVl2aEh4QWQzTFhDSlpVRXhoOHFVRjdhUHZ6Zmpsd3Nv?oc=5",
+    "source": "新浪财经",
+    "time": "2026-12-22 15:51"
+  },
+  {
+    "title": "中证500ETF嘉实成交额29.39亿元，较上一日全天放量518.42%",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1feHNUM1BVSjF3bmQwNUlIWi1CNm5QSW9VNlByZEQ4RGRqN09OWUttUW45ZExPSmo5WG1ZQ0haN1JONlhxUXVON3pTUmNoZDk4eTRBclZ5RTZFT2hTRWI0RzRB?oc=5",
+    "source": "证券之星",
+    "time": "2026-12-22 15:17"
+  },
+  {
+    "title": "多只宽基ETF现爆量成交 沪深300ETF华泰柏瑞创近11个月天量",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wQzRwYndfRG1IOEJ4dzVPNm5uUEUyR2o5M2xfeEJTX3k3T24wY2xTUUcxcWdrYUdHYUlzMjA5Tmc2WFlJZDNOWndyV1htYzZMb21vLXVyeGYxY0NoeExCYg?oc=5",
+    "source": "东方财富",
+    "time": "2026-12-22 15:16"
+  },
+  {
+    "title": "多只宽基ETF现爆量成交 沪深300ETF华泰柏瑞创近11个月天量",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkOEYyMDRVa1Fkazc2TkpkYVRuM0Y3dlQ4U2VMbjlhZjQxTFpVZGVQbWhBMWlxZHAzaVZPNTZjc1k2TDdYMVFNVlZyTkEtNDZMUTVyM2dxRUUwNDA1aWFFbA?oc=5",
+    "source": "天天基金",
+    "time": "2026-12-22 15:10"
+  },
+  {
+    "title": "宽基ETF 成交为何集体爆量？|沪深300ETF 华泰柏瑞|科创50ETF 易方达|中证500ETF 嘉实",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3T2o4SzRkeG1WaGpVQTdfS3hIZlBJNE5ZeXFheEVTdm9FMzM0SlB3WjRBalZBOTRJV3BNcWJ3SC1wbEdjaTlTS1ZMSVZEaUROLVRhMmswUS1YNFRKWVV5ZWZGVQ?oc=5",
+    "source": "手机新浪网",
+    "time": "2026-12-22 15:10"
+  },
+  {
+    "title": "中证1000ETF富国成交额10.28亿元，创2026年8月20日以来新高",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DZ1JjSmtvdkFVdmNIS3NhSjRKM3ptT3pwN1RRRHVmWkp4cW5fSDcwVUluYzhQZjVxbmF1cG15Q0otV1FpckY3ZkdWMUY5NGhmSzREaGh3Wm0tM3E0UVFzRjZn?oc=5",
+    "source": "证券之星",
+    "time": "2026-12-22 14:52"
+  },
+  {
+    "title": "午后多只宽基ETF显著放量 沪深300ETF华泰柏瑞10分钟成交超20亿",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56V2xyRkNCYVpUaEpnTDdVR2hSQ1k0V2IwNVdLQzNCR3Z2VHNOTTBuVDEzWDNjSGc2NWVldWpYbHhkcmlwZmZVX0NkU25YQS12REhDV1BKVGhicTZXSXZtdg?oc=5",
+    "source": "东方财富",
+    "time": "2026-12-22 14:28"
+  },
+  {
+    "title": "午后多只宽基ETF显著放量 沪深300ETF华泰柏瑞10分钟成交超20亿元",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00NmZCM1BIcjJTOVR3bDRGSTZWRTNnVW1halhiZTM3Vl9HQ002c0dMZjBfYWlJcUZUZzJ3YUVsbHlUSWdNQ055dEtybjRJU1ZmWHFDTzlITVRjZHkxUXNxVWZFd2llSTBjcU1qSlg2cnFnR1VpRmJRZg?oc=5",
+    "source": "新浪财经",
+    "time": "2026-12-22 14:28"
+  },
+  {
+    "title": "午后多只宽基ETF放量",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QdW9YcjRDc1RhTy1JaG1ZLWJQY0pNci1QS0s3ZWx3LWM3dm85Tm5xQk9Hd295SWVhYXBMT0k2aGhrbEQxLUJNbU9mYw?oc=5",
+    "source": "手机新浪网",
+    "time": "2026-12-22 14:19"
+  },
+  {
+    "title": "午后多只宽基ETF放量_股市直击",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zNlBpRnhCWmxjNDF4R2NqTlRqVTdDdTQ1RFU4WTRCWDU4VkVBMUJIVVRjQVZRVmxmUHhOeW9TdG9pVlV6Z1BXTUxRczZLc0czbmFmYU9mU0NOYVk5TndtdnJB?oc=5",
+    "source": "证券之星",
+    "time": "2026-12-22 14:16"
+  },
+  {
+    "title": "午后多只宽基ETF放量",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LOWFWMVpncTRBc3g1Ty1fbWQxVmltazd1bmFfazdQcDhfTW01MTF6MHVVNkFxbERmdTloaG1MQVkyYmtjNFoxaC1IemR6SFZ2cGpn?oc=5",
+    "source": "大河财立方",
+    "time": "2026-12-22 14:16"
+  },
+  {
+    "title": "中证500ETF泰康（515530）涨0.25%，半日成交额38.16万元",
+    "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNMW1XeFFsaWtCTTlkTkpNdWFCaExTQ1BKaGF1THhiS25CSk5jR0lTMjRnUzlDSDItYWNNTndYT2VKOGwyQTlna0pzV1J5QlFzdkt6d0FUYmRTRFVueDBwX0VzOFoyYUxCZUppM1Vnandid3hRUHZWWERYZ29JLWwwam1wS1daSVd4OG5IRm93U1l5T1hiM2ZEZmRaUnhfWlJlSm8zS0FFYmRveEVBemV3WENBLU5CR1BZSkJYSklMejhFZkpCNFozR1lReldoOFBkVzJxRjZ0aElYZ2JKTDVlQzFTd21Xd1hfUnFCMzJLUS1INUJpRlhTbFdzOWZfbTBXTkhNRm5NS2dCQVFGV2V4Xy1OaWdVQXMwV0tVNUQxMUNSdw?oc=5",
+    "source": "新浪财经",
+    "time": "2026-12-22 13:12"
+  },
+  {
+    "title": "突发异动！002366，垂直涨停！两只ETF明显放量",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OLXpPZEd0ZlE4cjhmc0RMU29tdFZzOHVjY3FqaV9LVHcxcWlaMGtUWHhna2NGZlZ2dk1VVnR4cVIxUzlBWUxtTl92RjRKVjB0Rm9CdUY3YXAyTk9qWDZaTEFR?oc=5",
+    "source": "证券之星",
+    "time": "2026-12-22 12:52"
+  },
+  {
+    "title": "中证500ETF中银证券（515190）跌1.01%，半日成交额319.21万元",
+    "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQUDZLSXVhNS0xalJkN2s1T01na0dUSDZseUpyV0R3SlRRM2hsZE84UUVvdjZqUUc2VTlQc1BaTmlENmM4enFneEw5U1pXT3VEOGpjRW9EaFlGT0ZnSENuX1NsUkJjXzNmNUg1SF9QWmVxSy1NQlpTNW4weGZ3OER1YVdFNmtsOFJFalFJTUdKbHB5T09aMlhrLXNuOHdxNWtnQmhpa3BLOG8wb3ZyZnhXRzlmTXpMRFhfV2o0bWJRbzV3ckpOLU15bmJXODZTTGNZbGxvOUxObERIMWRaOU5xb0IzS3Q0aFl6aUxOMkx4dFp5ZjJ3Snp0OUdtYUUzOV80ZjJTZmlPSUE4RkQ5SkJuMzFXWmdTV2pYSHotRmY2V09UbjkyOF9HM3RwLVB4Vmg5Q2tVUXlySmFUcVl2WTMwQTNOcl9aeWJlRXBzVU5DWnV6QnhyYnFpYWkwOXlEWFpUQnJaZE9meVhGcFJmSS1mR0dxZXR5S2s2UjFmeTJZQQ?oc=5",
+    "source": "新浪财经",
+    "time": "2026-12-22 12:43"
+  },
+  {
+    "title": "稳市资金转高频小幅，券商经纪收入为何平滑难增厚",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yV0liZXFwYlVJWnF6MG1UTzV0RzlxdkN2OUhEZEE1MFlyTG1VcjhiNkw3WGRrTjk5aE52bTl2eFJuWXRvQ211VF8yd01LSHJOOWZUUnRFWlBZRzFUZ0R3Sg?oc=5",
+    "source": "同花顺财经",
+    "time": "2026-12-22 12:41"
+  },
+  {
+    "title": "中证500ETF易方达：12月21日融资买入293.28万元，融资融券余额1374.82万元",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMl9fZ0pJdFVKNXF6enZGYXVMMUZkempTMDhzQml3b2JZbkVWbk5tTDg2eWVTaUF2aURaQW9TYWFkRU5TZ1Z3ZnM4MTJ2bGVFYWRpWFZEaGdfS01LVGpCTXpRNFBlWVhXWWF6dmRyUzVIcE1IWWp5VUFJcFZkcGZkY01JQjZtbHlO?oc=5",
+    "source": "搜狐网",
+    "time": "2026-12-22 11:48"
+  },
+  {
+    "title": "稳市资金买中小成长宽基 做市供给能否跟上",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tQTN5ZHVOdUM1aGtJbUQ3Rnl0eXFGc3RENEZMLVhSRVhmdmdpbkhFelB2aThZTnYtN0d1dTJ1NW9SZWhlS1YyTzhMT09CSkUwU3BSajFXZjFHQkNrejVWUQ?oc=5",
+    "source": "同花顺",
+    "time": "2026-12-22 11:41"
+  },
+  {
+    "title": "中证500ETF华泰柏瑞：12月21日融资买入14.58万元，融资融券余额819.69万元",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNjNXejJWU2lBN01pUm1STnhuR0RUZE1IazZVdEhILXBoT3ZJZXUzTXZVaGhBMFZXTmxjOXRvSnBlRXJaQWNpanFBNmJiWGluWkZOejFJWVdHcG1IY1k5REVTWW14XzBRcERlUW5Bdkl2Um9iVmRZMnJGZVNzeFY0azc4RjJ2RU9D?oc=5",
+    "source": "搜狐网",
+    "time": "2026-12-22 11:32"
+  },
+  {
+    "title": "中小盘策略专题：次新股说（2026年第11期）：本批季丰电子、傲拓科技、羲禾科技值得重点跟踪",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wN0dSelVSWi1oSFFIZ2t6NGNpQzJEZnRVUnJWRlUwVTNRX0ViUTdIR0d4bFltcG5zUWg1Q2tTTlJuMGV5R2YxTmhRNDZRVXZTd2dXdk42TnlTQ29BV2xwYmh3?oc=5",
+    "source": "证券之星",
+    "time": "2026-12-22 11:06"
+  },
+  {
+    "title": "12月ETF持续获资金净流入，科创板宽基及半导体主题产品成布局重点",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vU29yRGJhOWpnbElXbE9kY3Zidkt3N2ZBc1I1N05FZUNhWm1xNnAzbWQwUkdTRGZHb2I0b29GaUQ1RkQ3bkRqbEJRdmczYmNvdjJXR2tjeV9QRW1uRnhSOURQRXFzdmVnUE8tbnVnUUFWVkRUR0RNdg?oc=5",
+    "source": "新浪财经",
+    "time": "2026-12-22 10:51"
+  },
+  {
+    "title": "分红即将派现登记！嘉实宽基ETF持续助力“长钱长投”",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1kTUI2SzNlTUQ5UTNJWWJzZjNkSGFmeFAwbk11QkttQjZ5dnI1ZTEtYXhXQ3JqdGdnZXJ6RnR5MjhNRFVuYXlGOQ?oc=5",
+    "source": "财联社",
+    "time": "2026-12-22 10:28"
+  },
+  {
+    "title": "ETF规模速报 | 中证500ETF南方净流入超35亿元，公司债ETF易方达净流出超10亿元",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWZnVOUmNJM2VYaDJyNVBPdGRieEJMeVM5SDFtUjVESV9ZWV9OT0M2T2NtbUJuMXVDQ055Q0p2eFRkTnIyek1wbVhKVjBYUndLM0xWdnpxSHNEV2hycnY2R0s0UDNUUQ?oc=5",
+    "source": "每日经济新闻",
+    "time": "2026-12-22 09:27"
+  },
+  {
+    "title": "12月21日中证1000ETF汇添富基金份额增加600万份，重仓股剑桥科技、风华高科、云南锗业_基金提醒_雷达",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9WWDBjc3RQQ1ZoNllNNi03TjRUR1dGQmowcW55OUtCYlgwQndob1NremVwelFyMEpGUlUyM3dSX29fd2EzT2NLUmFWRXI4aUxiQks5WW56ZXJZV3lMVDB1Nmhn?oc=5",
+    "source": "证券之星",
+    "time": "2026-12-22 06:48"
+  },
+  {
+    "title": "12月21日中证1000ETF广发基金份额增加1.4亿份，重仓股剑桥科技、风华高科、云南锗业_基金提醒_雷达",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PbnVjMDd6NXo0R3FvLVlGc0ZlQlY0a29rN2xWRy1PVlN1RnVvYWtqQWNVUDhMT19LdGk4NEoxd1FUZ1o0dkFuVzlYUWpvWENQQVdWOVdOTnd5MTlOQmJfZzlB?oc=5",
+    "source": "证券之星",
+    "time": "2026-12-22 06:48"
+  },
+  {
+    "title": "中证1000ETF汇添富（560110）涨2.58%，半日成交额2028.68万元",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbmtMU0FrZWtiV2t4eUJZeHZqYzNrbjdyWXpBUGI4cG80MDNDNWg1Ny1kd29KenVVZHdhVGtNTVRub2xvOFRCQlBLeC1LQTVRZXdOQ2VNVTRfVWxNOXIteFViUDNTV012dXJWNS1ObzIzc05VSFM4RzVPMzIwQU5zRUtNSVJKd0JnOGhJck1iRW8tY1ItZU9RZDlmNEMtbVllNmNLaGVIYWowbENhS2c?oc=5",
+    "source": "新浪财经_金融信息服务商",
+    "time": "2026-12-22 06:25"
+  },
+  {
+    "title": "【ETF观察】12月21日宽基指数ETF净流入169.71亿元",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05SDBGRUVjNy00ZzZXOWdKTEhHZzM0dHBkS2thU0wxMzF5UkZCNzZpUGIxbk5xeEsxZnJNeTdYejlLZ2swYlEtNk5zN2taNzJ5N2dEVFJOcnJXWFd0TXpzcXBB?oc=5",
+    "source": "证券之星",
+    "time": "2026-12-22 06:13"
+  },
+  {
+    "title": "ETF风向标|港股红利ETF涨2%，信息安全ETF、恒生生物科技ETF、港股通创新药ETF和港股创新药ETF近20日涨幅居前，沪深300ETF、科创50ETF、中证1000ETF、科创半导体ETF和科创债ETF近5日“吸金”居前",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE12WmRBYU5EM2gtdF9nZmRfSkYzV1V5WTFEZkdTbE5hRWRGZ0JVdW1DcmtVbkhNUFk3RmV4S1ZNa0tKSVVxcGNxWFFMdw?oc=5",
+    "source": "格隆汇",
+    "time": "2026-12-22 01:18"
+  },
+  {
+    "title": "最新披露！8月A股新开户239.73万户",
+    "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPeUtkaE1wRjFoZWlneWtBVGNkRmJWRzBvVGEtT0tsUGlZNG9HR1UyWWVsZktwSmN1cVZoVnpRc0lObWdVd3RZZDJRTHh5dUxVSk5ZdXkwWmdLWWlRYWdPSnNibWxTVmZ4RjgwSGRFTFRpLThSYjNIamVUSFlmbXdJOVZ6SWNvUmhiQTdoOWJTM0NQeEJzMVVjbElQY1ZCaFRId2NKbExvY1pmMlBydlNoNXJ0aTJOUzNfXzRyU1h6QjFXM0VKTGtfajJwUUc1T0pzS2lxeHJBelhaTmZZLUhaMXk2elJwdHIwUkNZa2dCWERuNUhlNmtTVktRX1FwTnV5alIweW1VYUlTenliMHV1ZmlFNmxDeTI5dHQ1TW5hRlBpT3NkUmxDaUc5MC1fNTlUTmlsZS1WQmlfRVh4eXFfeV9WT3k0QzV4SXROTmFSMFdpUm8zUzM4U09rSW9oUmMxOGNyb3ZOQjJWZw?oc=5",
+    "source": "新浪财经_金融信息服务商",
+    "time": "2026-12-21 23:48"
+  },
+  {
+    "title": "尾盘2只宽基ETF显著放量 创业板ETF易方达（159915）15分钟成交超45亿",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vQzZISG5jd0IzRzZVZnhDQlE0Q005VDl5TFBON1pabkdPcTJra1BveW4tTzNvVWVpM1RERzQzQnBBM1hOR21uX1FMTnBDbU9mWTk1aVdFbVNreFJnLVBHOQ?oc=5",
+    "source": "东方财富",
+    "time": "2026-12-21 23:39"
+  },
+  {
+    "title": "中证1000ETF易方达（159633）涨2.54%，半日成交额5.44亿元",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMFdxbE9FOTJSN1dJdUpoaDBWUUl6X0dnRG40QUgwMld0VEFqbjZHbTBSMm55a0dINk8wdTktbmxGZnBLWmFwekpId2RnSUxzOHh6ODd3UmpXUXRoZFNPbFh3LUtrQmRucjItUzNzbUVuMVZmLVowRVZzR1pOLWp4cFg1dV9ObjFvQzhIdEhWZ1U0ZkJiRWVIVmVYWDFhVXkwWTdzUEVQSXoyM3R5VHpOeER2S2NNUVhySUV0Ymo4Q1BwNHBHdjlJNzUwTlYyUGZhUHNSemFvdEIxTkNpTFZFXzFR?oc=5",
+    "source": "新浪财经_金融信息服务商",
+    "time": "2026-12-21 21:59"
+  },
+  {
+    "title": "晕了晕了！近1900亿资金进场抄底宽基ETF，而行业主题ETF却遭遇资金抛售",
+    "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPMWx1eDFzZ2dZVDYxSFU2OVRDb1VnSHdzYi1vRk9DcUpTNFJzSGRkNmx4Z085Qzk2c0VaeDROaUppeGtsX3hDRVM3dVA3ZGJHcVNRNEhxMjRoSjg3YVVZZDlhZW1sRDdrRVlGM055ZldNTl9VX3J4MEVNNW43UUtlMndLU1pWcjltV0tNY1pqZXBYVzc3cFRTNVRTZThtRjBoSVRnM290RDlyNmkyVk5EOEViNGlpajAybVplZ3M4X3lnaWN5a2FOM3ZoRVlZcWowMmM2T3lUZjBtak94OTBPLVlyRVQ1R1dobmMyUnBWbEhfZjA3WVo3Z01OZ0RUSjU5Um5FMDFDVElNZVpTb0JZNUhINm1FTjYtSWFKRVByODhDaHUtRXdEMFJnMUkwTk5rZjljb2RnekhLVnB4NTgwQlpTTnFPdEZyeGxhbXZtN2RnZEE2QklFR3F6QlMyUGJSZGQ4?oc=5",
+    "source": "新浪财经_金融信息服务商",
+    "time": "2026-12-21 21:14"
+  },
+  {
+    "title": "中证500现金流ETF华夏（560120）涨0.25%，半日成交额935.07万元",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTmJnUWVQZnlkUmJGN0NCQ0tlZmFqSzJVMmNILVJhY2NyOEF6S2J0RTZrMkoydExvbmlfNE1wc1lFclRGZUpQVWJKamRYMVVKUS1hSzB5cDVrTDE2bjVYOEVCb0gzVjdjbEZLYlN2VWQ1S3laRjlIcmpDbVJlTl9QdE9qMjVFV3dNbWZVcDRqVnpFaUMzREFlOFEyODRWRVJfMjdpdENFTXVwVHN2WUE?oc=5",
+    "source": "新浪财经",
+    "time": "2026-12-21 20:18"
+  },
+  {
+    "title": "中证1000ETF富国（159629）涨2.52%，半日成交额6.92亿元",
+    "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxPeWR4aFpjTU1WM2Q1WnNlN3FnOXNqY3gwWlUyV0xCSUoxWkpXUHUxaGxVd0g3b09zSXZ6WmVxcDYxWnNmRy1vaExJeHQ0bmRqdFRieGJFMm5iemRGMlZ5Z09NRE5xVU8zRjViaTlPb1VqM3BmRmx2b3h5TVdNV1BHVmlhS002em01VWhPUWtLdnJHSVFFWlJmdVNXTDVPYzQ4dm1BRDBUY3FWT1lOcnk5U0pqWEtoV0wyS0w0bVFRWVptMzhSWFoxZHQ1SmN2N1UwU0lSZVJPNXpPdWh1OFBha093aHZQWFR4MkZNXzZiYU1lQUFuNHlGSnp0Vjl3VjNkdGJFQkNHakkzbDBFNkFDNzFtRDlrN1JNd1JBXzdkSzVpRlFyMl9uRHVoUXY5ejVZT2pFbVI0eC1kYjNhV0FYeFlyLXI4SDRlWS0tUWJRbUlrZEFfM2ZBb1VhYVNzdmg5ZThkSUdNcDV5aXo0UnNmTmZYWWMtWTdNRFZDcjlNbFRVT3Bad1NQWjM0VnlfQUktdlFRaU1adkxiQWRaTWxRZHZPR1dRQzVrQzdLeWZoWl92cW9SUncxdFcteXUyQ0tmV1FyNG1maHBvcU9GNy1IcXJsLWlPSmNKaEgzbVF4SUp5ZmhXSVY1MXdlbnlJR01KMUg1NlZ4Tkl6OE5vNGxqaXItb0I?oc=5",
+    "source": "新浪财经",
+    "time": "2026-12-21 19:52"
+  },
+  {
+    "title": "多只头部宽基产品规模翻倍",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tYTFvdzV3UXJUeVB6SkFUVkNVOXpaYTRYWVBZMjVUSzhYRXBYNS14ZWZaS1JlME1ZVTJvVFFPRTY3Vjd5U2lWVUtxTmNmYlBFSTdUVnpNMmtOV3VzTnpyU3dwQ3FfUl9BTFVfTnZJYkhBUQ?oc=5",
+    "source": "京报网",
+    "time": "2026-12-21 17:34"
+  },
+  {
+    "title": "【12.21 ETF综述】硬切软上演，软件6.5%领涨全场！机器人与卫星共振，小盘双星齐飞！",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PcXRxX3pzbUp4YmRlLWhMbTdMZnNtdzNpdTVYQTFmdTh6Zk1DY3R5Y2hYZ2ZZVDJOY2N1UHQtQnJhTk0wbC1KQS1Vai1Zd3FhRVFZ?oc=5",
+    "source": "FX168财经",
+    "time": "2026-12-21 17:26"
+  },
+  {
+    "title": "中证500增强ETF易方达（563030）涨1.15%，半日成交额256.94万元",
+    "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxQVmVpNDRoQi1CQW5qT0ZhZTJqZEJyTTd4a2UxQUxKbUtSZ2pmandSczhzWXhqeEZ5VmJEZ1JFLXdJbVRxcXg3am5yMEFNLXNSeFpzWmcwaTVyeDBzdnFoeWhsQkZ4Z2xSQW1XcWdNZTZRLTBZU0NFMUg2OXYtbm5fc2tQWmxRZ1F1RGwyUUVuY1o0aHBEazVZMG12ODhWMmJFUGtIVHRoYjMtbjZXQzZ1OEtEUTNpYW11cEVrMzgzYTBrM1ByMmNKbFJTanNUbEtNR3ZnTER6aFptWVhodXdXaHY0Vk5SSXlwcHlXV2x5OHVuS2tSUWpEVGthNnJjRFJsTTFMeGZ4MjRwRVFJcy1MaDJLQnJBZDNmaC05ZWZzeFVyTUNiWDUxM1pmRzVlcDAxS2QyQXBlYS1QaWtXemNGQVBkd3YwTjRfTTRaZEIxMjZmMks1N1U0M1pMR0ljTmVHUXB2ekZ0TER3ekxDVmp5eWw4WER4VzFIR2xSbl9VclV1LXFXQ1lldHh4TkZselBDMlpoMkhUMXFkZjFwMXRYVlVGSG12N29FRjBNelJwZWY1ZFl2V1YxMzlUdmpyWlhNVDlMSTJBaVNQSjJTZ0tNcG53aVJzZGhVZkFGRjNoRHd5RUE5VjJ6dExhOXRybE9OcXU3TXBoMGVWNlBmRUQ4TEtxQjU?oc=5",
+    "source": "新浪财经",
+    "time": "2026-12-21 17:04"
+  },
+  {
+    "title": "中证500增强ETF华泰柏瑞（561550）开盘涨0.09%，重仓股长川科技涨0.54%，纳芯微涨0.40%",
+    "url": "https://news.google.com/rss/articles/CBMisgRBVV95cUxNdER4MlJvQURwSGxJcUM5bkk1WmtJaTduU2k5OThWdXE4S0dna3BnZlZITFlBUlFnNnFPZ1NwbWRGYnJJUUVuUXlxVVF1UHZSNU5Ga0FaQmdzbFAzZmVCYzBCbi1UOHgyeFpMVTlKOWNsM256WUVwN29qRzVjQWtYUElybDdSNGs4RUlqZ2IybFdUUWJMY0hKeHlEOHFPeHRydmdzdGc2SHI5MHh1NENRcGpaR09wZG1fSHlBbHJLamZDSEFXRUVIclY1dHptcUhwc01XWkpLd1VfOGZINU85UDBackVYRWw2NU9DSi1rRXlyNFlSTGFUUktvTERLUlJwWXhVWUZybEM1Wl9SSld4TS1JWmhOQm1IMlVHTEotUHl4LWNiVzFWS3ZsZzVKY1JabXdjbGFHanFfSVdvaTJ2RG41eVlTX1I3LUJ2clhVN2tXZmRuaDc4b2VacVQwUFVxTUtLdjBlZGJib2NsdHZDSVNzc25FQ1lVcmt1QWNFcXd5djE2U2F6dDI5QUt5TjBjOE54RlFXTzVwV1BnZmNLcDB2WE0wM1preFJrenFxdTE4RXdlcURZR1BvaW14WVU1RUEzT2MxVjRqTG5sXzM3NVV4WTJxNG5WY3loQVZiaFQ2SHprRWx5bDZENDQtYTZmWWt5S1VDOGlSYUE4Y0RhcjVrNTdkUFEydmtocEtuU2ZrSm5QMFdrUWZxODlCODdyTGpzWGJIQmFMdlBrZTVrdGdn?oc=5",
+    "source": "新浪财经",
+    "time": "2026-12-21 16:24"
+  },
+  {
+    "title": "ETF风向标|AI安全板块全天领跑，软件ETF涨7%，计算机ETF、和金融科技ETF涨超6%，沪深300ETF、科创50ETF、中证1000ETF、科创半导体ETF和科创债ETF上周“吸金”居前",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wbUVWeGVISlBYUFZ6QzhfTnozWlJrRDZ1MFk4S0FDZUlTeTJHVGU5cXpFa2hVNE9paXFNM0JJMEY0Wms3ZmVHS1BYblFLQ0tiREN2cTVVWHlrMFlWMTRUUGk0ekpPNjc4S0E?oc=5",
+    "source": "TradingView",
+    "time": "2026-12-21 15:51"
+  },
+  {
+    "title": "ETF资金流向观察|沪深300ETF、科创50ETF、中证1000ETF、科创半导体ETF和科创债ETF近5日“吸金”居前",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNclIyY3RzUkVwbENiMlgxNzY5QVFNYnYxYTUtZU5aTXptT2ppbDduZmpNUHFfTURBUE43X2pUVmxnbzJTZTZ5czBRVkkxZENpMzNyN3ZKcmROY2ZKNk4xWVlMbEo4Q0FDS1ExVmdlUFZhVG1pQkVYeWU5QkpadkF5Rw?oc=5",
+    "source": "新浪财经",
+    "time": "2026-12-21 15:35"
+  },
+  {
+    "title": "南向资金扎堆港股宽基ETF，跨境海外主题ETF承压",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3QlJZRWNfN0UxaHNGS3drWjVDNkItbms1ZjZxa3pQWmROdk9OZDVPeUNLU0U2aEo1ZkhRWDRlb0dPREFjcnl2aEtCR0FvLWM5VFdOcV9jN2FhRWtIc1RRU3FpUjgyUlI1dnpZd2NZT05pd1RHWGMwWUZ3?oc=5",
+    "source": "中国基金报",
+    "time": "2026-12-21 15:18"
+  },
+  {
+    "title": "“国家队”大买ETF！7家半导体公司被举牌！",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVVBoOVoxRmhJVGFJNVphNFNmQzNhYkFFNDcwZDFMSldBZEphenlGWXRvTUp3ZzZLSVJGYnMwQXo3dG54Z0R6QU9GMm1xa1N0RG1OTFNScHdTQXdud2V6d1VVQ3JkSTY3ZVc4U0JJWVdZeDh4VTVfQ0lTckZvanNoOVVTTUVjMmRq?oc=5",
+    "source": "搜狐网",
+    "time": "2026-12-21 15:05"
+  },
+  {
+    "title": "中证500ETF鹏华(159982)标的指数涨超1.4%，政策产业共振，机器人、网络安全、软件方向集体拉升",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa2pmbkM4b1hYSUxRcTlla1A2cEFpRmNmZC1LMm9pem5oeDhRdGpGcVFIRy1HVVdqQmw4cms2SXJYV0RZZlppSG15WFBpYUxfUHVEY28tQkJNdUptWkkwZG13Qjh2bFI4VG5QU2FNel9YUkJuZHdWeXF1UTF0Nk9IajVUUVVtekp0Q1pkSktiQ0dpMkhyR01jbzBXS0FYdVJBU3VN?oc=5",
+    "source": "AAstocks",
+    "time": "2026-12-21 13:24"
+  },
+  {
+    "title": "中证500ETF南方：12月18日融资买入2.97亿元，融资融券余额26.52亿元",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd3NBajB4a3ZzMUVmUjdWTFdTTGY5em5PTUZfMDl1Mk9DdW9YSlJ0LXRpdDRUUXhNaTFMNEdKa0k0cDNuMXlWNmhiRkVvUk9Tc19wcWx3YTVlWVpfbHNoLWRrblBtcXNDcGZLOFhwaDliWWw5ci1VMC11MExORWlUTlloRTh4NEla?oc=5",
+    "source": "搜狐网",
+    "time": "2026-12-21 12:56"
+  },
+  {
+    "title": "中证1000ETF富国(159629)连续4天净流入",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUzdkcm1CaUpPSVlhTVNHTGZpSVYzSHVWbFhHRExEMzJIM0JaNWhGRGFMNGFtcTJjcVV2RC1wYVBLVTBma2dVZExWNWcyY1g5SHljTFN5bXRLdXBucWdad1hxclkxaC1lZU52TjJtUzIyWGMxZUozQi1tU3d2VFhmWDdtUGwwRlQ3MEVndjhJbU53QmM?oc=5",
+    "source": "新浪财经_金融信息服务商",
+    "time": "2026-12-21 11:02"
+  },
+  {
+    "title": "资金榜丨居同类基金首位！中证1000ETF富国（159629）净流入2602.0万元",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10Zk9GaENtTFYxX20yaHg4ZmxaMGVhTl9HUEZidXpOWERyazFlR0ZLYmdVbGxUMUVXQUFheGV4d09ldDBpM0xrY3UtTGNKT2luaUc3NHVn?oc=5",
+    "source": "QQ News",
+    "time": "2026-12-21 09:49"
+  },
+  {
+    "title": "多只宽基ETF放量回升",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GdVZ1enh2cTdDSks0VUZQYk5qLS1Gc3VjUEVMYjl4YmFPZWh4VHRla1Vtd2REemFKaTBuM01uaUhfdzFlc1RrVmRaUmE1TFk?oc=5",
+    "source": "搜狐网",
+    "time": "2026-12-21 09:33"
+  },
+  {
+    "title": "ETF规模速报 | 沪深300ETF华泰柏瑞净流入超112亿元，中证500ETF南方净流出超11亿元",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lb0NOb0hTWjVHRmwzV2JpQ2h4UUJBVlJaQ21LbklwWGIxMnhTNE14WXlVVlVOOG4ySGdOS0h1c3Q4RjFmaTF3RVRPU25nSWR1aGZDQ3hNdlB6c3J2NHBUR3R4c3dUUQ?oc=5",
+    "source": "每日经济新闻",
+    "time": "2026-12-21 09:21"
+  },
+  {
+    "title": "量化私募集体遭遇“压力测试”，最大回撤超40%，哪些产品还能谈超额？",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5WZjJfamhkX2RmUmNHY3dnTGJZbkprT1NROU4tNU5TTFh2cEtsT3JsZHJwUEZmN2h4cFRCRWY1TFJNb3dDVjgySg?oc=5",
+    "source": "财联社",
+    "time": "2026-12-21 08:56"
+  },
+  {
     "title": "剑桥科技调整苏州鼎芯并购方案 延长业绩考核期并下调固定对价",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yUlBGcmhpMzVvX0I1QVo0bnctWUROVkFiSy1rQUZQNEhMM0pSVlhuaVc2WllYY3BFMDFOMDh2M1J5TDViZ2lpaE8xRG5qY29wWDNUUTF2bXMyd3Mwak5uVGxwMA?oc=5",
     "source": "东方财富",
     "time": "2026-12-21 02:15"
+  },
+  {
+    "title": "小盘风格表现占优，中证1000指数上涨1.4%、多只成分股“10CM”涨停，中证1000ETF易方达（159633）聚焦专精特新标的",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vbWxJVTg0RGNmRUl4YmZMSmcwLTg3RUhaTlJ4aHJQREZIMU12REtfZkJpLVpLQm9iNXpiTlFzS2Zqd3EwYXozNnlyTFFSa1JLVUxMcUdLdmpEVmZZZzNoTg?oc=5",
+    "source": "东方财富",
+    "time": "2026-12-21 01:50"
   },
   {
     "title": "投资组合中，蓝筹值得配置吗？会带来什么效果？",
@@ -18,16 +426,28 @@
     "time": "2026-12-20 20:25"
   },
   {
-    "title": "稳市力度空前！18只主要宽基ETF净申购超7000亿，A股为啥还不涨？",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMnZKaDRpbHBQTDRBUDJBZUtqRUtZOUVEdzRGU3NXb3ozdFZwYkNSYjh3RDZKaTF1M3hiOGs2YTlpUXRBd2oxbVNCeHNqbHRpejlwOFpPQXdKQU9lckRRZ0Vwa2V3WFpJRlVJN2IwM2R3cDV6NzFvcjU4aTRYcllnVnRB?oc=5",
-    "source": "新浪网",
-    "time": "2026-12-20 19:02"
+    "title": "宽基ETF净流入破万亿，国家队都在买哪些ETF",
+    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQVGlOQWtMQzZMVmFWN2VzRVY0cXY2U0x5SzMzbmR6aENoYW9VWHhEbF9zS3FnakwzN0lWelBnaTVFcGRfNkFmUzJiTjVLT2JlQXc4cDdQdm5qejBlNTNJSjlHdTY3YWxpMkQ5MUg1RkZ0VzNuZWNwMEctNjQ5UzlUc3RxZ2tROEg4UTdGZlNETTBfRGEtbS14dGlVSi1xTjQtNUF6dDViMTMtVnZzYzBnM1dfdGtJZE1YTERQazNDQ2VZdWgwUEpnUTFYSnBHdzZuQnlTSWZMSUdqUXZOX0xMQ2hXZWxNc1RWZGxSYlRpX3Exb01sc0tsd1IwSFpVVmRZN3FTM0lYVVNCSEltQnJ4VjFfaGs5eEY5Wmc?oc=5",
+    "source": "财富号",
+    "time": "2026-12-20 19:27"
   },
   {
-    "title": "宽基etf #宽基etf #资金动向 #认知提升 #指数基金 #猫姐养基大户",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd2FQV3JiMkl4WllpY3hIejdkVGxGd0JfM3dEejhrcXJ0ekxCa3FNYjdSOF91clNkbmxaVUtUaS10OWFDQlMwYUJjSkpkelRubHpaLWpGSnBST2tKa2pwZ01ERFBKR0VsV19RTGdUdGNoTDkxaWZIdGNadUtOLWpWaU8wS195c3VvVTFqZw?oc=5",
-    "source": "新浪财经",
-    "time": "2026-12-20 10:27"
+    "title": "3万亿量化资金敦刻尔克时刻：市场避险下的流动性大撤退与投资机遇解析",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZejNwLWw2cXpTX0NxaGF1R3NKRklvLV9PMllfb3lZVWpZVmF0LXRmbkQzZ1lySUUxLURJUWs4eVZvUzREckxJOWVqYV9GRzQzMDc0?oc=5",
+    "source": "36Kr",
+    "time": "2026-12-20 19:10"
+  },
+  {
+    "title": "最近很多朋友咨询我量化私募的投资和选择，我从个人组合的角度来谈一下为何量化私募我只会选择CTA混合策略",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3ZWw5cnBlYkdXUFhoSG82bFdUM18xR1pjckJPaHZhOU92N1Njcnp5OW91SHFCZHZTRkRvb1dpUTVQOWRqcTNaWGtBZ2V2T3dWakNhenpn?oc=5",
+    "source": "雪球",
+    "time": "2026-12-20 17:27"
+  },
+  {
+    "title": "稳市资金买宽基7485亿 两融却缩水两成",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YR3c3T08tbzNpT04tTVFZUmZHTVMtY3ZCV2xmaG41MmExSFc3SllXbU1PWk1DTTNuN2tXQWhubVdiYzluYjdhRXl4a01rUU85dkpXaG5BalpnNWdHQnE4TQ?oc=5",
+    "source": "同花顺",
+    "time": "2026-12-20 13:07"
   },
   {
     "title": "稳市资金买宽基 两融余额却缩水八千亿",
@@ -36,10 +456,22 @@
     "time": "2026-12-20 09:51"
   },
   {
+    "title": "稳市力度空前！18只主要宽基ETF净申购超7000亿，A股为啥还不涨？",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuZ3RtcjVORU42Qk5QNWVYVVdwZDFZcFpHc3hrS1huMHZpQ1pxS083bnB2LW9CZFdDUG9Tcml1aUM0NTd6c21TbkNET0FMeUpRd2doUVYyTXhyb2lPSnIxTkZHejRtdVpwb09R?oc=5",
+    "source": "财富号",
+    "time": "2026-12-20 09:05"
+  },
+  {
     "title": "宽基指数ETF吸金近9000亿元 科技类ETF资金呈现结构性集中加仓",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PX0tjZ0ZBUUpnQTZnWnhSdkc2MjJSR0tHdGEyQkxsM215SDVoQlljdUl5MUVQdXh4OGxnVGZBWjUtcnRHSWRrOWZWTFJwRUZnMXZnUzFRQVFqQ3NJWURFMw?oc=5",
     "source": "东方财富",
     "time": "2026-12-20 05:28"
+  },
+  {
+    "title": "持续抄底！540亿“扫货”A股",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DY3NNRFI5a3Nwa19Yc2RmTzFUMGRCWDBsOTFyOHRBNm0wdHM4V01kUklZT2tSZk5oRzhPNUJXVldFbHhaM1Y5S0pNV3otNXowUnZoRWtTb0FWT0tkWVJXYg?oc=5",
+    "source": "东方财富",
+    "time": "2026-12-20 04:22"
   },
   {
     "title": "多只宽基ETF显著放量成交",
@@ -48,10 +480,10 @@
     "time": "2026-12-19 18:27"
   },
   {
-    "title": "【ETF观察】12月18日宽基指数ETF净流入127.42亿元",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQUdfZHgzSnc1WDJlWjJWczNTSVhRTl9ZbHhBY1k4SzVvVEhHb2pYX0JtSURIdkZVYTNTVGpUekJHcmw4MkgyNGNtVjRvbXZFSmtBVlVHNmtsS3UyRGJQMEtqYzNUMkV5T2d6bnZaQ2VEZjNzTE42RHBNb0stTDBXenUwa2lxdC1U?oc=5",
-    "source": "Sohu",
-    "time": "2026-12-19 06:14"
+    "title": "关注这一板块指数未来一两周突破方向，阶段机会可否呈现",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MendmZ1MwMzhiVEdpek9xQlJqekFtNmhCU2ZPWFRta1JrRS1NcTFpOUpxZGZjNlhJUHpDdVh1d2RtTTFULUlIT3dxLWRZa2p0UVhiNWJjdVVoNFJoRjc0WWhlRjNTbnNtS0Jj?oc=5",
+    "source": "财富号",
+    "time": "2026-12-19 11:02"
   },
   {
     "title": "中证500ETF天弘 (159820): 天弘基金管理有限公司关于旗下基金关联交易事项",
@@ -72,14 +504,8 @@
     "time": "2026-12-19 00:00"
   },
   {
-    "title": "尾盘放量，资金进场",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBza2lVeFMxQmRGQ0lxeVJBTFpFZF9iUk1DZmJuV1NJejdycUZPeHRYN0xTYy12dUFJZE1GYXF0WkJWX1BxbUstbllNdjZROXVXOFA4MmVB?oc=5",
-    "source": "Sohu",
-    "time": "2026-12-18 20:59"
-  },
-  {
     "title": "ETF举牌公告频现，稳市资金正从“宽基托底”向“中小成长增配”延伸",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00Y2dOTklyTjl0bGU0VGNteFZHZjdza3FoX2tueTVGWkNWVlpvTkNoM2tXUV9aV1RNWXdIV2FPUkVQclFqd3VnV3M0cUdHM2N0ZVE?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3TmJnOEJwcUZONU5SeWI0eXQ4TkNoWWZLUTlUMFc3THZLSlFfTDFuSUV3Q3BKdFVwQXU5bkl5aXlHdUlrR29EZFNVQ0NJbDNBaDJNaFNHdw?oc=5",
     "source": "大河财立方",
     "time": "2026-12-18 20:30"
   },
@@ -102,12 +528,6 @@
     "time": "2026-12-18 18:15"
   },
   {
-    "title": "财中ETF风向标｜近5日主力资金净流入2.00亿元，中证1000ETF南方(512100)连续4日获净流入",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNeW4wSkhoSzJjT2gtVlctcHBGVFpQQXRaTnBTV0NxdTAwZDQzN1RwV3ZYS1NkWDhrSE1SYzdNU19vM0VxYXIwVFlaWTg5TnZwdHRQeHozdlBaTFllZ2hjNXZscVc?oc=5",
-    "source": "财中社",
-    "time": "2026-12-18 18:04"
-  },
-  {
     "title": "多只宽基ETF午后放量|科创50etf|格隆汇|格隆|易方达|华夏",
     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNdGJGeWY1WDIyXzBDWXNveVFRZ0pzd1pkdjgzZVo5azFkLW9SSDY0WWRoOTl6cExkUGVaRWgyY2ZLTjZIZURfbXotUm9Zb19VMjNHSThyc0NPcmNFbm16cGl3YmZ1Q3VYcURnMU11eFlEU2ZVVjZEZlBlUUdFZlJoTXY0SkppLWpDNU5uMk1oa1FDbS1lLVJ4ZS1rc0x0X3Z0Tll1RG5hWEVpQVRtQVpjSEtvcnYzUkl3NllFamF3LWYtUzJBSWJTTldwT2RGQVBnX1ljejUxQ21ocW4xbkJuNi1ZWTF2c2MxX3NfZkhYZ21qNW5NLUpzeU9zX0o?oc=5",
     "source": "新浪财经",
@@ -120,10 +540,10 @@
     "time": "2026-12-18 17:12"
   },
   {
-    "title": "【12.18 ETF综述】老登狂欢，红利质量领涨！小盘双星，再迎抄底资金！",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84c0VMc2hPdGI0R0dVS2p4UGotc2RVWkV2RUsyLTdlUWtlZ2VsdzN2dnkybDZzVTQ2WVg4dC0tNUpfZXJlTWxZZk9aeG0zakVNenlIUC1pQS0?oc=5",
-    "source": "界面新闻",
-    "time": "2026-12-18 17:03"
+    "title": "8只中证小盘500指数ETF成交额环比增超100%",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Uemc4V3hieTJTbGZmSzdSbG56Z283dUZNVHNWci1VTTFqZEJsVktOSndPdGlHTmQzNTFBUWZmdm9FSVltbXhGei0zSHRwM0lKMEpLN1RibHBMUVF0TDU0ZkFn?oc=5",
+    "source": "证券之星",
+    "time": "2026-12-18 17:11"
   },
   {
     "title": "ETF资金流向观察|科创50ETF、沪深300ETF、创业板ETF、中证1000ETF和中证500ETF近20日“吸金”居前",
@@ -136,18 +556,6 @@
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LdGtkV0Z1ZmpGekVFbmFtbVU2RGVuMW5VNWtaSG5NWjh4dDRCaHpGTDVoallnVnFYZFRBdUJleHZXRkJnSGd2UEIwYkhjYmZULWRaUl9JOFN4YVVDMGUxMk5Wem1QZlVVZFE?oc=5",
     "source": "TradingView",
     "time": "2026-12-18 16:40"
-  },
-  {
-    "title": "ETF资金流向观察|科创50ETF、中证1000ETF、创业板ETF、沪深300ETF和科创半导体ETF近5日“吸金”居前",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbXNUNC1hNE1jdU1QVlFXaUh6dWhfSzN0RTF6cEhRWTZUZ3k3Vm5xYTVELVlPZHAxRE9wa1ZsUUFoSS03YkhFaHUza0g3QXNzck13QjBabnNjaDEtS2dzRkxmS0phNHdCMl9nTFltbnZSdHcyVVpXXzZMUVo0M0Vxaw?oc=5",
-    "source": "新浪财经",
-    "time": "2026-12-18 16:40"
-  },
-  {
-    "title": "多只宽基ETF尾盘再度放量",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02QzI0UUNBRkdZTUZkSlFjeDJEb0pXd2lGd1lQUGJpYWN2TVJpVmNScE1sMkV1eU01SEZMWEtMeFhYalhLUzRhaUZpTU15WV9wdm9GYXdhN1VDdGtyZnZoVjJscTRsSklhMzc1Tmo5OGo?oc=5",
-    "source": "新浪新闻_手机新浪网",
-    "time": "2026-12-18 16:33"
   },
   {
     "title": "中证500ETF中银证券（515190）收盘价报1.37元，单日下跌0.87%，重仓股光迅科技领跌，跌幅达4.42%",
@@ -180,423 +588,15 @@
     "time": "2026-12-18 15:53"
   },
   {
-    "title": "多只宽基ETF尾盘再度放量",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WZlhhTGpuMVlzVWkwNjltUW1MQkVpWU56MFFuZi1iZ3hNSlJWOG40bzdLaTlPSnB5dHpvWExFZVQwbEtGNzlIdk5vYW9oTmZLMWxiYzBSTDRXSTJCd1lhRG53alk?oc=5",
-    "source": "新京报",
-    "time": "2026-12-18 15:50"
+    "title": "尾盘超百亿资金涌入！部分宽基ETF成交放大",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5waks2c3g3aENxYVhxZE85TU9YeExjRzZ1cDVpOUtjaWl2WTY1ZGREbldSekRkMUFMeU84QVdqVG9LTVp1aUJXTHpJN29lbmVhbENZck1HS3NheFEzdDhQa2R5eWZGTTJwcWp4ajVzYktHQTBadVFwTw?oc=5",
+    "source": "新浪财经",
+    "time": "2026-12-18 15:53"
   },
   {
     "title": "部分宽基ETF，尾盘放量",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44dmExa3JGU0owRDgyVGJudDJ1eHhxRjlXNUJBYXBKRVhQdllUOEhTcjlqaHNxajVvajJaelEtZ3BVVGNNeUdOaWZvejdlRkkwR1J2bXBTQU5tOTR2bDBmT0RCenpCZlM4enhBLV91SFBwUDJZUi1uYg?oc=5",
     "source": "新浪财经",
     "time": "2026-12-18 15:48"
-  },
-  {
-    "title": "临近尾盘部分宽基ETF再度放量 沪深300ETF华泰柏瑞15分钟成交超40亿",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92S2ZyQnN1RGRoQUJHaFk0QmpOX3ljS3FUWnRkNzFZZUVRSVZvRG5LUUZnRlNQenkzbWN3RDB2dVg1TUx5TFI3THZ4a2dNZ3BZUTNmSkpKelVBSlhtdFpKZHVBb1dZZ2RMZlItU2dIaHFJSkp6YXd4WA?oc=5",
-    "source": "新浪财经",
-    "time": "2026-12-18 15:48"
-  },
-  {
-    "title": "临近尾盘部分宽基ETF再度放量 沪深300ETF华泰柏瑞15分钟成交超40亿",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONFdqaVBjQnFNNUdsUXdJZjR6UGxQcE1fU2ZOblAxc0s2bnpnR1Q4VzhLN0pfbEprQm5mRWFfQ3lCSllpX1ptem94cFhGTXV1eGVUaGM1SDJONGVfaFU2R2Q4UE9aVVQzMkU1TUdtaHk4TElPUk1ISGJmOW9uSlo0MVAyZ1pCSC1NOHItdw?oc=5",
-    "source": "21财经",
-    "time": "2026-12-18 15:42"
-  },
-  {
-    "title": "部分宽基ETF，尾盘放量",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVEdPRndQWU1KTWVMWHhoalAxSXdLckNRSTR6X1lmbVNCRzhxeGhqY0RoSTBjSUxaU0d0d0hwbEU5TWpiUURPWGZ0NkpsQ0FuRlB3MHB1WjlwckROTmVIeENSZ3p3aVA1MWlaUjczOWRwUW1sTnNWOGQtU21vZl9JWFZLd0M4TVcwNHk0dQ?oc=5",
-    "source": "21财经",
-    "time": "2026-12-18 15:17"
-  },
-  {
-    "title": "单日成交额翻倍，部分宽基ETF尾盘拉爆了",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWXFVakJjQTFkOTI5VGJLN1Z2STA0eWpyTjgzVnBEWVIwU0FRR25UT3VDdzdXTVdBcExoZFgzRzJiQWZjN0pvWTUxaVBucEtzaTk1Q3hxQW5lRkVza3lURXUxTWhHNjNZNzA2cWxpV056S2JLMEFWMG1xREJhMEtHWlNZcWROZw?oc=5",
-    "source": "大河财立方",
-    "time": "2026-12-18 15:16"
-  },
-  {
-    "title": "单日成交额翻倍，部分宽基ETF尾盘拉爆了",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZmMzcUpZaUNHc1hZVEVxUmktamJGd0hTNkU5ZkhMMGM3TGJNR0RISlVaTFh2UTNOSkJZQWpXRFQzNy1qdGYwN0U0T19LMEctcjR2XzBPQ3BwQmFIdjkwVEQ5bWNSZExCMmxhNWlzNUs4ZE9vRkFrbGJpeEcwd084Q0N6WGVhTUJVU0NNbA?oc=5",
-    "source": "Sohu",
-    "time": "2026-12-18 15:16"
-  },
-  {
-    "title": "临近尾盘部分宽基ETF再度放量 沪深300ETF华泰柏瑞15分钟成交超40亿",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jaWNESEQzeUxWTGZtM0YwWEZjd2VNNzU3LW1zOC14ZUE1UHRGM2NuNDFsZFZPUlczbGx1SXdBRFdLRkY5T19hRC05enMzLTA1b3gzd1pXZTBWalZkQnZmakR4NA?oc=5",
-    "source": "东方财富",
-    "time": "2026-12-18 15:10"
-  },
-  {
-    "title": "临近尾盘多只宽基ETF放量科创50ETF华夏成交60亿元_公司新闻_财经",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DdUFXMWYwSWdnc2l5cUZLNFRRSVo2NzRnam5rZGNaY2ZCbFJGMnhoLUEtNVNPWGpVNWhkT3ZiRDhFQnQ3cXdlMnJQNlBYeEtod1lQOVJTZGIyUlJLWnplYQ?oc=5",
-    "source": "证券之星",
-    "time": "2026-12-18 15:09"
-  },
-  {
-    "title": "临近尾盘部分宽基ETF再度放量",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NRjZ3NGJremJoREo5MEJ1MG95UFU4Q2V3Tk1vUEhENVRuamYzTkE4dVBVWmtpcl92RVpWSUhaRW5kSXJhMUpCRzBjVEVmVXZESWVJ?oc=5",
-    "source": "大河财立方",
-    "time": "2026-12-18 14:56"
-  },
-  {
-    "title": "多只宽基ETF尾盘再度放量_股市直击",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKVFhsS0JhVmFsZ2tiNUdHQ0NoSnY4bTROYlNVZDB1dmlCWFh0bFg5dGJXME15RHplazFTSXNlSmFOMmVzd2VGS1ZDd0xwQVFUTURGMXJmMV9JNXRqeHA4OUdR?oc=5",
-    "source": "证券之星",
-    "time": "2026-12-18 14:46"
-  },
-  {
-    "title": "单日成交额翻倍，部分宽基ETF尾盘拉爆了",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zNlVmSEg5alpTQm5OaER4R0dWRHZLc1pMRVdkcjFjQXA0RTdmWm1hTWtmdDdxSXJuaEJkcDg0VkZEeFVxaW9CaTMyY3J5dEFZX1pzSDV4elp2bkduQVFnLU1VN3BXTHprZ1VndTRfR3VXWHJv?oc=5",
-    "source": "大河财立方",
-    "time": "2026-12-18 14:36"
-  },
-  {
-    "title": "宽基ETF放量科创50ETF易方达10分钟成交近15亿元_公司新闻_财经",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jdHpzRktWUWpmbjF6NGFXWVZUcDNTSFlKbDVESzcwS3dKeVlfTnJFa3FZaGMweEtsT3BmbXlLYzc3Wi1oNTMzWF9HODZVRWE4MDBxNHBRb2prNHB3SE5hQQ?oc=5",
-    "source": "证券之星",
-    "time": "2026-12-18 14:17"
-  },
-  {
-    "title": "多只宽基ETF午后放量",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nSDlTRy1yb1JQRTVhZ25vVnlwVEFSd1BvRWxyWG56WW9ZRVhwbnRGR0VHZXN4TkRtQmJRT0VnRUw4N1E5dDhTTEpmbGRkMllIQTU2MU9YVTl2Wk9UR1NZbEpiMA?oc=5",
-    "source": "东方财富",
-    "time": "2026-12-18 13:52"
-  },
-  {
-    "title": "多只宽基ETF午后放量",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNjM1c2d5UzZSLTlrd3QwWU9vSDhKdDdiVVNtM2NEQ2d6VnZwb1ZHcDFMcm9QckFNWDd0OUg0eTVuT1lBYU5pdU9BVzJJLWdjRnN5WVRPQnNYTnc3RzlyQVh4Wmo3OWFlcWJpcGJscWg0dllUcGpPcXB4ZzdWN0lUX0drT3pldmRITE1NQQ?oc=5",
-    "source": "Sohu",
-    "time": "2026-12-18 13:52"
-  },
-  {
-    "title": "中证1000ETF华夏（159845）跌0.31%，半日成交额10.73亿元",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNFUwOEhxRFV2aF93RlA3c1RGb2FHY1pDN1NWcjhPWXRxWGkzSzQwdE1maTlUX3g5LXFFVzYyMktJbnlJa3llN2lzMEFod1YzNE5VVndqYzU0d091eEtBV1o2eFI2dW05N1JrcGJZeWlpOFlMQkpBQ3pIT0dSY3hycTl4Q1RabGNWZFBpc2xDTDVXRC14OWloVQ?oc=5",
-    "source": "新浪财经",
-    "time": "2026-12-18 11:32"
-  },
-  {
-    "title": "中证500ETF国联（515550）开盘涨0.47%，重仓股源杰科技涨2.84%，长川科技涨1.10%",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPekFnWXhNMzJ4Vms0UTdDUFBHSzhVb3c2VS1Vd1pCNFdqN0libmpSNnB1LWV6STRSbmZhZG92cnhlOUpiVnVCVUdtMFZuVWlFdkQ0LTlUbThBUHJnQ1ZDVHh5XzJSLWZnQWk1ckdPQk1KZWJ1Umd5aXVpeEhNQkRHcTY2WXFCcGhNcXE1YWpkdE9nSWVEalFjMw?oc=5",
-    "source": "新浪财经",
-    "time": "2026-12-18 09:38"
-  },
-  {
-    "title": "中证500ETF嘉实（159922）开盘涨0.60%，重仓股源杰科技涨2.84%，长川科技涨1.10%",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUHVBQzNodmUzaHpTblFMdW01N2VWV0ZxQVAzNWc3S0dWM25hMW5aXzZfNDdLUWxZYnpwdFMwSDVUT2xuRmRQUzNfV2FCeHpwUUpZakxnZ055SzcwZzdRb2o2ZFliMFBFaDVmMVA0bXVjamtDcEJOZ1AxSk9odThxSlowTDRaWlJFYzQzZ1NhWDBCNGt4QnpERA?oc=5",
-    "source": "新浪财经",
-    "time": "2026-12-18 09:35"
-  },
-  {
-    "title": "中证500ETF方正富邦（510550）开盘涨0.94%，重仓股源杰科技涨2.84%，长川科技涨1.10%",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRW43UFlMc2FZMk5QaTF1blFrMEVuSFJDS0ozY3RLUllvVktTc3MwdnVZQy0wbHluZXUzTGQ1MFVyM2EwenhqekU1RXRfTEJtcHFicnpWVjF0SmtXcklvYkdNY0VQTnItSXpkWFFWc21DU2tJOXZMZ3lFQ3R2MmNYWlEwVjBHSm5Od29NZ1pNS2lKenUxekpTZg?oc=5",
-    "source": "新浪财经",
-    "time": "2026-12-18 09:30"
-  },
-  {
-    "title": "12月17日ETF份额缩水榜：中证1000ETF南方单日减少3.26亿份领跑",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZWmV2S2xsdWstcU85SlhLSGZyWjRxZGhjSmZuQzhqWExfSWROX1I4RTBoZXozeEF2Y1lUbVJtVXB2WmhybDBGWEFwdHpKTjlsR1VRSDh1aXZINjJVMnpnWG1qUEg3M0NMTmhR?oc=5",
-    "source": "财富号",
-    "time": "2026-12-18 09:17"
-  },
-  {
-    "title": "12月17日中证1000ETF南方（512100）份额减少3.26亿份，最新份额330.11亿份，最新规模835.32亿元",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNW12YzFmWEtSSkpSZVgtQjIwOWJ1SW01RVMzTS01T0NMM2JzZi1jS2RkRnpibzVvZ2wyQ0dQMV8tbVJCQkRDTmxHdHlFWEtPUzFzUjVtQnpFYlo1TWZSaWVrUnQ5ZG0xUzdEYWxDNjBzWXFqa0ZQd1JDMEVEMXdETk5OQXNuMlZrVW5pMVVTZF9selluNVZQLU1Edw?oc=5",
-    "source": "新浪财经",
-    "time": "2026-12-18 09:00"
-  },
-  {
-    "title": "中信证券：稳市资金增持宽基ETF约7485亿元为历次之最_公司新闻_财经",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjaHZldmEtTGF0eEx6dkhLNHR1T0huR2F2dVR2MnN4VjBEQnJtYWZKQnNlZDZyempEazRUTE5vekM2bzdvdnJzMFV0Nm03TllwUW00M3ZNZmg0MFZndDA2aw?oc=5",
-    "source": "证券之星",
-    "time": "2026-12-18 08:27"
-  },
-  {
-    "title": "12月17日中证500ETF富国基金份额增加560万份，重仓股源杰科技、长川科技、华海清科_基金提醒_雷达",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9felhESlBvVzZRc2plM0Z5ZGpYTnViQXE5eGlpamExX3k1UUNqTGxXM0NZR3JuMXphcmJQUjA0WnoxUGlMSkN1QVBDR0xtU0ZKNUlxdEFFWGJhNzVWNjVsX1BR?oc=5",
-    "source": "证券之星",
-    "time": "2026-12-18 06:38"
-  },
-  {
-    "title": "【ETF观察】12月17日宽基指数ETF净流入52.64亿元",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeTMyU1VxUFZtQkpLY3hTQzhWQUwzVTZQSGVIbHVfNEhUMUtYVnR0UHM4VVJIRXNQTjEwMzdlS3ZEczlaR3ZsN3JpeU13NF9vQzZzV1p0dEFGZGxlTnBJbGg5cUdlWlRpRU5GdGtpbmE4RjJaRmNQeUIybzM3YWxTS29mX3Jta3Fz?oc=5",
-    "source": "Sohu",
-    "time": "2026-12-18 06:11"
-  },
-  {
-    "title": "午后，集体密集成交",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVUpCQnA0T1VLMlZkYm5zMTdlSTkwbVB0QXNZUEdNN29vNzdZdGh1TU9tVGstS0VEQTFmdF9makRxQ29KWG0xM2ZEb2gxRGhja25QTkJleHVoUjRXSW11dXZ3TVVVR2tVNHRYTWJnazFWanZSaFJkdXI0SmZpYlJvcEw0RXRoQjJDRi16bg?oc=5",
-    "source": "21财经",
-    "time": "2026-12-17 20:21"
-  },
-  {
-    "title": "18:43:27【小盘风格表现较强，中证1000指数上涨0.2%，中证1000ETF易方达（159633）受资金关注】",
-    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9RZ2F1Mmw4aXVudExVSmdfTFMxdDJlcGJPbUp1ZEEyNXR0RUdVbUU1WUsxcjZ0RkRSdzExZWxfQTBIZjhSaEVpTQ?oc=5",
-    "source": "财联社",
-    "time": "2026-12-17 18:43"
-  },
-  {
-    "title": "小盘风格表现较强，中证1000指数上涨0.2%，中证1000ETF易方达（159633）受资金关注",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXTW1MYjVSMkFUcHdOZ1VXejhNY3VwaEFOajVGNDZ1SlRfdl9PQ05JTzA2TzcwVVlQV1BOVVJYMzk2aHVyUkR3bTVJZHQ?oc=5",
-    "source": "凤凰网",
-    "time": "2026-12-17 18:14"
-  },
-  {
-    "title": "万年难题，买沪深300，中证500还是中证1000？",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KU2xtTXRCVG9FcVlqS2lJZFJhaEpaUmpaOUVSWlp6VUU4SlJPRm43bFlsYndPQjJnRFhRR0FtcG5XMW5sTFh2MW1YN2E5Ukw2WERNcHdB?oc=5",
-    "source": "雪球",
-    "time": "2026-12-17 18:11"
-  },
-  {
-    "title": "ETF资金流向观察|科创50ETF、中证1000ETF、中证500ETF、科创半导体ETF和创业板ETF近5日“吸金”居前",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbjRsbTUwSGh3RW1NSkNRU2pPV3JrVllHa2NwT3Z2MERwMURwcmc0azR2dEF3dV9aNEtnb0FxZzJHb19LYjZQbHAyZENQZ0toV2c5a2hTNEFxSUVrSmRJTTZHLTU1QTdfZE5Bc2M3akJHQTJLX1A3dTM4MG0wTW1iRQ?oc=5",
-    "source": "新浪财经",
-    "time": "2026-12-17 17:43"
-  },
-  {
-    "title": "7连阳后，上证指数“终于”收阴！午后，多只宽基ETF再度爆量",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aTzNDekNZTmozcFhTWnlhR3JmcE5adzZRUk1qVlBheU04Uk0ydnNIMXYtalAycmlxTDJiYng0emVFS0JSelpiYUotVTJjRUJKbW53aHZVaHhUUXlRRTFOS3BFSEY5dw?oc=5",
-    "source": "每日经济新闻",
-    "time": "2026-12-17 15:23"
-  },
-  {
-    "title": "午后，多只宽基ETF显著放量",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JdTk2dEVuNVpZR2Q0VGdKRWpKNHlLMVVyanBZZ0VZN2hIRnBEclY1ZWtaNnUtRExwN3NocklXNU00LTJDWjZfN2lQSFQycnZnNlBMaFRQdXBQZU1wQVNhWQ?oc=5",
-    "source": "证券之星",
-    "time": "2026-12-17 14:47"
-  },
-  {
-    "title": "部分宽基ETF午后放量_股市直击",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuVTJvNFNmTlZzOFRtdm9CZ2twRXNIRUlqa2lSWGhwbndmNkdLVzVFSy1GeC0xNmtZQ2Qyc3VNVTVScHdtamlRVFlIYzBHN05wR0hNQlBWai1Cc3hDUUcxalFR?oc=5",
-    "source": "证券之星",
-    "time": "2026-12-17 13:46"
-  },
-  {
-    "title": "180亿，抄底！中证1000ETF广发、科创50ETF易方达、中证500ETF嘉实、科创半导体ETF华夏",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Dd1BvRWdDc0Q2VUhmSWxkNTRJdDAxaXdhaHRMVmRHX1ZsWWxXdjBodVl1TnpIdjBWTlV2cnJrX2tpV1B0dy03UF9xVEI3S181ay1XeUVLR1lCUVNhMWljaFJR?oc=5",
-    "source": "同花顺财经",
-    "time": "2026-12-17 13:29"
-  },
-  {
-    "title": "ETF规模速报 | 3只中证1000ETF，昨日合计净流入近66亿元",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBJSlJNQVhsc3NMQ2I1YmdaMU45SjZLa2R5SWRlNWV5MlVaSzVSeWhWU3hDU0QwVWJ2TTJMX0FmTlI2cnRzZFpDOW1ESjA?oc=5",
-    "source": "凤凰网",
-    "time": "2026-12-17 08:05"
-  },
-  {
-    "title": "ETF规模速报 | 3只中证1000ETF，昨日合计净流入近66亿元",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nVkFKbXp0ZDFpQy1SXzdaUVQ3NFVIdERzSHYwR2h3RmU1aTRzWlh3aV93NTJ1VUJIdjRJY3FqM2RBYnBqci1GS2dST3pOekdubUI4ZTlsOVI2ZGxLRWJRQThkd1VFUQ?oc=5",
-    "source": "每日经济新闻",
-    "time": "2026-12-17 08:05"
-  },
-  {
-    "title": "【ETF观察】12月16日宽基指数ETF净流入145.55亿元",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ZWVZGU3N4MGNMTzg5eUZ6SmFmTXltSTVqVlNrNFZ5enFZM3o2TTNQSTdhUlRhdUFBdWlVVTBzNW5OdWQ0alk3YU9wSFJXRFo1cHN0TUROS0gzdm01bUZoQkRB?oc=5",
-    "source": "证券之星",
-    "time": "2026-12-17 06:13"
-  },
-  {
-    "title": "中证1000ETF华夏 (159845): 华夏基金管理有限公司公告",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mbWhCRHJZQTRDVkxjS2M0czVjY3YtMmQyUzJQYVo4T0JEaFhyNDBiU0pnb0R3dnRaZVBHejdsYlFxNDFMZHhqX3NhczZkWHUwc2lzeTF3?oc=5",
-    "source": "中财网",
-    "time": "2026-12-17 03:22"
-  },
-  {
-    "title": "打开万亿美股市场：SEC放行宽基ETF代币化",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1cWFfT0hla1o4c0NsVGFaRUd6a19EaGw0SkZ6dUFqVTJMYV80Uk1wOWlsNDBPbjVaWWl6eVByeEZhMGdLaWdvSTNCMkJ0VjZFa1VUV0RJTDQyTTc5?oc=5",
-    "source": "Moomoo",
-    "time": "2026-12-16 22:08"
-  },
-  {
-    "title": "资金正在加速入场，这只中证500ETF 成交额暴增近6 倍_新浪新闻",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44VmtsZ2ZSTlFyU0FFTU9ETlI0OEo4b0lZdkQ5YWRfSWdnZTVPRThtZnFXV2xrTWwyY3JleW5KeFEyaEEta1g0dHotckxMeE02ZWJvOVR3N01rcGxRMkl6VXpiVQ?oc=5",
-    "source": "手机新浪网",
-    "time": "2026-12-16 21:06"
-  },
-  {
-    "title": "尾盘一小时，大幅放量",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOclV1QXVwZWFUcVZOTVRXRllXSUFhSTdCOGo2cmt3WWlvVkZWUXRnY2ZHYzA4cTdieXRfZURQckRNQUFCb20zM0VCWS1GYXhfS29lSFRJNWxidXFvSXI5a3BCYjg1N19uUGozc3lZYzN3M3FFMW9zOFNHOWNWQkVpM3dBdnRfSWU3UVZpVw?oc=5",
-    "source": "21财经",
-    "time": "2026-12-16 20:51"
-  },
-  {
-    "title": "布局2027：用宽基指增搭建均衡组合",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qZVJOMzBzT3RkVHM1WjFZUUo4dDV3LTVuUVpfZ0dKVzA0WF9UellwWHl5d1hfUXdiVzZOUWhqbTJNQWtBQTg3ZzB0WVdfck9tOUNuY3NVT1A?oc=5",
-    "source": "界面新闻",
-    "time": "2026-12-16 19:33"
-  },
-  {
-    "title": "关于新增东方财富证券股份有限公司为富国中证1000交易型开放式指数证券投资基金流动性服务商- CFi.CN 中财网",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0UUwtSjZjT1lPSnJJcjlxekstVlR2cE5lM0U4RjF3cU1Td2ZsNkh4bUtCc3dERTh3cGJ0MzR2c2MzcHJVYmF2bWhYM0dWUXVQbHBxX2tR?oc=5",
-    "source": "中财网",
-    "time": "2026-12-16 18:11"
-  },
-  {
-    "title": "宽基ETF盘中集体放量，大资金买了啥？",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41NlI1UE8yUmpiRV92X09KYTk2cVdNNUJKQThoT01Fd2RuR1ljU1JXWEM2MjRBaFhUbEFOSG1oQUhNNElnX0F0bnF4VGJGUzZhNEZmZWpEaDBVR1Z0cHBzM3FB?oc=5",
-    "source": "证券之星",
-    "time": "2026-12-16 16:38"
-  },
-  {
-    "title": "宽基ETF盘中集体放量，大资金买了啥？",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IeVJ4cWJ0eXc1bmlXQnN5dHppcktiOGF2ckNlRnhHQlpyaldNdnVhQWtXRHltaHpuVU02aU04Vmd5MzFJVG55dXdobEtzc3U5ZHB6YlJZeHVERzJr?oc=5",
-    "source": "证券时报",
-    "time": "2026-12-16 16:38"
-  },
-  {
-    "title": "近8000亿元净流入股票型ETF：重塑A股定价与资金生态",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTldyUjRieXpZSU5tLThvXzUtY1ltaUM1MW5ULW1sVVRKT2FRLWRQVGNFZERGZ21SMXNzMHpxXzlEaExEWEN5RU1Xb0VPdW1QeVlrdFZReUROczFFUWhZVHZuT2dKa2VGUHBQQkdtYngzc1BTbncwRlhqT2NQWkFINHFrcTR0ZHllNjJZZA?oc=5",
-    "source": "21财经",
-    "time": "2026-12-16 16:14"
-  },
-  {
-    "title": "部分宽基ETF显著放量 中证500ETF嘉实（159922）成交额较上一日此时增近6倍",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90b0ZxaWlGdWZmcEJZTW16T3hfNU5LZGhrd01VeHB0azFzMGR4cEpSTVZhdHhQSThyWUt5VmluYi0wYWFjcnl0dG5CZWx1bjBabXN4VmZqdnZFRmJDT0stUQ?oc=5",
-    "source": "东方财富",
-    "time": "2026-12-16 16:00"
-  },
-  {
-    "title": "ETF资金流向观察｜科创50ETF、中证1000ETF、创业板ETF、中证500ETF和科创半导体ETF近5日“吸金”居前",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONDgtekI3Z2gwZFI2Y2p6S05kYjY0THlobHVLX2JhYjR5d0VtMnlncXlRSlZ2cDZfemxrRDFxQmg3Z1RuOXR6bzNRd0ppOURsNUNBbDBZdld1dnlCRlcxR01QeWZYZkZBRVhYYVBYejJUOXZ1MHVPZy1DQm0zbDNUaQ?oc=5",
-    "source": "新浪财经",
-    "time": "2026-12-16 15:38"
-  },
-  {
-    "title": "宽基ETF继续“挑大梁”！科创50ETF、中证1000ETF、中证500ETF“吸金”",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdEFYZlFBQlh6VlBucTRXWDZFNG5HTGZLb182SW9PTW9mQ0l5VGYwSUVRakR5LWREREJ6a0trdWlCV1lna3ExXzB2alJlUVAzMUJJYjR0N1dkNjZxRXhKZU1wTEJIM28tMUVYQk51a3dfQmNvLWlBS1dPLVlPcE1JQkk3Q3JKeGcxemt4MQ?oc=5",
-    "source": "21财经",
-    "time": "2026-12-16 14:17"
-  },
-  {
-    "title": "宽基吸引73亿元增量资金，行业主题方向失血29亿元",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52UzF2SHhodVZFdnlzbXBqVllKNF9lTEl3YU0zTWEzWWFJZTYzM2x5Z2c0bjgyNWlRanY1VWJScV92RWIxRnN6WHJ0ZFpoWTJnVlVfVVoyWEl3cFdDZ19zZnpjc2xrZHZuTC1GRWdjQ2s1dWsta2ljQzd3?oc=5",
-    "source": "中国基金报",
-    "time": "2026-12-16 14:00"
-  },
-  {
-    "title": "宽基ETF继续“挑大梁”！科创50ETF、中证1000ETF、中证500ETF“吸金”",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Id2l0bmdUdWU2WmF2TnZHU3ZGZVF0SThMcU5fQTF6VWFDNXNGVW9aZU03Mjdwa1J6NXBmeGNabFF0SlpuWm5pTlFtODkyMUxVQVVyWEx6SDRKTENNNTNjVHhWcGJEZzB4eFFXOHNZWUtxUGFDcjBaNw?oc=5",
-    "source": "新浪财经",
-    "time": "2026-12-16 14:00"
-  },
-  {
-    "title": "【纯干货科普贴】浅谈量化中证500指数增强策略",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16UjRHeXNIZnBSR0JIdEhqUURSSGhvWnI5d3VycXZfc0pwVDRBNkZSclNrVmNTZFRrZVpfWnJaR0c0dVVDVEtBTl9pX3gxWXlXQk5qRzhn?oc=5",
-    "source": "雪球",
-    "time": "2026-12-16 13:08"
-  },
-  {
-    "title": "部分宽基ETF盘中放量 中证500ETF嘉实成交额增近6倍",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHSnpYdWlDV19ZcVZRZ1JrQUVTR2JhSURsUi11M0ROY2k4cmY0a2JyQ1ROVUpKU2ZsVTNYTTNKczVoYVJmV1ZBbEdVQTA?oc=5",
-    "source": "凤凰网",
-    "time": "2026-12-16 11:24"
-  },
-  {
-    "title": "部分宽基ETF显著放量，中证500ETF嘉实成交额增近6倍",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Xd2RvMHhSbG5zRE45YlpiOGFuaEdRdTBmcHFYYjB6YkcycXJ3cnJIdDdqRXBYVWt5QjlBc0R6Z1M5LUxVMDYwd0NNYkVuRXhEOWpZMXhxX1BUTU1jZDU3Z05HX3phc1k1V2pzYlVwTnl3QVZzTkV2bl8tcTJrSkE?oc=5",
-    "source": "新浪财经_金融信息服务商",
-    "time": "2026-12-16 10:44"
-  },
-  {
-    "title": "AI行情“第二季”：这三只TSX中小盘股具备翻倍潜力",
-    "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNaUVDdHc5dGFzXzBNVWVvUk5LeTA4N1dhSkVOcHpNZVJXTTJvZ3lXRlVwT005aUtfbmxWSGVFeDFvR2xJYWNzTmw1akhzOTViTWZYTXIwWHY3cU85MHhtaGZnUkwwbWJNdVkwODdYR2tFS2x6WkZwNXVQcE5vaEZ6cDUwOWgwQk5jbzdHM1hJMC1fdndMeWZ2a0VTWkxoTUZtY1djWTAyZTVhWi1CWVJSSFdGRk9IOVg0T3FkbGRnN1dRV0hHY2hXZ2t0T29UYVpBVkxlbDlNSUtVMzBBblhMVHc4VTJ6V01VcV9QZmNWRHFZM2VlODZpeXhBUi1WcUUtdzlJTDRqRlg3RXJ5cVF2THdERUJmZC1uSk9uNHZobjZzeFJBbnJEVm5YbURWQXV1ajdhcTBqd01PX3Q0NUE?oc=5",
-    "source": "NAI500",
-    "time": "2026-12-16 10:33"
-  },
-  {
-    "title": "中证500ETF鹏华（159982）开盘跌0.22%，重仓股源杰科技涨1.95%，长川科技跌1.49%",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTnI5TEpMT0xhTUQ1T2g3SDE5VDgtV2lyOVJiNlVDN0pKVEgtT0w1SVlXYTVqZ0dadUU2SlBZZllld0RzM2stQlA3TzNrazFZXzBNNnpocmxPOHFWRF9pSTJXd1A5aHZGZkJjN1AzWHNrNUdIUEZ4bUVGcFRJelVyckVWRkY1R1FyM3V5MQ?oc=5",
-    "source": "Sohu",
-    "time": "2026-12-16 09:31"
-  },
-  {
-    "title": "ETF净流入77.17亿元宽基型73.34亿元_公司新闻",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RNmw4T2dpbVRKdEVZVWg1YlB6LVQ2QjhfRlA1akwtUjdjNThKQkh4QmpoaWN4RktoLTdJM3hGZ2txNVdCSlNwOENQUDBUQ3FMc1hMOENBRVZjWWxqNEdISUhKUks?oc=5",
-    "source": "证券之星",
-    "time": "2026-12-16 09:18"
-  },
-  {
-    "title": "ETF规模速报 | 科创50ETF易方达、中证1000ETF广发，昨日均净流入超20亿元",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4V2NGV2ZwTVNDdDRyVndZdFJuVkJFLTB5M2tQS2RPY3lGb2V3MUdydEk4b0lYNmxONzRyTk0yWGhpWXBFNGh3NGNyLVZDOENoQUdxQWF1eXlXcDJUUWFvbEJWczNTdw?oc=5",
-    "source": "每日经济新闻",
-    "time": "2026-12-16 08:07"
-  },
-  {
-    "title": "12月15日中证1000ETF易方达基金份额减少1600万份，重仓股剑桥科技、风华高科、云南锗业",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqeDRXSU9fam56UHlsaEFHd2YwcERVcW05bWd5N0xPdnQwUVlrd2d1VGhMVEgwV0lFZU5TSHVDRmVXQ1phN3VtdVBYNjFMT09waDh3X2lLbjNkQ1h6d3dXNmpR?oc=5",
-    "source": "证券之星",
-    "time": "2026-12-16 06:38"
-  },
-  {
-    "title": "【ETF观察】12月15日宽基指数ETF净流入73.96亿元",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rbG5xOG5iTzRZU3hhbTk1aEd0WVBicXl4cEVqSF9BQ1l5VTlTcmlHYjk3bmFqcnhTTzRHX3JsbVJkWUVZUHRpQ0NrSXZlUEV3YXdHaS1SVXFHYnI2bTU2R05n?oc=5",
-    "source": "证券之星",
-    "time": "2026-12-16 06:15"
-  },
-  {
-    "title": "多宽基同步调样：ETF 调仓的逻辑与考验",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5czFFbi1IaTc5UWZtU0JpN2IyUGdZWGVUYi1XdjJDbmVvaXMweUdjUENSdGJvR1o1aGR2WGhSZTVETUlNSC02eXE3QmFmdjFJWGJIa2ZNSVFLdjZFSWYzS2xMVFduR3BQYzF3X1JmdU9Dcjdia0dyTQ?oc=5",
-    "source": "新浪财经",
-    "time": "2026-12-15 21:03"
-  },
-  {
-    "title": "活动回顾 | 湘财证券沪市宽基ETF主题月活动圆满举行",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcmhkWUlsYUVGZmd4Ql9lVExmS2VBMDl2OXJkRzQtcDVTZGJhdlozaGdkLTh1eXItZlR4azVYendobzVldEhMb2JyVGlXWVVYa0pWTkswM3ltaU4xRE5GQVpjcVpNRUE4bmx5V1ZSTEljaTF4NjlUb2JVOXpNN0lEUl92TW5INDQ?oc=5",
-    "source": "新浪财经",
-    "time": "2026-12-15 17:58"
-  },
-  {
-    "title": "【数据看盘】中证500ETF嘉实成交额激增超6倍，西大街席位抢筹多只机器人概念股",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wUmxNdm1JWElzUUtmZFgwZ2c5NVlNRVdvYUsxU3djazFfbERLWnZrTUpjY3J5T0F1VFUzOGFldkhmQUZyRXQwZkpUejQ?oc=5",
-    "source": "凤凰网",
-    "time": "2026-12-15 17:53"
-  },
-  {
-    "title": "【数据看盘】中证500ETF嘉实成交额激增超6倍，西大街席位抢筹多只机器人概念股",
-    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA0UVc5V2NjUERtVGxxQ3ZlSEtfWkhhS1VsVjFVbE5QSzl4ZGo3d3dKOTZVYVJCQ0F2ajBwdkk1MVJNQzMyRW9zdA?oc=5",
-    "source": "财联社",
-    "time": "2026-12-15 17:53"
-  },
-  {
-    "title": "ETF资金流向观察｜科创50ETF、科创半导体ETF、创业板ETF、银华日利ETF和中证1000ETF近5日“吸金”居前",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdGR4QW1RcVNCRGh3dWpYSlZyZnhIeGxIYVJ0QTQxVDc2LU1KUkxncm84VHFiSVZmTUx6c2ZTak96bnVHbGZOckJaWXpfa2dzTHJKZzBLcE1XREJpQUY2VWtCa2ptOThEem9reWVTSGFNN29sbFFCczVwMFVGWlBOdQ?oc=5",
-    "source": "新浪财经",
-    "time": "2026-12-15 17:00"
-  },
-  {
-    "title": "中证500ETF广发（510510）收盘价报2.149元，单日上涨0.56%，重仓股光迅科技领涨，涨幅达5.02%",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CczdSZFVBQzBQT1J0WGk5NkhDN0szaHRzWExjOTVtWWNVX0lBdnFpUmpRRU9oMm5xbVl0SEFOOU5wQWQyd0xMRndpUEFqM1FhVjNKSTJYbE9vYnFjaG03Ukd3?oc=5",
-    "source": "同花顺财经",
-    "time": "2026-12-15 16:00"
-  },
-  {
-    "title": "中证500ETF鹏华(159982)标的指数涨近1%，海内外产业利好不断，提振板块行情",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rbnU0OEhWLXFaODdLOHQ4WVgzUjdDUDg5c3FfcUlYN2xNd3A2OXhUeVZqT0R3S3FMclR6dm45YkdoZ1hjV3JITWk3QkYwOGFtRGRGZHVfX3Y?oc=5",
-    "source": "界面新闻",
-    "time": "2026-12-15 15:10"
-  },
-  {
-    "title": "多只宽基ETF，盘中异动",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdUpmYjBZbnI4REtPX3dKcnJVd3NoS0pNUVc2d1pXcWV6TUZGNE9CNl9idkJpYlBUNUNmcWs3UzAwNlJidE9SZ3NfemZYdGZGWVFEbjQybE40UjE3QUVPNHNsSDUzcFoxelFMYW5HTUIxTmtybXdfRXVmVHZKaGlBYkZoZWVDRTJjaHhiTw?oc=5",
-    "source": "21财经",
-    "time": "2026-12-15 15:10"
-  },
-  {
-    "title": "多只宽基ETF，盘中异动",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPMXRVeUlDSlBIUExVZXFpb0oyNHhVS2JGUVg4SXRPdThyekJQQzlVeEFoRnhvUG9ZY0NxRUNCVmtGb3hiM1R3YjlScmVmbXdmcmFjUFJUX2l1Wk1FOUNKM3lONHNjeHFMOE1JNWN3ZVpraVBEQXJJTg?oc=5",
-    "source": "新浪财经",
-    "time": "2026-12-15 15:10"
-  },
-  {
-    "title": "多只宽基ETF，盘中异动",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBtU3c5SkV5WXZZdVZJQmctdWVONFBaUEY3S2dZWGtzQ0FNamkybXFaTmU1SllDVEdxakhBdkJBejJEMk9wSnpjZXQtRVRnY3ZyUE5uTmlsQVo5Z0hFcFk2aEFhT29VSGE0d1VieUpvUno4aFEtMF9yXw?oc=5",
-    "source": "新浪财经",
-    "time": "2026-12-15 14:52"
-  },
-  {
-    "title": "谈谈量化指数增强",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wZklLS0VjVUFBczFQMWJGX1RkOVZpR2FwTkdhb2RwaWQtMURmTG9peWVZbWMxZVQ2VUhHSF9LWWZELUNQd0FpRjBZS0d2T1c3TGFhUW93?oc=5",
-    "source": "雪球",
-    "time": "2026-12-15 13:26"
   }
 ]
