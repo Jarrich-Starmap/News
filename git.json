@@ -1,7 +1,7 @@
 {
   "title": "GitHub AI 项目周榜",
-  "period": "2026.12.20 – 12.26 · 按本周新增 Star 数排序",
-  "updated": "2026.12.26",
+  "period": "2026.12.21 – 12.27 · 按本周新增 Star 数排序",
+  "updated": "2026.12.27",
   "projects": [
     {
       "rank": 1,
@@ -9,7 +9,7 @@
       "repo": "orca",
       "url": "https://github.com/stablyai/orca",
       "description": "开源代理式 IDE：用自己的 Claude Code / Codex 订阅加本地或远程机器组一支 Bot 舰队，在 Slack、Linear、GitHub 里吩咐一句，回来就是带测试的 PR，需要人时一个标签页切入审阅，Chat 与裸 CLI 之间可带着上下文来回切；v1.4.323 本周仍在日更。本周 19.4k Star，继续领跑榜首。",
-      "stars": "213.1k",
+      "stars": "215.0k",
       "weekly_stars": "19.4k"
     },
     {
@@ -17,125 +17,125 @@
       "owner": "ccch1mneyyy",
       "repo": "dsh-Go",
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "description": "把编码 Agent 装进口袋的社区客户端：DeepSeek Harness 与 Claude Code、Codex、Antigravity、Gemini CLI、OpenCode、Qwen Code、Pi 等在同一界面切换，API Key 配一次全端共用，SSH 连没有装 DSH 的机器也行；Agent Hive 把手机、Windows、Mac 与 Linux 服务器上的 Agent 汇总成一张网，v2.3.3 本周更新。本周 14.6k Star，新进即居第二。",
-      "stars": "77.4k",
-      "weekly_stars": "14.6k"
+      "description": "把编码 Agent 装进口袋的社区客户端：DeepSeek Harness 与 Claude Code、Codex、Antigravity、Gemini CLI、OpenCode、Qwen Code、Pi 等在同一界面切换，API Key 配一次全端共用，SSH 连没有装 DSH 的机器也行；Agent Hive 把手机、Windows、Mac 与 Linux 服务器上的 Agent 汇总成一张网，v2.3.3 本周更新。本周 14.9k Star，稳居第二。",
+      "stars": "79.7k",
+      "weekly_stars": "14.9k"
     },
     {
       "rank": 3,
       "owner": "Leonxlnx",
       "repo": "cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
-      "description": "给编码代理的动效技能 v3：一句发布、演示或产品更新 brief，Cinetic Studio 负责写脚本、做动画、卡音乐节拍并自检导出，成品影片连同可改的代码一起交付，npx 一条命令即可装进任意代理。本周 9.5k Star，从第二退至第三。",
-      "stars": "12.8k",
-      "weekly_stars": "9.5k"
+      "description": "给编码代理的动效技能 v3：一句发布、演示或产品更新 brief，Cinetic Studio 负责写脚本、做动画、卡音乐节拍并自检导出，成品影片连同可改的代码一起交付，npx 一条命令即可装进任意代理；v3.0.0 本周转正。本周 9.3k Star，位列第三。",
+      "stars": "13.6k",
+      "weekly_stars": "9.3k"
     },
     {
       "rank": 4,
-      "owner": "mattpocock",
-      "repo": "skills",
-      "url": "https://github.com/mattpocock/skills",
-      "description": "TypeScript 圈 Matt Pocock 的日常工程技能包：直接来自他本人的 .agents 目录，小而可组合、适配任何模型，明确不做夺走控制权的重流程，配一键自动更新的 skills.sh 插件。本周 6.4k Star，从第三降至第四。",
-      "stars": "357.4k",
-      "weekly_stars": "6.4k"
+      "owner": "google",
+      "repo": "GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "Google 开源的参数化人体模型生态：GNM 要做最精确完整的 3D 统计人体模型，现行发布含高保真人头模型 GNM Head、12 月 21 日新放出的全身 / 头 / 手统一模型 GNM Body 预览，以及把单目图像与视频拟合成 3D 头模的 GNM Head Prediction 感知栈，NumPy、JAX、PyTorch、TensorFlow 四种后端通吃，Apache 2.0 可商用。本周 7.8k Star，新进即居第四。",
+      "stars": "10.1k",
+      "weekly_stars": "7.8k"
     },
     {
       "rank": 5,
       "owner": "nextlevelbuilder",
       "repo": "ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "给代理装设计大脑的技能：把版式、配色、组件与交互的设计智能打包进技能库，跨平台跨框架直接产出专业级 UI/UX，支持 Antigravity、Claude 等多家代理，v2.15.0 已覆盖 13 种语言说明。本周 6.0k Star，新进第五。",
-      "stars": "171.5k",
-      "weekly_stars": "6.0k"
+      "description": "给代理装设计大脑的技能：把版式、配色、组件与交互的设计智能打包进技能库，跨平台跨框架直接产出专业级 UI/UX，支持 Antigravity、Claude Code、Codex、Cursor、Copilot、Kiro 等多家代理，v2.15.0 已覆盖 13 种语言说明。本周 6.3k Star，仍居第五。",
+      "stars": "172.7k",
+      "weekly_stars": "6.3k"
     },
     {
       "rank": 6,
-      "owner": "debpalash",
-      "repo": "VoiceStudio",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "description": "完全本地的开源 ElevenLabs 替代：声音克隆、声音设计、视频配音、听写转写与有声书制作，覆盖 646 种语言，笔电、服务器、手机、平板通吃，v0.6.3 本周更新。本周 5.9k Star，新进第六。",
-      "stars": "135.6k",
-      "weekly_stars": "5.9k"
+      "owner": "mattpocock",
+      "repo": "skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "TypeScript 圈 Matt Pocock 的日常工程技能包：直接来自他本人的 .agents 目录，小而可组合、适配任何模型，明确不做夺走控制权的重流程，配一键自动更新的 skills.sh 插件，v1.3.2 本周发布。本周 5.8k Star，从第四降至第六。",
+      "stars": "358.0k",
+      "weekly_stars": "5.8k"
     },
     {
       "rank": 7,
-      "owner": "BitterSecurity",
-      "repo": "Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "红队自动化代理：正式版提供终端 CLI 与 Docker Compose 一键起栈，用真实工具链验证攻击面，Rust 运行时以源码预览形式可选接入，桌面端还在早期访问排队；README 继续直球吐槽「又一个只会 nmap 加写报告的 AI 黑客」。本周 4.9k Star，从第四退至第七。",
-      "stars": "23.9k",
-      "weekly_stars": "4.9k"
+      "owner": "kalil0321",
+      "repo": "reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "把网站逆向成 API 客户端：给你一个网址加目标（比如「抓全苹果招聘岗位」），浏览器抓 HAR 流量后由你配置的模型直接写出可运行的强类型客户端，覆盖 Python、TypeScript、Go、Java、C#、PHP、Ruby 等十种语言，配 Claude Code、Codex、Cursor、OpenCode 使用；v0.19.0 本周加入隔离运行与 CLI。本周 5.0k Star，从第十一升至第七。",
+      "stars": "12.6k",
+      "weekly_stars": "5.0k"
     },
     {
       "rank": 8,
-      "owner": "google-research",
-      "repo": "harness2",
-      "url": "https://github.com/google-research/harness2",
-      "description": "Google Research 的递归代理框架 Harness²：在模型权重冻结的前提下同时优化任务级与优化级的 harness，任务内靠 Propose–Probe–Compose 对照试验改提示、工具与记忆组合，无需标注答案，再把采纳的 harness 沉淀进持续改进层。本周 4.0k Star，从第六降至第八。",
-      "stars": "33.3k",
-      "weekly_stars": "4.0k"
-    },
-    {
-      "rank": 9,
-      "owner": "shanraisshan",
-      "repo": "claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "把 Claude Code 从 vibe coding 推到 agentic engineering 的实践手册：subagents、commands、skills 各有 best-practice 与落地实现两份文档，再加一套多代理编排工作流与技巧合集，持续跟进官方文档变化。本周 3.8k Star，从第五降至第九。",
-      "stars": "75.9k",
-      "weekly_stars": "3.8k"
-    },
-    {
-      "rank": 10,
       "owner": "fastrepl",
       "repo": "anarlog",
       "url": "https://github.com/fastrepl/anarlog",
-      "description": "本地优先的开源 AI 会议记事本：不上机器人进会议，数据落在本地 SQLite，自带密钥 BYOK，用原生 Rust/GPUI 做成 Granola 的替代品，macOS 可 brew 装、Windows 上架商店、Linux 处于 beta，desktop v2.0.22 本周发布。本周 3.8k Star，从第九降至第十。",
-      "stars": "14.4k",
+      "description": "本地优先的开源 AI 会议记事本：不上机器人进会议，数据落在本地 SQLite，自带密钥 BYOK，用原生 Rust/GPUI 做成 Granola 的替代品，macOS 可 brew 装、Windows 上架商店、Linux 处于 beta，desktop v2.0.22 本周发布。本周 4.2k Star，从第十升至第八。",
+      "stars": "14.6k",
+      "weekly_stars": "4.2k"
+    },
+    {
+      "rank": 9,
+      "owner": "BitterSecurity",
+      "repo": "Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "红队自动化代理：正式版提供终端 CLI 与 Docker Compose 一键起栈，用真实工具链验证攻击面，Rust 运行时以源码预览形式可选接入，桌面端还在早期访问排队；README 继续直球吐槽「又一个只会 nmap 加写报告的 AI 黑客」，v2.2.2 本周发布。本周 4.1k Star，从第七降至第九。",
+      "stars": "24.3k",
+      "weekly_stars": "4.1k"
+    },
+    {
+      "rank": 10,
+      "owner": "google-research",
+      "repo": "harness2",
+      "url": "https://github.com/google-research/harness2",
+      "description": "Google Research 的递归代理框架 Harness²：在模型权重冻结的前提下同时优化任务级与优化级的 harness，任务内靠 Propose–Probe–Compose 对照试验改提示、工具与记忆组合，无需标注答案，再把采纳的 harness 沉淀进持续改进层；uv 一条命令即可跑 JobBench 基准。本周 3.8k Star，从第八降至第十。",
+      "stars": "33.5k",
       "weekly_stars": "3.8k"
     },
     {
       "rank": 11,
-      "owner": "kalil0321",
-      "repo": "reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "把网站逆向成 API 客户端：给你一个网址加目标（比如「抓全苹果招聘岗位」），浏览器抓 HAR 流量后由你配置的模型直接写出可运行的强类型客户端，覆盖 Python、TypeScript、Go、Java、C#、PHP、Ruby 等十种语言，配 Claude Code、Codex、Cursor、OpenCode 使用；v0.19.0 本周加入隔离运行与 CLI。本周 3.4k Star，从第十三升至第十一。",
-      "stars": "11.2k",
-      "weekly_stars": "3.4k"
+      "owner": "HKUDS",
+      "repo": "Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "港大 HKUDS 的个人交易代理：一条命令给代理装上完整交易能力，含回测、算法交易、量化研究、影子账户与 MCP 接口，并带技术报告；v0.1.21 把研究引擎与交易引擎整体重建。本周 3.5k Star，从第十三升至第十一。",
+      "stars": "43.9k",
+      "weekly_stars": "3.5k"
     },
     {
       "rank": 12,
       "owner": "sickn33",
       "repo": "agentic-awesome-skills",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "可安装技能大库：3,946+ 个 SKILL.md 覆盖从审 PR 到规划数据库迁移，AAS Core 提供本地目录发现、代理自主选技能与计划预览，CLI、MCP 与插件三种接法，可锁定 release 安装单个技能；v23.3.0「From Storyboard to Final Cut」本周发布。本周 3.2k Star，从第十一降至第十二。",
-      "stars": "55.0k",
-      "weekly_stars": "3.2k"
+      "description": "可安装技能大库：3,967+ 个 SKILL.md 覆盖从审 PR 到规划数据库迁移，AAS Core 提供本地目录发现、代理自主选技能与计划预览，CLI、MCP 与插件三种接法，可锁定 release 安装单个技能；v23.4.0 本周发布。本周 3.4k Star，仍居第十二。",
+      "stars": "55.2k",
+      "weekly_stars": "3.4k"
     },
     {
       "rank": 13,
-      "owner": "HKUDS",
-      "repo": "Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "description": "港大 HKUDS 的个人交易代理：一条命令给代理装上完整交易能力，含回测、算法交易、量化研究、影子账户与 MCP 接口，并带技术报告；v0.1.21 把研究引擎与交易引擎整体重建。本周 3.2k Star，从第十二降至第十三。",
-      "stars": "43.7k",
+      "owner": "MengTo",
+      "repo": "Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "description": "DesignCode 创始人 MengTo 开源的代理技能集：把他做落地页、游戏与短片时用的 SKILL.md 直接交出来，丢给 Codex、Claude Code 或 Cursor 就能复刻同款页面与场景，附每件作品的制作路径。本周 3.2k Star，从第十四升至第十三。",
+      "stars": "14.2k",
       "weekly_stars": "3.2k"
     },
     {
       "rank": 14,
-      "owner": "MengTo",
-      "repo": "Skills",
-      "url": "https://github.com/MengTo/Skills",
-      "description": "DesignCode 创始人 MengTo 开源的代理技能集：把他做落地页、游戏与短片时用的 SKILL.md 直接交出来，丢给 Codex、Claude Code 或 Cursor 就能复刻同款页面与场景，附每件作品的制作路径。本周 3.1k Star，从第十降至第十四。",
-      "stars": "14.0k",
-      "weekly_stars": "3.1k"
-    },
-    {
-      "rank": 15,
       "owner": "ruvnet",
       "repo": "RuView",
       "url": "https://github.com/ruvnet/RuView",
-      "description": "拿普通 WiFi 信号做空间感知：隔墙、暗光环境下探测有人、测呼吸与心率、跟踪走动，不需要摄像头也不用穿戴设备，原生接入 Home Assistant、Apple Home 与 HomePod、Google Home、Alexa 四大生态，Siri 可直接播报在场与体征。本周 2.8k Star，从第十四降至第十五。",
-      "stars": "110.4k",
+      "description": "拿普通 WiFi 信号做空间感知：隔墙、暗光环境下探测有人、测呼吸与心率、跟踪走动，不需要摄像头也不用穿戴设备，原生接入 Home Assistant、Apple Home 与 HomePod、Google Home、Alexa 四大生态，Siri 可直接播报在场与体征；harness v0.9.2 本周更新。本周 2.9k Star，从第十五升至第十四。",
+      "stars": "110.5k",
+      "weekly_stars": "2.9k"
+    },
+    {
+      "rank": 15,
+      "owner": "shanraisshan",
+      "repo": "claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "把 Claude Code 从 vibe coding 推到 agentic engineering 的实践手册：subagents、commands、skills 各有 best-practice 与落地实现两份文档，再加一套多代理编排工作流与技巧合集，持续跟进官方文档变化。本周 2.8k Star，从第九降至第十五。",
+      "stars": "76.1k",
       "weekly_stars": "2.8k"
     }
   ]
