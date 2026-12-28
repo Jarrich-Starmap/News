@@ -1,142 +1,142 @@
 {
   "title": "GitHub AI 项目周榜",
-  "period": "2026.12.22 – 12.28 · 按本周新增 Star 数排序",
-  "updated": "2026.12.28",
+  "period": "2026.12.23 – 12.29 · 按本周新增 Star 数排序",
+  "updated": "2026.12.29",
   "projects": [
     {
       "rank": 1,
       "owner": "stablyai",
       "repo": "orca",
       "url": "https://github.com/stablyai/orca",
-      "description": "开源代理式 IDE：用自己的 Claude Code / Codex 订阅组一支 Bot 舰队，在 Slack、Linear、GitHub 里吩咐一句，回来就是带测试的 PR，需要人时一个标签页切入审阅，Chat 与裸 CLI 之间可带着上下文来回切；v1.4.324 本周仍在日更。本周 19.2k Star，继续领跑榜首。",
-      "stars": "216.8k",
-      "weekly_stars": "19.2k"
+      "description": "开源代理式 IDE：用自己的 Claude Code / Codex 订阅组一支 Bot 舰队，在 Slack、Linear、GitHub 里派一句，回来就是带测试的 PR，需要人时一个标签页切入审阅；大任务可交给一个代理自行拆分、开独立工作区跑子代理再汇总，Chat 与裸 CLI 之间可带着上下文互转，远端 Orca Server 与任意 SSH 主机都能接。v1.4.325 本周发布。本周 18.8k Star，连续第三周领跑榜首。",
+      "stars": "219.7k",
+      "weekly_stars": "18.8k"
     },
     {
       "rank": 2,
       "owner": "ccch1mneyyy",
       "repo": "dsh-Go",
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "description": "把编码 Agent 装进口袋的社区客户端：DeepSeek Harness 与 Claude Code、Codex、Antigravity、Gemini CLI、OpenCode、Qwen Code、Pi 等在同一界面切换，手机本机直接跑，也能遥控自己的电脑，API Key 配一次全端共用，SSH 连没装 DSH 的机器也行。本周 15.3k Star，稳居第二。",
-      "stars": "81.6k",
-      "weekly_stars": "15.3k"
+      "description": "把编码 Agent 装进口袋的社区客户端：DeepSeek Harness 与 Claude Code、Codex、Antigravity、Gemini CLI、OpenCode、Qwen Code、Goose、Pi 等在同一界面切换，手机本机直接跑，也能遥控自己的电脑，API Key 配一次全端共用，SSH 连没装 DSH 的机器也行；Agent Hive 把这些代理摆到同一张蜂窝图上平等对话。v2.3.3 本周发布。本周 15.4k Star，稳居第二。",
+      "stars": "83.3k",
+      "weekly_stars": "15.4k"
     },
     {
       "rank": 3,
       "owner": "Leonxlnx",
       "repo": "cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
-      "description": "给编码代理的动效技能：一句发布、演示或产品更新 brief，Cinetic Studio 写脚本、做动画、卡音乐节拍并自检导出，成品影片连同可改的代码一起交付，npx 一条命令即可装进任意代理；v3.1.0 本周带来把动态镜头塞进单词、文字沿路径弯折、逐词对齐配音的新能力。本周 8.8k Star，位列第三。",
-      "stars": "14.2k",
-      "weekly_stars": "8.8k"
+      "description": "给编码代理的动效技能：一句发布、演示或产品更新 brief，Cinetic Studio 帮你写脚本、做动画、卡音乐节拍并自检导出，成品影片连同可改的代码一起交付，npx 一条命令即可装进任意代理，Codex 与 Claude Code 均有插件形态。v3.1 本周带来把动态镜头塞进单词、文字沿路径弯折、逐词对齐配音的新能力。本周 8.0k Star，位列第三。",
+      "stars": "15.1k",
+      "weekly_stars": "8.0k"
     },
     {
       "rank": 4,
-      "owner": "google",
-      "repo": "GNM",
-      "url": "https://github.com/google/GNM",
-      "description": "Google 开源的参数化人体模型生态：GNM 要做最精确完整的 3D 统计人体模型，现行发布含高保真人头模型 GNM Head、12 月 21 日新放出的全身 / 头 / 手统一模型 GNM Body 预览，以及把单目图像与视频拟合成 3D 头模的 GNM Head Prediction 感知栈，NumPy、JAX、PyTorch、TensorFlow 四种后端通吃，Apache 2.0 可商用。本周 7.8k Star，稳居第四。",
-      "stars": "10.5k",
-      "weekly_stars": "7.8k"
-    },
-    {
-      "rank": 5,
       "owner": "nextlevelbuilder",
       "repo": "ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "给代理装设计大脑的技能：把版式、配色、组件与交互的设计智能打包进技能库，跨平台跨框架直接产出专业级 UI/UX，支持 Antigravity、Claude Code、Codex、Cursor、Copilot、Kiro 等多家代理，v2.15.0 已覆盖 13 种语言说明并持续跟进。本周 7.2k Star，仍居第五。",
-      "stars": "173.7k",
-      "weekly_stars": "7.2k"
+      "description": "给代理装设计大脑的技能：把版式、配色、组件与交互的设计智能打包进技能库，跨平台跨框架直接产出专业级 UI/UX，支持 Antigravity、Claude Code、Codex、Cursor、Copilot、Kiro 等多家代理，v2.0 的智能设计系统生成是旗舰能力，说明文档已覆盖 13 种语言。本周 7.9k Star，较上周回升一位至第四。",
+      "stars": "174.6k",
+      "weekly_stars": "7.9k"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "owner": "kalil0321",
       "repo": "reverse-api-engineer",
       "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "把网站逆向成 API 客户端：给你一个网址加目标（比如「抓全苹果招聘岗位」），浏览器抓 HAR 流量后由你配置的模型直接写出可运行的强类型客户端，覆盖 Python、TypeScript、Go、Java、C#、PHP、Ruby 等十种语言，配 Claude Code、Codex、Cursor、OpenCode 使用；v0.19.0 本周持续迭代。本周 6.2k Star，从第七升至第六。",
-      "stars": "13.7k",
-      "weekly_stars": "6.2k"
+      "description": "把网站逆向成 API 客户端（rae）：你说想要什么数据，它读取页面背后的请求，用你的语言写出客户端并自测跑通，浏览器抓流量后由你配置的模型生成强类型代码，覆盖 Python、TypeScript、Go、Java、C#、PHP、Ruby 等十种语言，配 Claude Code、Codex、Cursor、OpenCode、Copilot 使用，默认对模型隐藏识别到的凭据。v0.20.0 本周发布。本周 7.3k Star，从第六升至第五。",
+      "stars": "14.6k",
+      "weekly_stars": "7.3k"
+    },
+    {
+      "rank": 6,
+      "owner": "google",
+      "repo": "GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "Google 开源的参数化人体模型生态：GNM 要做最精确完整的 3D 统计人体模型，现行发布含高保真人头模型 GNM Head、全身 / 头 / 手统一模型 GNM Body 预览，以及把单目图像与视频拟合成 3D 头模的 GNM Head Prediction 感知栈，NumPy、JAX、PyTorch、TensorFlow 四种后端通吃，Apache 2.0 可商用。本周 6.8k Star，退居第六。",
+      "stars": "11.0k",
+      "weekly_stars": "6.8k"
     },
     {
       "rank": 7,
-      "owner": "debpalash",
-      "repo": "VoiceStudio",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "description": "完全本地跑的开源 ElevenLabs 替代品：声音克隆、音色设计、视频配音、听写、转录与旁白一站式搞定，覆盖 646 种语言，笔记本、台式机、服务器、手机与平板都能跑，本地推理不外传音频；v0.6.3 本周更新。本周 6.0k Star，新进即居第七。",
-      "stars": "136.5k",
-      "weekly_stars": "6.0k"
+      "owner": "BitterSecurity",
+      "repo": "Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "自主红队渗透代理：不想再收一份「跑个 nmap 然后写报告」的输出，Decepticon 让代理自己规划攻击链、在靶场内推进到可利用程度，开源版以终端 CLI 加 Docker Compose 栈交付（v2.2.2 用 langgraph 起服务），桌面端正在早期内测排队。本周 5.4k Star，新进即居第七。",
+      "stars": "27.6k",
+      "weekly_stars": "5.4k"
     },
     {
       "rank": 8,
-      "owner": "fastrepl",
-      "repo": "anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "本地优先的开源 AI 会议记事本：不上机器人进会议，数据落在本地 SQLite，自带密钥 BYOK，用原生 Rust/GPUI 做成 Granola 的替代品，macOS 可 brew 装、Windows 上架商店、Linux 处于 beta，desktop v2.0.22 本周发布。本周 3.8k Star，稳居第八。",
-      "stars": "14.8k",
-      "weekly_stars": "3.8k"
+      "owner": "Panniantong",
+      "repo": "Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "给 AI 代理装上「看全网」的眼睛：一条 CLI 就能读并搜索小红书、B站、YouTube、Reddit、Twitter、GitHub，读到的是正文而不只是标题，零 API 费用，本地一键装进 Claude Code、Codex、Cursor、OpenClaw 等代理，也提供免安装云端版。v1.6.3 本周发布。本周 5.4k Star，新进居第八。",
+      "stars": "128.4k",
+      "weekly_stars": "5.4k"
     },
     {
       "rank": 9,
-      "owner": "openhackai",
-      "repo": "OpenHack",
-      "url": "https://github.com/openhackai/OpenHack",
-      "description": "本地运行的 AI 安全扫描器：接上自己的模型供应商，选一个项目或授权目标，浏览器看板或终端里审发现项；源码扫描按聚焦轮次挑战每个疑似漏洞并附可自跑的 PoC，渗透测试则在 Docker 沙箱里打真实 Web 应用、由独立代理复现并写跑验证脚本，无需账号、数据不出本机；v2.1.1 本周发布。本周 3.7k Star，新进居第九。",
-      "stars": "6.2k",
-      "weekly_stars": "3.7k"
+      "owner": "mattpocock",
+      "repo": "skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "真工程师的代理技能集：作者每天用来做正经工程、而非 vibe coding 的那套 SKILL.md，刻意做小、易改、可组合，且不绑定模型，与 GSD、BMAD、Spec-Kit 那类「接管流程」的框架形成对照，支持插件自更新或复制可编辑文件两种装法。本周 5.0k Star，新进居第九。",
+      "stars": "359.3k",
+      "weekly_stars": "5.0k"
     },
     {
       "rank": 10,
-      "owner": "HKUDS",
-      "repo": "Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "description": "港大 HKUDS 的个人交易代理：一条命令给代理装上完整交易能力，含回测、算法交易、量化研究、影子账户与 MCP 接口，并带技术报告；v0.1.21 本周继续迭代。本周 3.6k Star，从第十一升至第十。",
-      "stars": "44.2k",
-      "weekly_stars": "3.6k"
+      "owner": "Thysrael",
+      "repo": "Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "专属的 AI 新闻雷达：把散在信息流、论坛与时间线里的内容收集、过滤、去重，按你的口味给出中英双语每日简报，每条带上下文与社区讨论，可推送到飞书、企业微信、邮件，也能直接在终端看。v2.1.0 本周带来 Bluesky、GitHub Trending 数据源与企业微信推送。本周 4.4k Star，新进居第十。",
+      "stars": "22.4k",
+      "weekly_stars": "4.4k"
     },
     {
       "rank": 11,
-      "owner": "sickn33",
-      "repo": "agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "可安装技能大库：3,978+ 个 SKILL.md 覆盖从审 PR 到规划数据库迁移，AAS Core 提供本地目录发现、代理自主选技能与计划预览，CLI、MCP 与插件三种接法，可锁定 release 安装单个技能；v23.5.0 本周发布。本周 3.4k Star，从第十二升至第十一。",
-      "stars": "55.4k",
-      "weekly_stars": "3.4k"
+      "owner": "openhackai",
+      "repo": "OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "本地运行的 AI 安全扫描器：接上自己的模型供应商，选一个项目或授权目标，浏览器看板或终端里审发现项；源码扫描按聚焦轮次挑战每个疑似漏洞并附可自跑的 PoC，渗透测试则在 Docker 沙箱里打真实 Web 应用、由独立代理复现并写跑验证脚本，无需账号、数据不出本机。本周 3.7k Star，从第九降至第十一。",
+      "stars": "6.4k",
+      "weekly_stars": "3.7k"
     },
     {
       "rank": 12,
-      "owner": "google-research",
-      "repo": "harness2",
-      "url": "https://github.com/google-research/harness2",
-      "description": "Google Research 的递归代理框架 Harness²：在模型权重冻结的前提下同时优化任务级与优化级的 harness，任务内靠 Propose–Probe–Compose 对照试验改提示、工具与记忆组合，无需标注答案，再把采纳的 harness 沉淀进持续改进层；uv 一条命令即可跑 JobBench 基准。本周 3.2k Star，从第十降至第十二。",
-      "stars": "33.7k",
-      "weekly_stars": "3.2k"
+      "owner": "fastrepl",
+      "repo": "anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "本地优先的开源 AI 会议记事本：不上机器人进会议，数据落在本地 SQLite，自带密钥 BYOK，用原生 Rust/GPUI 做成 Granola 的替代品，macOS 可 brew 装、Windows 上架商店、Linux 处于 beta，desktop v2.0.22 本周发布。本周 3.5k Star，从第八降至第十二。",
+      "stars": "15.1k",
+      "weekly_stars": "3.5k"
     },
     {
       "rank": 13,
-      "owner": "MengTo",
-      "repo": "Skills",
-      "url": "https://github.com/MengTo/Skills",
-      "description": "DesignCode 创始人 MengTo 开源的代理技能集：把他做落地页、游戏与短片时用的 SKILL.md 直接交出来，丢给 Codex、Claude Code 或 Cursor 就能复刻同款页面与场景，附每件作品的制作路径。本周 3.0k Star，稳居第十三。",
-      "stars": "14.3k",
-      "weekly_stars": "3.0k"
+      "owner": "HKUDS",
+      "repo": "Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "港大 HKUDS 的个人交易代理：一条命令给代理装上完整交易能力，含回测、算法交易、量化研究、影子账户与 MCP 接口，并带技术报告，在 GitHub 的 Backtesting、Algorithmic Trading、Quantitative Finance 三个话题榜上均居前列；仓库动态显示本周仍在密集更新组合管理。本周 3.2k Star，从第十降至第十三。",
+      "stars": "44.6k",
+      "weekly_stars": "3.2k"
     },
     {
       "rank": 14,
-      "owner": "google-gemini",
-      "repo": "demolab",
-      "url": "https://github.com/google-gemini/demolab",
-      "description": "Gemini 团队开源的演示技能库：把深研、前端设计与视觉化拆成可装的 SKILL.md——deep-research 派并行子代理独立搜证并产出带引用的报告，gemini-frontend-design 管首屏、版式、配色、字体、配图与动效，research-visuals 把证据变成图表剖面与地图，nano-banana-parallax 做滚动驱动的 4K 多层视差叙事页。本周 2.9k Star，新进居第十四。",
-      "stars": "11.2k",
-      "weekly_stars": "2.9k"
+      "owner": "google-research",
+      "repo": "harness2",
+      "url": "https://github.com/google-research/harness2",
+      "description": "Google Research 的递归代理框架 Harness²：在模型权重冻结的前提下同时优化任务级与优化级的 harness，任务内靠 Propose–Probe–Compose 对照试验改提示、工具与记忆组合，无需标注答案，再把采纳的 harness 与证据支持的教训沉淀进持续改进层。本周 3.1k Star，稳居第十四。",
+      "stars": "33.9k",
+      "weekly_stars": "3.1k"
     },
     {
       "rank": 15,
-      "owner": "ruvnet",
-      "repo": "RuView",
-      "url": "https://github.com/ruvnet/RuView",
-      "description": "拿普通 WiFi 信号做空间感知：隔墙、暗光环境下探测有人、测呼吸与心率、跟踪走动，不需要摄像头也不用穿戴设备，原生接入 Home Assistant、Apple Home 与 HomePod、Google Home、Alexa 四大生态，Siri 可直接播报在场与体征；harness v0.9.2 本周更新。本周 2.9k Star，从第十四降至第十五。",
-      "stars": "110.6k",
-      "weekly_stars": "2.9k"
+      "owner": "google-gemini",
+      "repo": "demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Gemini 团队开源的演示技能库：把深研、前端设计与视觉化拆成可装的 SKILL.md——deep-research 派并行子代理独立搜证并产出带引用的报告，gemini-frontend-design 管首屏、版式、配色、字体、配图与动效，其余技能覆盖交互 demo 的搭建与复现。本周 3.1k Star，从第十四降至第十五。",
+      "stars": "11.6k",
+      "weekly_stars": "3.1k"
     }
   ]
 }
