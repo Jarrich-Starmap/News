@@ -1,142 +1,142 @@
 {
   "title": "GitHub AI 项目周榜",
-  "period": "2026.12.24 – 12.30 · 按本周新增 Star 数排序",
-  "updated": "2026.12.30",
+  "period": "2026.12.25 – 12.31 · 按本周新增 Star 数排序",
+  "updated": "2026.12.31",
   "projects": [
     {
       "rank": 1,
       "owner": "stablyai",
       "repo": "orca",
       "url": "https://github.com/stablyai/orca",
-      "description": "开源代理式 IDE：用自己的 Claude Code / Grok / Codex 订阅组一支 Bot 舰队，在 Slack、Linear、GitHub 里派一句，回来就是带测试的 PR；本周 1.4.326 带来统一侧边栏（线程与工作区一屏并览、无需先建项目即可开聊）与按 Bot 关闭委派和任务追踪的即时回复开关。本周 18.5k Star，连续第四周领跑榜首。",
-      "stars": "222.7k",
-      "weekly_stars": "18.5k"
+      "description": "开源代理式 IDE：用自己的 Claude Code / Grok / Codex 订阅组一支 Bot 舰队，在 Slack、Linear、GitHub 里派一句，回来就是带测试的 PR；本周 v1.4.328 可在设置里安装官方 ACP 注册表或自定义 ACP / CLI 代理（聊天、终端、Bot、历史全线生效，自定义 ACP 还能展示子代理），移动端 Home 新增 Workspaces 独立标签页，并教你把子任务拆到隔离的 worktree 用不同模型做交叉评审。本周 18.6k Star，连续第五周领跑榜首。",
+      "stars": "225.6k",
+      "weekly_stars": "18.6k"
     },
     {
       "rank": 2,
       "owner": "ccch1mneyyy",
       "repo": "dsh-Go",
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "description": "把编码 Agent 装进口袋的社区客户端：DeepSeek Harness 与 Claude Code、Codex、Antigravity、Gemini CLI、OpenCode、Qwen Code、Goose、Pi 等在同一界面切换，手机本机直接跑，也能遥控自己的电脑，API Key 配一次全端共用，SSH 连没装 DSH 的机器也行；Agent Hive 让这些代理在同一张蜂窝图上平等对话。v2.3.3 本周发布。本周 15.3k Star，稳居第二。",
-      "stars": "84.6k",
-      "weekly_stars": "15.3k"
+      "description": "把编码 Agent 装进口袋的社区客户端：DeepSeek Harness 与 Claude Code、Codex、Antigravity、Gemini CLI、OpenCode、Qwen Code、Goose、Pi 等在同一界面切换，手机本机直接跑，也能遥控自己的电脑，API Key 配一次全端共用，SSH 连没装 DSH 的机器也行；Agent Hive 让这些代理在同一张蜂窝图上平等对话。当前 v2.3.3 仍是主线版本，附 SHA256SUMS 与增量更新包。本周 15.2k Star，稳居第二。",
+      "stars": "85.9k",
+      "weekly_stars": "15.2k"
     },
     {
       "rank": 3,
       "owner": "nextlevelbuilder",
       "repo": "ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "给代理装设计大脑的技能：把版式、配色、组件与交互的设计智能打包进技能库，跨平台跨框架直接产出专业级 UI/UX，支持 Antigravity、Claude Code、Codex、Cursor、Copilot、Kiro 等多家代理。v2.15.0 本周重构 BM25 路由、查询改写、弃答与拼写纠错，并建了 90 个用例的人工判级相关性语料。本周 8.3k Star，较上周回升一位至第三。",
-      "stars": "175.6k",
-      "weekly_stars": "8.3k"
+      "description": "给代理装设计大脑的技能：把版式、配色、组件与交互的设计智能打包进技能库，跨平台跨框架直接产出专业级 UI/UX，支持 Antigravity、Claude Code、Codex、Cursor、Copilot、Kiro 等多家代理。现有版本重构了 BM25 路由、查询改写、弃答与拼写纠错，加入 90 个用例的人工判级相关性语料，并区分新旧框架版本路由，避免混代指导。本周 8.9k Star，守住第三。",
+      "stars": "176.5k",
+      "weekly_stars": "8.9k"
     },
     {
       "rank": 4,
-      "owner": "kalil0321",
-      "repo": "reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "把没有 API 的网站逆向成带类型的 API 客户端（rae）：你说要什么数据，它读页面背后的请求、写客户端并自测可用。rae 0.20.0 本周把 cookie、token、密钥、密码挡在模型之外（默认开启，真值只落在客户端 .env），支持批量跑站点列表、客户端与站点失配时告警、按预算限流，并能在你自己的 Chrome 里录制。本周 7.8k Star，升至第四。",
-      "stars": "15.3k",
-      "weekly_stars": "7.8k"
+      "owner": "BaaRai",
+      "repo": "ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "自托管的自主渗透测试平台（AGPL-3.0）：规划器把目标拆成意图、worker 跑真实工具，每条结论都绑定能证明它的资产与 HTTP 流量，不做只会聊天的扫描器壳子。v0.7.2 新增 Kubernetes 沙箱后端与官方 Helm chart（支持无根 Podman），并全面加固各层隔离——容器出口代理强制执行完整的 never-list，目标门禁不再解析未审批域名、面板发起的连接锁定在已批准地址。本周 8.8k Star，新上榜即第四。",
+      "stars": "59.5k",
+      "weekly_stars": "8.8k"
     },
     {
       "rank": 5,
-      "owner": "NVIDIA",
-      "repo": "NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "description": "英伟达开源的电脑操作 Agent 与 CLI：在隔离的目标机上跑桌面应用、浏览器、终端三类工作流，从一个终端并行管起多台机器，便于研究者更换规划/执行模型并审计工具审批、录制动作与结果，底层由 NVIDIA OpenShell 沙箱约束文件与网络访问。v0.0.2 本周新增对 Qwen、DeepSeek、Kimi、GLM、Gemma、Nemotron 等模型的自动兼容设置与参数畸形恢复。本周 7.3k Star，新进第五。",
-      "stars": "14.4k",
-      "weekly_stars": "7.3k"
+      "owner": "kalil0321",
+      "repo": "reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "把没有 API 的网站逆向成带类型的 API 客户端（rae）：你说要什么数据，它读页面背后的请求、写客户端并自测可用。rae 0.20.0 把 cookie、token、密钥、密码挡在模型之外（默认开启，真值只落在客户端 .env），支持批量跑站点列表、客户端与站点失配时告警、按预算限流、purge 清理历史录制，并能在你自己的 Chrome 里录制。本周 8.1k Star，居第五。",
+      "stars": "16.0k",
+      "weekly_stars": "8.1k"
     },
     {
       "rank": 6,
-      "owner": "Leonxlnx",
-      "repo": "cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "description": "给编码代理的动效技能：一句发布、演示或产品更新 brief，Cinetic Studio 帮你写脚本、做动画、卡音乐节拍并自检导出，成品影片连同可改的代码一起交付，npx 一条命令即可装进任意代理，Codex 与 Claude Code 均有插件形态。v3.1 本周可把动态镜头塞进单词、文字沿路径弯折、逐词对齐配音。本周 7.0k Star，位列第六。",
-      "stars": "15.7k",
-      "weekly_stars": "7.0k"
-    },
-    {
-      "rank": 7,
       "owner": "Thysrael",
       "repo": "Horizon",
       "url": "https://github.com/Thysrael/Horizon",
-      "description": "自建 AI 新闻雷达：多渠道抓取、去重、按你设定的主题画像排序，产出中英双语每日简报，可通过飞书、企业微信、邮件与终端投递。v2.1.0 本周新增 Bluesky（免登录跟号与关键词搜）、GitHub Trending（按语言与时间窗发现仓库）与 OpenBB（财报电话会议跟踪）三类来源，并扩展多语言简报。本周 6.2k Star，较上周升三位至第七。",
-      "stars": "23.6k",
-      "weekly_stars": "6.2k"
+      "description": "你的个人 AI 新闻雷达：把噪音留在外面，只把有信号的消息做成每日简报。v2.1.0 新增 Bluesky（免登录免 API Key 关注与搜索）、GitHub Trending（按语言与时间范围发现仓库）与 OpenBB（公司 filings 与财经新闻）三类信源，新增阿拉伯语（RTL 版式）与法语简报、同一简报的多语言切换与跨语言历史检索，交付渠道也同步扩充。本周 7.3k Star，较上周上升一位至第六。",
+      "stars": "24.5k",
+      "weekly_stars": "7.3k"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "owner": "BitterSecurity",
       "repo": "Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "面向红队的自主黑客 Agent：基于 LangGraph 编排攻击链，从侦察到漏洞利用与报告自主推进，AOF（Agents Organized Framework）组织多代理分工，配套 Docker Compose 与终端 CLI，桌面端仍在早期内测。本周 5.8k Star，退居第八。",
-      "stars": "29.9k",
-      "weekly_stars": "5.8k"
+      "description": "面向红队的自主黑客代理：把侦察、利用与后渗透串成可编排的作战流程，容器化沙箱执行、攻击链留痕，供授权渗透与对抗演练使用。当前版本 v2.2.2 持续打磨沙箱精简镜像与任务编排。本周 7.2k Star，较上周上升一位至第七。",
+      "stars": "31.8k",
+      "weekly_stars": "7.2k"
+    },
+    {
+      "rank": 8,
+      "owner": "NVIDIA",
+      "repo": "NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "英伟达开源的电脑操作 Agent 与 CLI：在隔离的目标机上跑桌面应用、浏览器、终端三类工作流，可从同一终端驱动多台机器。v0.0.2 为 Qwen、DeepSeek、Kimi、GLM、Gemma、Nemotron、Inkling 等模型自动适配兼容设置（规划 schema、工具参数、截图坐标、工具调用各不相同），对畸形参数与 provider 的 schema 拒绝做显式恢复，新增 noca sandbox config 管理配置与任务事件增量轮询。本周 7.0k Star，居第八。",
+      "stars": "14.9k",
+      "weekly_stars": "7.0k"
     },
     {
       "rank": 9,
       "owner": "Panniantong",
       "repo": "Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "description": "给 AI Agent 装一双看全网的眼睛：一个 CLI 零 API 费读取与搜索 Twitter、Reddit、YouTube、GitHub、B站、小红书、雪球等平台。v1.6.3 本周修 YouTube 字幕限流与播放列表误读、网页阅读器限流自动切备用通道、GitHub 文件/目录/发布页直读，并支持沪市 ETF 与美股分类股（如 BRK.B）行情查询。本周 5.7k Star，位列第九。",
-      "stars": "130.0k",
-      "weekly_stars": "5.7k"
+      "description": "给 AI Agent 一双看整个互联网的眼睛：一条 CLI 免 API 费读取搜索 Twitter、Reddit、YouTube、GitHub、B 站、小红书、雪球，本地一键装进 Claude Code、Codex、Cursor 等常用 Agent。v1.6.3 让 YouTube 字幕优先取人工与口语轨、播放列表只读指定视频，网页阅读器限流时自动切备用通道、404 不再当成功内容，GitHub 文件/目录/Release 链接可直接 read，并修好雪球沪市 ETF 与美股 OTC 代码。本周 6.9k Star，守住第九。",
+      "stars": "131.2k",
+      "weekly_stars": "6.9k"
     },
     {
       "rank": 10,
-      "owner": "google",
-      "repo": "GNM",
-      "url": "https://github.com/google/GNM",
-      "description": "谷歌开源的参数化人体模型生态（Generative aNthropometric Model）：目标是做最精确完整的 3D 人体统计模型，从 GNM Head 起步，配一整套感知与分析栈，服务计算机视觉、图形学与生成式 AI 中的数字人建模。本周 5.3k Star，回落至第十。",
-      "stars": "11.3k",
-      "weekly_stars": "5.3k"
+      "owner": "Leonxlnx",
+      "repo": "cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "用写代码的方式做电影级发布片与动效，由你的编码 agent 执导。Cinetic Studio 3.1 能把一段视频塞进一个词里、让文字沿路径动画、并把词与录音时间轴对齐（内置时间编辑器），还附四个可离线播放的交互式动效研究。本周 5.7k Star，居第十。",
+      "stars": "16.3k",
+      "weekly_stars": "5.7k"
     },
     {
       "rank": 11,
       "owner": "mattpocock",
       "repo": "skills",
       "url": "https://github.com/mattpocock/skills",
-      "description": "面向真实工程的代理技能集：直接从作者 .agents 目录开源，刻意做小、可改、可组合，帮你在任意模型上走完需求、实现与测试，而不是放任 vibe coding。v1.3.2 本周修正 ask-matt 在断言技能功效前必先读 SKILL.md，不再依赖自己的一行摘要。本周 5.1k Star，位列第十一。",
-      "stars": "360.5k",
-      "weekly_stars": "5.1k"
+      "description": "给真正做工程的开发者的 Skills 集合，直接来自作者 .agents 目录：把资深工程师的判断、评审与工作流固化成可复用技能，配 skills.sh 分发。近期版本修好 ask-matt 必须先读 SKILL.md 再下判断、chief-of-staff 的记忆改存于支持 LLM 的环境。本周 5.4k Star，守住第十一。",
+      "stars": "362.1k",
+      "weekly_stars": "5.4k"
     },
     {
       "rank": 12,
-      "owner": "google-gemini",
-      "repo": "demolab",
-      "url": "https://github.com/google-gemini/demolab",
-      "description": "Gemini 团队放出的技能库：deep-research（并行子代理独立检索、核验一手来源并产出带引用报告）等一组可复用的研究与前端建构技能，专为把 Gemini 能力做成可复现 demo 而调校。本周 3.5k Star，较上周升三位至第十二。",
-      "stars": "11.9k",
-      "weekly_stars": "3.5k"
-    },
-    {
-      "rank": 13,
-      "owner": "HKUDS",
-      "repo": "Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "description": "港大开源的个人交易 Agent：一句自然语言接上因子研究、回测、模拟盘的完整链路，内核按需加载工具定义，Desk 里可组队分工并沉淀投资命题。v0.1.21 本周重建研究与交易引擎，回测可边跑边聊，模拟盘能逐笔检查成交。本周 3.2k Star，位列第十三。",
-      "stars": "44.8k",
-      "weekly_stars": "3.2k"
-    },
-    {
-      "rank": 14,
       "owner": "0x0funky",
       "repo": "agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "description": "把一句需求变成 2D 游戏美术的代理技能：角色、动作、地图到整套能在浏览器里玩的游戏，面向 Claude Code、Codex、Grok 与 Antigravity，一份 AI 订阅即可、无需 API Key。v1.1.3 本周修掉精灵表 16 帧被读成 1、10、11 的切帧顺序错误等八处小毛病。本周 3.2k Star，新进第十四。",
-      "stars": "12.7k",
-      "weekly_stars": "3.2k"
+      "description": "把一句需求变成 2D 游戏美术的 Agent 技能组：角色、动作、地图，如今还能直接生成可在浏览器试玩的整款游戏。v1.2.1 采纳九位贡献者的 21 项改进，用 3015 张自有画面做像素级回归验证（新旧版本零差异），1280x720 的 49 帧清理从 9.9 秒降到 5.9 秒，并修掉帧序错位与 pingpong 循环终点标记问题。本周 5.2k Star，较上周上升两位至第十二。",
+      "stars": "14.6k",
+      "weekly_stars": "5.2k"
+    },
+    {
+      "rank": 13,
+      "owner": "affaan-m",
+      "repo": "ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "给 agent harness 装一套工程化操作系统：把技能、直觉、记忆、安全与研究先行的开发流程统一起来，让代理先规划再动手、用测试验证改动，覆盖 Claude Code、Codex、OpenCode、Cursor 等七种 harness。当前版本 v2.2.3 统一 ECC 命名并加固发布流程，pi/core 配置内含 123 个精选技能与 24 条提示命令。本周 5.2k Star，新上榜第十三。",
+      "stars": "332.1k",
+      "weekly_stars": "5.2k"
+    },
+    {
+      "rank": 14,
+      "owner": "heygen-com",
+      "repo": "hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "HeyGen 开源（Apache 2.0）的 AI 视频编辑器：写 HTML/CSS/JS 就能确定性渲染 MP4，也能让 Claude Code、Codex、Cursor 带技能直接改片——要更大的标题、更快的剪切、新的字幕，只改那处；不依赖 React，附带浏览器 Studio 与桌面 Studio 两种用法。v0.10.82 修好 Windows 上渲染在首帧前中断（渲染文件回到系统临时目录）并为渲染中崩溃的浏览器页面自动重试该片段。本周 4.3k Star，新上榜第十四。",
+      "stars": "116.9k",
+      "weekly_stars": "4.3k"
     },
     {
       "rank": 15,
-      "owner": "hacksider",
-      "repo": "Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "description": "只需一张照片即可实时换脸与一键视频深伪的老牌开源工具，内置内容审核拦截不当素材。v2.9 本周新增 AlphaFace 256、InStyleSwapper 256、XSeg 系列实时人脸分割与异步换脸，人脸检测置信度滑杆与 RTX 50 系 DLSS 帧生成。本周 3.0k Star，新进第十五。",
-      "stars": "103.2k",
-      "weekly_stars": "3.0k"
+      "owner": "google-gemini",
+      "repo": "demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Gemini 团队开源的 Agent 技能库：把做爆款演示的设计与工程手艺固化成可复用技能——deep-research 并行子代理做多源核查并输出带引用的报告，gemini-frontend-design 管首屏、版式、配色、字体与动效，nano-banana-parallax 做滚动驱动的 4K 多层 2.5D 视差站，research-visuals 把已验证证据转成图表、剖面图与地图。本周 3.6k Star，居第十五。",
+      "stars": "12.1k",
+      "weekly_stars": "3.6k"
     }
   ]
 }
